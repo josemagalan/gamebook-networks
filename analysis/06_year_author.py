@@ -1,4 +1,4 @@
-"""Step 6. Year and author within the 90 books (Sections 4.4 and 4.5, Table 4) and comparison with Adams et al. (Table 5)."""
+"""Step 6. Year and author within the 90 books (Sections 4.4 and 4.5, Tables 4 and S4) and comparison with Adams et al. (Section 4.6)."""
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -63,9 +63,9 @@ save(medians, "medians_by_period.csv", index_label="period")
 
 # the trend in the other titles of the original series
 relation = books.collection.map(load_collections().relation)
-series = [b for b in others if relation[b] == "original series" and year[b] == year[b]]
+series = [b for b in others if relation[b] == "original series" and year[b] <= 1998]      # original run of the series
 rows = []
-for name, some in (("other titles of the original series", series), ("main books and other titles", main + series)):
+for name, some in (("other titles, 1979-1998", series), ("main books and other titles, to 1998", main + series)):
     for m in ("decisions", "endings"):
         rho, p = stats.spearmanr(year[some], A.loc[some, m])
         rows.append(dict(books=name, n=len(some), measure=m, rho_year=rho, p_year=p))

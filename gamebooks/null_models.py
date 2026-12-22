@@ -6,9 +6,10 @@ import random
 from .measures import compactness_stratum, decision_measures
 from .network import contract, nodes_in_loops, reachable
 
-MODELS = ("tree", "degree", "distance", "strict")
+TREES = ("tree", "late", "uniform")
+MODELS = TREES + ("degree", "distance", "strict")
 # Text that seeds each generator. Changing it changes the random networks, not the method.
-_SEED_TEXT = {"tree": "arbol", "degree": "grados", "distance": "distancia", "strict": "estricto"}
+_SEED_TEXT = {"tree": "arbol", "late": "late", "uniform": "uniform", "degree": "grados", "distance": "distancia", "strict": "estricto"}
 
 
 def random_tree(dec, rng):
@@ -26,6 +27,43 @@ def random_tree(dec, rng):
         for w in tree[u]:
             tree[w] = []
             open_ends.append(w)
+    return tree, 0
+
+
+def late_tree(dec, first, rng):
+    """random_tree that keeps the absence of endings right after the first decision, if the book has none there."""
+    decisions = sum(1 for v in dec.values() if v)
+    book_has_one = any(not dec[v] for v in dec[first])
+    if book_has_one or decisions - 1 < min(len(v) for v in dec.values() if v):
+        return random_tree(dec, rng)
+    while True:
+        tree, root = random_tree(dec, rng)
+        if all(tree[v] for v in tree[root]):
+            return tree, root
+
+
+def uniform_tree(dec, rng):
+    """One of all the ordered trees with the same numbers of options, each with the same probability (cycle lemma)."""
+    sizes = [len(v) for v in dec.values() if v]
+    sizes += [0] * (sum(sizes) + 1 - len(sizes))
+    rng.shuffle(sizes)
+    total = lowest = at = 0
+    for i, k in enumerate(sizes):
+        total += k - 1
+        if total < lowest:
+            lowest, at = total, i + 1
+    sizes = sizes[at:] + sizes[:at]              # the only rotation that is the preorder of a tree
+    tree, pending = {0: []}, []
+    for i, k in enumerate(sizes):
+        tree[i] = []
+        if i:
+            parent = pending[-1]
+            tree[parent[0]].append(i)
+            parent[1] -= 1
+            if not parent[1]:
+                pending.pop()
+        if k:
+            pending.append([i, k])
     return tree, 0
 
 
@@ -110,10 +148,11 @@ def replicates(net, start, n, name):
         for k, v in m.items():
             out[model][k].append(v)
 
-    dec, _ = contract(net, start)
-    rng = random.Random(f"{name}:{_SEED_TEXT['tree']}")
-    for _ in range(n):
-        add("tree", *random_tree(dec, rng))
+    dec, first = contract(net, start)
+    for model, draw in (("tree", random_tree), ("late", lambda d, r: late_tree(d, first, r)), ("uniform", uniform_tree)):
+        rng = random.Random(f"{name}:{_SEED_TEXT[model]}")
+        for _ in range(n):
+            add(model, *draw(dec, rng))
     for model, keep_distance, limit_loops in (("degree", False, False), ("distance", True, False), ("strict", True, True)):
         chain = Rewiring(net, start, random.Random(f"{name}:{_SEED_TEXT[model]}"), keep_distance, limit_loops)
         size, original, same = len(chain.links), set(chain.links), 0

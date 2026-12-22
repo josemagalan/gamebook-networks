@@ -281,6 +281,7 @@ def decision_measures(dec, start):
     m["depth_first_ending"] = min(depth) if depth else NAN
     m["depth_mean"] = statistics.mean(depth) if depth else NAN
     m["depth_max"] = max(dist.values())
+    m["depth_sd"] = statistics.pstdev(depth) if depth else NAN
     m["share_in_loops"] = nodes_in_loops(dec) / len(dec)
     m["decisions_per_reading"] = sum(visits[u] for u in dec if dec[u]) if trapped < 1e-9 else NAN
     m["ending_evenness"] = math.exp(-sum(q * math.log(q) for q in p)) / len(endings) if endings else NAN
@@ -307,8 +308,11 @@ def book_measures(net, start):
     m["options"] = len(choices)
     m["options_per_decision"] = sum(map(len, dec.values())) / decisions if decisions else NAN
     m["ending_share"] = endings / len(dec)
-    # share of options that lead to a page also reached another way: 0 if and only if the page network is a tree
+    # surplus links per option: 0 if and only if the page network is a tree
     m["reconverging_options"] = (links - (len(net) - 1)) / len(choices) if choices else NAN
+    # share of options whose destination is also reached by another link (an option or a continuation)
+    entries = collections.Counter(v for u in net for v in net[u])
+    m["options_to_shared_pages"] = sum(entries[v] > 1 for _, v in choices) / len(choices) if choices else NAN
     m["bottlenecks"] = bottlenecks(dec, first) if decisions else 0
     m.update(decision_measures(dec, first))
     if not decisions:

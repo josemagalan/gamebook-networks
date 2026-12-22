@@ -2,7 +2,9 @@
 import numpy as np
 import pandas as pd
 
-from .data import DATA, RESULTS, Networks, load_books, read_table
+from sklearn.base import BaseEstimator, TransformerMixin
+
+from .data import DATA, RESULTS, Networks, load_books, load_collections, read_table
 
 SIZE = ["pages", "decisions", "endings"]
 SHAPE = ["options_per_decision", "ending_share", "reconverging", "in_loops", "depth_first_ending", "depth_mean", "depth_max",
@@ -10,6 +12,20 @@ SHAPE = ["options_per_decision", "ending_share", "reconverging", "in_loops", "de
          "pages_per_segment", "pages_to_first_decision"]
 TYPES = ["death", "trapped", "failure", "return", "success", "new life", "open"]
 ENDINGS = ["type_" + t for t in TYPES] + ["bad", "good"]
+
+
+class Prepare(TransformerMixin, BaseEstimator):
+    """Fills missing values with the median and clips each feature to its 1st and 99th percentiles, both taken from the
+    training books, so that nothing about the books left out reaches the model."""
+
+    def fit(self, X, y=None):
+        self.median_ = np.nanmedian(X, 0)
+        filled = np.where(np.isnan(X), self.median_, X)
+        self.low_, self.high_ = np.quantile(filled, [.01, .99], axis=0)
+        return self
+
+    def transform(self, X):
+        return np.clip(np.where(np.isnan(X), self.median_, X), self.low_, self.high_)
 
 
 def ending_types(books, networks):
@@ -32,10 +48,11 @@ def ending_types(books, networks):
     return pd.DataFrame(rows).T.round(5)
 
 
-def feature_table(option="A", keep=lambda book: True):
-    """Features of the works with at least one decision, transformed and with extreme values clipped.
+def feature_table(option="A", keep=lambda book: True, prepared=True):
+    """Features of the works with at least one decision, transformed.
 
-    keep(row) selects the works; medians and percentiles are taken over the works selected.
+    keep(row) selects the works. If prepared, missing values are filled and extreme values clipped with the medians and
+    percentiles of the works selected, as the groups need; the recognition of series does it within each training set.
     """
     books = load_books()
     books = books[(books.corpus != "duplicate") & books.apply(keep, axis=1)]
@@ -53,19 +70,21 @@ def feature_table(option="A", keep=lambda book: True):
     f["compactness"], f["stratum"] = m.compactness_decisions, m.stratum_decisions
     f["treeness"], f["partial_bottleneck"] = m.treeness, m.partial_bottleneck
     f["pages_per_segment"], f["pages_to_first_decision"] = np.log(m.pages / m.decision_nodes), log(m.pages_to_first_decision)
-    f = f.apply(lambda s: s.fillna(s.median()).clip(s.quantile(.01), s.quantile(.99)))
+    if prepared:
+        f = f.apply(lambda s: s.fillna(s.median()).clip(s.quantile(.01), s.quantile(.99)))
     f = f.join(ending_types(f.index, Networks(load_books())))
-    f["year"], f["collection"] = books.year, books.collection
+    f["year"], f["author"], f["collection"] = books.year, books.author, books.collection
+    f["series"] = f.collection.map(load_collections().series)
     f["gallery"] = books.network_source.reindex(f.index) == "gallery"
     return f
 
 
-def recognition_sample(f, minimum=8, structure_only=False):
-    """Books used to recognise collections: known year, collections with enough books and, unless only structure is
+def recognition_sample(f, minimum=8, structure_only=False, by="series"):
+    """Books used to recognise original series (or collections): known year, series with enough books and, unless only structure is
     used, at least 80% of the endings coded (60% without those coded in a single reading)."""
     usable = (f.coverage >= .8) & (f.coverage_reread >= .6)
     if structure_only:
         usable |= f.gallery
     f = f[usable & f.year.notna()]
-    n = f.collection.value_counts()
-    return f[f.collection.isin(n[n >= minimum].index)]
+    n = f[by].value_counts()
+    return f[f[by].isin(n[n >= minimum].index)].assign(label=f[by])

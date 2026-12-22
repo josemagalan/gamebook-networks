@@ -1,4 +1,4 @@
-"""Step 7. Consistency between editions (Section 3.2), Kontopoulou et al. (Section 4.6) and distance to endings (Section 4.7)."""
+"""Step 7. Consistency between editions (Section 3.2), Kontopoulou et al. (Section 4.6) and distance to endings (Section 4.2)."""
 import collections
 import heapq
 

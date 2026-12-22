@@ -3,12 +3,14 @@ import random
 import sys
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from gamebooks.measures import book_measures, reading_lengths, triads
 from gamebooks.network import contract, nodes_in_loops, prune
-from gamebooks.null_models import Rewiring, length_class, random_tree
+from gamebooks.features import Prepare
+from gamebooks.null_models import Rewiring, late_tree, length_class, random_tree, uniform_tree
 
 # 1 -> 2 -> {3, 4}; 4 -> {5, 6}: two decisions, three endings, no reunion
 TREE = prune({1: [2], 2: [3, 4], 4: [5, 6]}, 1)
@@ -61,6 +63,30 @@ def test_random_tree_keeps_decisions():
     tree, start = random_tree(dec, random.Random(0))
     assert sorted(len(v) for v in tree.values()) == sorted(len(v) for v in dec.values())
     assert set(prune(tree, start)) == set(tree)
+
+
+def test_uniform_tree_draws_every_shape():
+    # three decisions with two options make five shapes when left and right count, four of them of depth 3
+    dec, _ = contract(prune({1: [2, 3], 2: [4, 5], 3: [6, 7]}, 1), 1)
+    rng, deep = random.Random(0), 0
+    for _ in range(2000):
+        tree, start = uniform_tree(dec, rng)
+        assert sorted(len(v) for v in tree.values()) == [0, 0, 0, 0, 2, 2, 2]
+        deep += book_measures(prune(tree, start), start)["depth_max"] == 3
+    assert deep / 2000 == pytest.approx(.8, abs=.03)
+
+
+def test_late_tree_has_no_ending_after_the_first_decision():
+    dec, _ = contract(prune({1: [2, 3], 2: [4, 5], 3: [6, 7]}, 1), 1)
+    for i in range(50):
+        tree, start = late_tree(dec, 1, random.Random(i))
+        assert all(tree[v] for v in tree[start])
+
+
+def test_prepare_uses_the_training_books_only():
+    train = np.array([[0.], [1.], [2.], [np.nan]])
+    new = Prepare().fit(train).transform(np.array([[100.], [np.nan]]))
+    assert new[0, 0] < 2 and new[1, 0] == 1
 
 
 def test_rewiring_keeps_degrees():

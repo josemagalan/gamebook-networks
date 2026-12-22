@@ -1,4 +1,4 @@
-"""Step 13. Compares the results with the numbers printed in the article.
+"""Step 14. Compares the results with the numbers printed in the article.
 
 expected/article_values.csv lists each number, where it is printed and where it is computed. The comparison is
 written to results/article_check.csv. A number agrees if it rounds to the printed value; "last digit" means that it
@@ -55,12 +55,8 @@ if (RESULTS / "measures_A.csv").exists():
     count("4.1", "shortcuts in Who Killed Harlowe Thrombey?", int(a.triad_030T["05"]), 11)
     count("4.1", "median share of reconverging options (%)", round(100 * a.reconverging_options.median(), 1), 2.6)
     count("4.1", "mean share of reconverging options (%)", round(100 * a.reconverging_options.mean(), 1), 4.8)
-    for k, v in (("triad_021C", 47.4), ("triad_021D", 24.1), ("triad_021U", 2.5), ("triads", 75)):
-        count("4.1", f"mean {k}", round(a[k].mean(), 0 if v == 75 else 1), v)
     count("4.3", "comparison works with a bottleneck", int((c.bottlenecks > 0).sum()), 18)
     count("4.3", "of them, La Máquina del Tiempo (Timun Mas)", int((c.bottlenecks[books.collection[others] == "TT"] > 0).sum()), 17)
-    count("6", "median share of pages that ask for a decision (%)", round(100 * (a.decision_pages / a.pages).median()), 22)
-    count("6", "books in which half the pages or more do", int((a.decision_pages / a.pages >= .5).sum()), 0)
 
 result = pd.concat([expected[["section", "quantity", "printed"]].assign(computed=computed, status=status), pd.DataFrame(extra)])
 result.to_csv(RESULTS / "article_check.csv", index=False, float_format="%.6g")

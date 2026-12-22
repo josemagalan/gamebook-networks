@@ -2,8 +2,10 @@ section,quantity,file,row,column,scale,printed,decimals
 Table 2,"Decisions per reading, observed",null_models_A.csv,measure == 'decisions_per_reading' and model == 'degree',observed,1,3.84,2
 Table 2,"Decisions per reading, tree",null_models_A.csv,measure == 'decisions_per_reading' and model == 'tree',expected,1,3.56,2
 Table 2,"Decisions per reading, tree, p",null_models_A.csv,measure == 'decisions_per_reading' and model == 'tree',p,1,0.002,3
-Table 2,"Decisions per reading, degree",null_models_A.csv,measure == 'decisions_per_reading' and model == 'degree',expected,1,2.76,2
-Table 2,"Decisions per reading, degree, p",null_models_A.csv,measure == 'decisions_per_reading' and model == 'degree',p,1,0.002,3
+Table 2,"Decisions per reading, late",null_models_A.csv,measure == 'decisions_per_reading' and model == 'late',expected,1,3.64,2
+Table 2,"Decisions per reading, late, p",null_models_A.csv,measure == 'decisions_per_reading' and model == 'late',p,1,0.002,3
+Table 2,"Decisions per reading, uniform",null_models_A.csv,measure == 'decisions_per_reading' and model == 'uniform',expected,1,2.65,2
+Table 2,"Decisions per reading, uniform, p",null_models_A.csv,measure == 'decisions_per_reading' and model == 'uniform',p,1,0.002,3
 Table 2,"Decisions per reading, distance",null_models_A.csv,measure == 'decisions_per_reading' and model == 'distance',expected,1,3.68,2
 Table 2,"Decisions per reading, distance, p",null_models_A.csv,measure == 'decisions_per_reading' and model == 'distance',p,1,0.002,3
 Table 2,"Decisions per reading, strict",null_models_A.csv,measure == 'decisions_per_reading' and model == 'strict',expected,1,3.71,2
@@ -11,8 +13,10 @@ Table 2,"Decisions per reading, strict, p",null_models_A.csv,measure == 'decisio
 Table 2,"Depth of first ending, observed",null_models_A.csv,measure == 'depth_first_ending' and model == 'degree',observed,1,2.43,2
 Table 2,"Depth of first ending, tree",null_models_A.csv,measure == 'depth_first_ending' and model == 'tree',expected,1,2.22,2
 Table 2,"Depth of first ending, tree, p",null_models_A.csv,measure == 'depth_first_ending' and model == 'tree',p,1,0.004,3
-Table 2,"Depth of first ending, degree",null_models_A.csv,measure == 'depth_first_ending' and model == 'degree',expected,1,1.48,2
-Table 2,"Depth of first ending, degree, p",null_models_A.csv,measure == 'depth_first_ending' and model == 'degree',p,1,0.002,3
+Table 2,"Depth of first ending, late",null_models_A.csv,measure == 'depth_first_ending' and model == 'late',expected,1,2.36,2
+Table 2,"Depth of first ending, late, p",null_models_A.csv,measure == 'depth_first_ending' and model == 'late',p,1,0.176,3
+Table 2,"Depth of first ending, uniform",null_models_A.csv,measure == 'depth_first_ending' and model == 'uniform',expected,1,1.46,2
+Table 2,"Depth of first ending, uniform, p",null_models_A.csv,measure == 'depth_first_ending' and model == 'uniform',p,1,0.002,3
 Table 2,"Depth of first ending, distance",null_models_A.csv,measure == 'depth_first_ending' and model == 'distance',expected,1,2.27,2
 Table 2,"Depth of first ending, distance, p",null_models_A.csv,measure == 'depth_first_ending' and model == 'distance',p,1,0.002,3
 Table 2,"Depth of first ending, strict",null_models_A.csv,measure == 'depth_first_ending' and model == 'strict',expected,1,2.28,2
@@ -20,26 +24,32 @@ Table 2,"Depth of first ending, strict, p",null_models_A.csv,measure == 'depth_f
 Table 2,"Mean depth of endings, observed",null_models_A.csv,measure == 'depth_mean' and model == 'degree',observed,1,5.32,2
 Table 2,"Mean depth of endings, tree",null_models_A.csv,measure == 'depth_mean' and model == 'tree',expected,1,5.31,2
 Table 2,"Mean depth of endings, tree, p",null_models_A.csv,measure == 'depth_mean' and model == 'tree',p,1,0.830,3
-Table 2,"Mean depth of endings, degree",null_models_A.csv,measure == 'depth_mean' and model == 'degree',expected,1,6.91,2
-Table 2,"Mean depth of endings, degree, p",null_models_A.csv,measure == 'depth_mean' and model == 'degree',p,1,0.002,3
+Table 2,"Mean depth of endings, late",null_models_A.csv,measure == 'depth_mean' and model == 'late',expected,1,5.24,2
+Table 2,"Mean depth of endings, late, p",null_models_A.csv,measure == 'depth_mean' and model == 'late',p,1,0.112,3
+Table 2,"Mean depth of endings, uniform",null_models_A.csv,measure == 'depth_mean' and model == 'uniform',expected,1,7.18,2
+Table 2,"Mean depth of endings, uniform, p",null_models_A.csv,measure == 'depth_mean' and model == 'uniform',p,1,0.002,3
 Table 2,"Mean depth of endings, distance",null_models_A.csv,measure == 'depth_mean' and model == 'distance',expected,1,5.53,2
 Table 2,"Mean depth of endings, distance, p",null_models_A.csv,measure == 'depth_mean' and model == 'distance',p,1,0.002,3
 Table 2,"Mean depth of endings, strict",null_models_A.csv,measure == 'depth_mean' and model == 'strict',expected,1,5.51,2
 Table 2,"Mean depth of endings, strict, p",null_models_A.csv,measure == 'depth_mean' and model == 'strict',p,1,0.002,3
-Table 2,"Maximum depth, observed",null_models_A.csv,measure == 'depth_max' and model == 'degree',observed,1,7.78,2
-Table 2,"Maximum depth, tree",null_models_A.csv,measure == 'depth_max' and model == 'tree',expected,1,7.82,2
-Table 2,"Maximum depth, tree, p",null_models_A.csv,measure == 'depth_max' and model == 'tree',p,1,0.701,3
-Table 2,"Maximum depth, degree",null_models_A.csv,measure == 'depth_max' and model == 'degree',expected,1,11.46,2
-Table 2,"Maximum depth, degree, p",null_models_A.csv,measure == 'depth_max' and model == 'degree',p,1,0.002,3
-Table 2,"Maximum depth, distance",null_models_A.csv,measure == 'depth_max' and model == 'distance',expected,1,8.41,2
-Table 2,"Maximum depth, distance, p",null_models_A.csv,measure == 'depth_max' and model == 'distance',p,1,0.002,3
-Table 2,"Maximum depth, strict",null_models_A.csv,measure == 'depth_max' and model == 'strict',expected,1,8.32,2
-Table 2,"Maximum depth, strict, p",null_models_A.csv,measure == 'depth_max' and model == 'strict',p,1,0.002,3
+Table 2,"Spread of ending depths (SD), observed",null_models_A.csv,measure == 'depth_sd' and model == 'degree',observed,1,1.57,2
+Table 2,"Spread of ending depths (SD), tree",null_models_A.csv,measure == 'depth_sd' and model == 'tree',expected,1,1.58,2
+Table 2,"Spread of ending depths (SD), tree, p",null_models_A.csv,measure == 'depth_sd' and model == 'tree',p,1,0.756,3
+Table 2,"Spread of ending depths (SD), late",null_models_A.csv,measure == 'depth_sd' and model == 'late',expected,1,1.55,2
+Table 2,"Spread of ending depths (SD), late, p",null_models_A.csv,measure == 'depth_sd' and model == 'late',p,1,0.655,3
+Table 2,"Spread of ending depths (SD), uniform",null_models_A.csv,measure == 'depth_sd' and model == 'uniform',expected,1,3.02,2
+Table 2,"Spread of ending depths (SD), uniform, p",null_models_A.csv,measure == 'depth_sd' and model == 'uniform',p,1,0.002,3
+Table 2,"Spread of ending depths (SD), distance",null_models_A.csv,measure == 'depth_sd' and model == 'distance',expected,1,1.81,2
+Table 2,"Spread of ending depths (SD), distance, p",null_models_A.csv,measure == 'depth_sd' and model == 'distance',p,1,0.002,3
+Table 2,"Spread of ending depths (SD), strict",null_models_A.csv,measure == 'depth_sd' and model == 'strict',expected,1,1.77,2
+Table 2,"Spread of ending depths (SD), strict, p",null_models_A.csv,measure == 'depth_sd' and model == 'strict',p,1,0.002,3
 Table 2,"Evenness of endings, observed",null_models_A.csv,measure == 'ending_evenness' and model == 'degree',observed,1,0.627,3
 Table 2,"Evenness of endings, tree",null_models_A.csv,measure == 'ending_evenness' and model == 'tree',expected,1,0.578,3
 Table 2,"Evenness of endings, tree, p",null_models_A.csv,measure == 'ending_evenness' and model == 'tree',p,1,0.002,3
-Table 2,"Evenness of endings, degree",null_models_A.csv,measure == 'ending_evenness' and model == 'degree',expected,1,0.351,3
-Table 2,"Evenness of endings, degree, p",null_models_A.csv,measure == 'ending_evenness' and model == 'degree',p,1,0.002,3
+Table 2,"Evenness of endings, late",null_models_A.csv,measure == 'ending_evenness' and model == 'late',expected,1,0.605,3
+Table 2,"Evenness of endings, late, p",null_models_A.csv,measure == 'ending_evenness' and model == 'late',p,1,0.090,3
+Table 2,"Evenness of endings, uniform",null_models_A.csv,measure == 'ending_evenness' and model == 'uniform',expected,1,0.329,3
+Table 2,"Evenness of endings, uniform, p",null_models_A.csv,measure == 'ending_evenness' and model == 'uniform',p,1,0.002,3
 Table 2,"Evenness of endings, distance",null_models_A.csv,measure == 'ending_evenness' and model == 'distance',expected,1,0.571,3
 Table 2,"Evenness of endings, distance, p",null_models_A.csv,measure == 'ending_evenness' and model == 'distance',p,1,0.002,3
 Table 2,"Evenness of endings, strict",null_models_A.csv,measure == 'ending_evenness' and model == 'strict',expected,1,0.577,3
@@ -47,507 +57,235 @@ Table 2,"Evenness of endings, strict, p",null_models_A.csv,measure == 'ending_ev
 Table 2,"Probability of likeliest ending, observed",null_models_A.csv,measure == 'likeliest_ending' and model == 'degree',observed,1,0.220,3
 Table 2,"Probability of likeliest ending, tree",null_models_A.csv,measure == 'likeliest_ending' and model == 'tree',expected,1,0.230,3
 Table 2,"Probability of likeliest ending, tree, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'tree',p,1,0.347,3
-Table 2,"Probability of likeliest ending, degree",null_models_A.csv,measure == 'likeliest_ending' and model == 'degree',expected,1,0.378,3
-Table 2,"Probability of likeliest ending, degree, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'degree',p,1,0.002,3
+Table 2,"Probability of likeliest ending, late",null_models_A.csv,measure == 'likeliest_ending' and model == 'late',expected,1,0.202,3
+Table 2,"Probability of likeliest ending, late, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'late',p,1,0.018,3
+Table 2,"Probability of likeliest ending, uniform",null_models_A.csv,measure == 'likeliest_ending' and model == 'uniform',expected,1,0.377,3
+Table 2,"Probability of likeliest ending, uniform, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'uniform',p,1,0.002,3
 Table 2,"Probability of likeliest ending, distance",null_models_A.csv,measure == 'likeliest_ending' and model == 'distance',expected,1,0.245,3
 Table 2,"Probability of likeliest ending, distance, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'distance',p,1,0.002,3
 Table 2,"Probability of likeliest ending, strict",null_models_A.csv,measure == 'likeliest_ending' and model == 'strict',expected,1,0.243,3
 Table 2,"Probability of likeliest ending, strict, p",null_models_A.csv,measure == 'likeliest_ending' and model == 'strict',p,1,0.002,3
-Table 2,"Compactness (pages), observed",null_models_A.csv,measure == 'compactness' and model == 'degree',observed,1,0.168,3
-Table 2,"Compactness (pages), degree",null_models_A.csv,measure == 'compactness' and model == 'degree',expected,1,0.210,3
-Table 2,"Compactness (pages), degree, p",null_models_A.csv,measure == 'compactness' and model == 'degree',p,1,0.002,3
-Table 2,"Compactness (pages), distance",null_models_A.csv,measure == 'compactness' and model == 'distance',expected,1,0.175,3
-Table 2,"Compactness (pages), distance, p",null_models_A.csv,measure == 'compactness' and model == 'distance',p,1,0.002,3
-Table 2,"Compactness (pages), strict",null_models_A.csv,measure == 'compactness' and model == 'strict',expected,1,0.170,3
-Table 2,"Compactness (pages), strict, p",null_models_A.csv,measure == 'compactness' and model == 'strict',p,1,0.186,3
 Table 2,"Treeness, observed",null_models_A.csv,measure == 'treeness' and model == 'degree',observed,1,0.715,3
 Table 2,"Treeness, tree",null_models_A.csv,measure == 'treeness' and model == 'tree',expected,1,0.757,3
 Table 2,"Treeness, tree, p",null_models_A.csv,measure == 'treeness' and model == 'tree',p,1,0.002,3
-Table 2,"Treeness, degree",null_models_A.csv,measure == 'treeness' and model == 'degree',expected,1,0.634,3
-Table 2,"Treeness, degree, p",null_models_A.csv,measure == 'treeness' and model == 'degree',p,1,0.002,3
+Table 2,"Treeness, late",null_models_A.csv,measure == 'treeness' and model == 'late',expected,1,0.761,3
+Table 2,"Treeness, late, p",null_models_A.csv,measure == 'treeness' and model == 'late',p,1,0.002,3
+Table 2,"Treeness, uniform",null_models_A.csv,measure == 'treeness' and model == 'uniform',expected,1,0.662,3
+Table 2,"Treeness, uniform, p",null_models_A.csv,measure == 'treeness' and model == 'uniform',p,1,0.002,3
 Table 2,"Treeness, distance",null_models_A.csv,measure == 'treeness' and model == 'distance',expected,1,0.698,3
 Table 2,"Treeness, distance, p",null_models_A.csv,measure == 'treeness' and model == 'distance',p,1,0.026,3
 Table 2,"Treeness, strict",null_models_A.csv,measure == 'treeness' and model == 'strict',expected,1,0.690,3
 Table 2,"Treeness, strict, p",null_models_A.csv,measure == 'treeness' and model == 'strict',p,1,0.002,3
 Table 2,"Partial bottleneck, observed",null_models_A.csv,measure == 'partial_bottleneck' and model == 'degree',observed,1,0.190,3
-Table 2,"Partial bottleneck, degree",null_models_A.csv,measure == 'partial_bottleneck' and model == 'degree',expected,1,0.257,3
-Table 2,"Partial bottleneck, degree, p",null_models_A.csv,measure == 'partial_bottleneck' and model == 'degree',p,1,0.004,3
 Table 2,"Partial bottleneck, distance",null_models_A.csv,measure == 'partial_bottleneck' and model == 'distance',expected,1,0.203,3
 Table 2,"Partial bottleneck, distance, p",null_models_A.csv,measure == 'partial_bottleneck' and model == 'distance',p,1,0.208,3
 Table 2,"Partial bottleneck, strict",null_models_A.csv,measure == 'partial_bottleneck' and model == 'strict',expected,1,0.191,3
 Table 2,"Partial bottleneck, strict, p",null_models_A.csv,measure == 'partial_bottleneck' and model == 'strict',p,1,0.914,3
-Table 2,"Shortcut triads, observed",null_models_A.csv,measure == 'triad_030T' and model == 'degree',observed,1,0.467,3
-Table 2,"Shortcut triads, degree",null_models_A.csv,measure == 'triad_030T' and model == 'degree',expected,1,0.247,3
-Table 2,"Shortcut triads, degree, p",null_models_A.csv,measure == 'triad_030T' and model == 'degree',p,1,0.004,3
-Table 2,"Shortcut triads, distance",null_models_A.csv,measure == 'triad_030T' and model == 'distance',expected,1,0.310,3
-Table 2,"Shortcut triads, distance, p",null_models_A.csv,measure == 'triad_030T' and model == 'distance',p,1,0.002,3
-Table 2,"Shortcut triads, strict",null_models_A.csv,measure == 'triad_030T' and model == 'strict',expected,1,0.324,3
-Table 2,"Shortcut triads, strict, p",null_models_A.csv,measure == 'triad_030T' and model == 'strict',p,1,0.002,3
-Table 3,"Endings, median_main",collections_A.csv,measure == 'endings',median_main,1,22.0,1
-Table 3,"Endings, median_others",collections_A.csv,measure == 'endings',median_others,1,12.0,1
+Table 2,"Shortcuts, observed",null_models_A.csv,measure == 'triad_030T' and model == 'degree',observed,1,0.467,3
+Table 2,"Shortcuts, distance",null_models_A.csv,measure == 'triad_030T' and model == 'distance',expected,1,0.310,3
+Table 2,"Shortcuts, distance, p",null_models_A.csv,measure == 'triad_030T' and model == 'distance',p,1,0.002,3
+Table 2,"Shortcuts, strict",null_models_A.csv,measure == 'triad_030T' and model == 'strict',expected,1,0.324,3
+Table 2,"Shortcuts, strict, p",null_models_A.csv,measure == 'triad_030T' and model == 'strict',p,1,0.002,3
+Table 3,"Endings, median, 90",collections_A.csv,measure == 'endings',median_main,1,22.0,1
+Table 3,"Endings, median, others",collections_A.csv,measure == 'endings',median_others,1,12.0,1
 Table 3,"Endings, delta",collections_A.csv,measure == 'endings',delta,1,0.50,2
-Table 3,"Endings, ci_low",collections_A.csv,measure == 'endings',ci_low,1,0.30,2
-Table 3,"Endings, ci_high",collections_A.csv,measure == 'endings',ci_high,1,0.67,2
-Table 3,"Decisions, median_main",collections_A.csv,measure == 'decisions',median_main,1,22.0,1
-Table 3,"Decisions, median_others",collections_A.csv,measure == 'decisions',median_others,1,13.0,1
+Table 3,"Endings, low",collections_A.csv,measure == 'endings',ci_low,1,0.30,2
+Table 3,"Endings, high",collections_A.csv,measure == 'endings',ci_high,1,0.67,2
+Table 3,"Decisions, median, 90",collections_A.csv,measure == 'decisions',median_main,1,22.0,1
+Table 3,"Decisions, median, others",collections_A.csv,measure == 'decisions',median_others,1,13.0,1
 Table 3,"Decisions, delta",collections_A.csv,measure == 'decisions',delta,1,0.39,2
-Table 3,"Decisions, ci_low",collections_A.csv,measure == 'decisions',ci_low,1,0.19,2
-Table 3,"Decisions, ci_high",collections_A.csv,measure == 'decisions',ci_high,1,0.56,2
-Table 3,"Mean depth of endings, median_main",collections_A.csv,measure == 'depth_mean',median_main,1,5.22,2
-Table 3,"Mean depth of endings, median_others",collections_A.csv,measure == 'depth_mean',median_others,1,4.43,2
+Table 3,"Decisions, low",collections_A.csv,measure == 'decisions',ci_low,1,0.19,2
+Table 3,"Decisions, high",collections_A.csv,measure == 'decisions',ci_high,1,0.56,2
+Table 3,"Mean depth of endings, median, 90",collections_A.csv,measure == 'depth_mean',median_main,1,5.22,2
+Table 3,"Mean depth of endings, median, others",collections_A.csv,measure == 'depth_mean',median_others,1,4.43,2
 Table 3,"Mean depth of endings, delta",collections_A.csv,measure == 'depth_mean',delta,1,0.33,2
-Table 3,"Mean depth of endings, ci_low",collections_A.csv,measure == 'depth_mean',ci_low,1,0.15,2
-Table 3,"Mean depth of endings, ci_high",collections_A.csv,measure == 'depth_mean',ci_high,1,0.49,2
-Table 3,"Decisions per reading, median_main",collections_A.csv,measure == 'decisions_per_reading',median_main,1,3.88,2
-Table 3,"Decisions per reading, median_others",collections_A.csv,measure == 'decisions_per_reading',median_others,1,3.25,2
+Table 3,"Mean depth of endings, low",collections_A.csv,measure == 'depth_mean',ci_low,1,0.15,2
+Table 3,"Mean depth of endings, high",collections_A.csv,measure == 'depth_mean',ci_high,1,0.49,2
+Table 3,"Decisions per reading, median, 90",collections_A.csv,measure == 'decisions_per_reading',median_main,1,3.88,2
+Table 3,"Decisions per reading, median, others",collections_A.csv,measure == 'decisions_per_reading',median_others,1,3.25,2
 Table 3,"Decisions per reading, delta",collections_A.csv,measure == 'decisions_per_reading',delta,1,0.29,2
-Table 3,"Decisions per reading, ci_low",collections_A.csv,measure == 'decisions_per_reading',ci_low,1,0.12,2
-Table 3,"Decisions per reading, ci_high",collections_A.csv,measure == 'decisions_per_reading',ci_high,1,0.46,2
-Table 3,"Treeness, median_main",collections_A.csv,measure == 'treeness',median_main,1,0.715,3
-Table 3,"Treeness, median_others",collections_A.csv,measure == 'treeness',median_others,1,0.649,3
+Table 3,"Decisions per reading, low",collections_A.csv,measure == 'decisions_per_reading',ci_low,1,0.12,2
+Table 3,"Decisions per reading, high",collections_A.csv,measure == 'decisions_per_reading',ci_high,1,0.46,2
+Table 3,"Treeness, median, 90",collections_A.csv,measure == 'treeness',median_main,1,0.715,3
+Table 3,"Treeness, median, others",collections_A.csv,measure == 'treeness',median_others,1,0.649,3
 Table 3,"Treeness, delta",collections_A.csv,measure == 'treeness',delta,1,0.25,2
-Table 3,"Treeness, ci_low",collections_A.csv,measure == 'treeness',ci_low,1,0.09,2
-Table 3,"Treeness, ci_high",collections_A.csv,measure == 'treeness',ci_high,1,0.41,2
-Table 3,"Pages, median_main",collections_A.csv,measure == 'pages',median_main,1,96.0,1
-Table 3,"Pages, median_others",collections_A.csv,measure == 'pages',median_others,1,91.0,1
+Table 3,"Treeness, low",collections_A.csv,measure == 'treeness',ci_low,1,0.09,2
+Table 3,"Treeness, high",collections_A.csv,measure == 'treeness',ci_high,1,0.41,2
+Table 3,"Pages, median, 90",collections_A.csv,measure == 'pages',median_main,1,96.0,1
+Table 3,"Pages, median, others",collections_A.csv,measure == 'pages',median_others,1,91.0,1
 Table 3,"Pages, delta",collections_A.csv,measure == 'pages',delta,1,0.23,2
-Table 3,"Pages, ci_low",collections_A.csv,measure == 'pages',ci_low,1,-0.01,2
-Table 3,"Pages, ci_high",collections_A.csv,measure == 'pages',ci_high,1,0.43,2
-Table 3,"Options per decision, median_main",collections_A.csv,measure == 'options_per_decision',median_main,1,2.01,2
-Table 3,"Options per decision, median_others",collections_A.csv,measure == 'options_per_decision',median_others,1,2.02,2
-Table 3,"Options per decision, delta",collections_A.csv,measure == 'options_per_decision',delta,1,-0.08,2
-Table 3,"Options per decision, ci_low",collections_A.csv,measure == 'options_per_decision',ci_low,1,-0.22,2
-Table 3,"Options per decision, ci_high",collections_A.csv,measure == 'options_per_decision',ci_high,1,0.06,2
-Table 3,"Pages per reading, median_main",collections_A.csv,measure == 'pages_per_reading',median_main,1,12.91,2
-Table 3,"Pages per reading, median_others",collections_A.csv,measure == 'pages_per_reading',median_others,1,14.72,2
+Table 3,"Pages, low",collections_A.csv,measure == 'pages',ci_low,1,-0.01,2
+Table 3,"Pages, high",collections_A.csv,measure == 'pages',ci_high,1,0.43,2
+Table 3,"Pages per reading, median, 90",collections_A.csv,measure == 'pages_per_reading',median_main,1,12.91,2
+Table 3,"Pages per reading, median, others",collections_A.csv,measure == 'pages_per_reading',median_others,1,14.72,2
 Table 3,"Pages per reading, delta",collections_A.csv,measure == 'pages_per_reading',delta,1,-0.12,2
-Table 3,"Pages per reading, ci_low",collections_A.csv,measure == 'pages_per_reading',ci_low,1,-0.34,2
-Table 3,"Pages per reading, ci_high",collections_A.csv,measure == 'pages_per_reading',ci_high,1,0.11,2
-Table 3,"Probability of likeliest ending, median_main",collections_A.csv,measure == 'likeliest_ending',median_main,1,0.234,3
-Table 3,"Probability of likeliest ending, median_others",collections_A.csv,measure == 'likeliest_ending',median_others,1,0.250,3
-Table 3,"Probability of likeliest ending, delta",collections_A.csv,measure == 'likeliest_ending',delta,1,-0.28,2
-Table 3,"Probability of likeliest ending, ci_low",collections_A.csv,measure == 'likeliest_ending',ci_low,1,-0.43,2
-Table 3,"Probability of likeliest ending, ci_high",collections_A.csv,measure == 'likeliest_ending',ci_high,1,-0.11,2
-Table 3,"Reconverging options, median_main",collections_A.csv,measure == 'reconverging_options',median_main,1,0.026,3
-Table 3,"Reconverging options, median_others",collections_A.csv,measure == 'reconverging_options',median_others,1,0.071,3
-Table 3,"Reconverging options, delta",collections_A.csv,measure == 'reconverging_options',delta,1,-0.31,2
-Table 3,"Reconverging options, ci_low",collections_A.csv,measure == 'reconverging_options',ci_low,1,-0.48,2
-Table 3,"Reconverging options, ci_high",collections_A.csv,measure == 'reconverging_options',ci_high,1,-0.14,2
-Table 3,"Compactness (pages), median_main",collections_A.csv,measure == 'compactness',median_main,1,0.157,3
-Table 3,"Compactness (pages), median_others",collections_A.csv,measure == 'compactness',median_others,1,0.194,3
+Table 3,"Pages per reading, low",collections_A.csv,measure == 'pages_per_reading',ci_low,1,-0.34,2
+Table 3,"Pages per reading, high",collections_A.csv,measure == 'pages_per_reading',ci_high,1,0.11,2
+Table 3,"Reconvergence, median, 90",collections_A.csv,measure == 'reconverging_options',median_main,1,0.026,3
+Table 3,"Reconvergence, median, others",collections_A.csv,measure == 'reconverging_options',median_others,1,0.071,3
+Table 3,"Reconvergence, delta",collections_A.csv,measure == 'reconverging_options',delta,1,-0.31,2
+Table 3,"Reconvergence, low",collections_A.csv,measure == 'reconverging_options',ci_low,1,-0.48,2
+Table 3,"Reconvergence, high",collections_A.csv,measure == 'reconverging_options',ci_high,1,-0.14,2
+Table 3,"Compactness (pages), median, 90",collections_A.csv,measure == 'compactness',median_main,1,0.157,3
+Table 3,"Compactness (pages), median, others",collections_A.csv,measure == 'compactness',median_others,1,0.194,3
 Table 3,"Compactness (pages), delta",collections_A.csv,measure == 'compactness',delta,1,-0.34,2
-Table 3,"Compactness (pages), ci_low",collections_A.csv,measure == 'compactness',ci_low,1,-0.50,2
-Table 3,"Compactness (pages), ci_high",collections_A.csv,measure == 'compactness',ci_high,1,-0.17,2
-Table 3,"Stratum (pages), median_main",collections_A.csv,measure == 'stratum',median_main,1,0.098,3
-Table 3,"Stratum (pages), median_others",collections_A.csv,measure == 'stratum',median_others,1,0.173,3
+Table 3,"Compactness (pages), low",collections_A.csv,measure == 'compactness',ci_low,1,-0.50,2
+Table 3,"Compactness (pages), high",collections_A.csv,measure == 'compactness',ci_high,1,-0.17,2
+Table 3,"Stratum (pages), median, 90",collections_A.csv,measure == 'stratum',median_main,1,0.098,3
+Table 3,"Stratum (pages), median, others",collections_A.csv,measure == 'stratum',median_others,1,0.173,3
 Table 3,"Stratum (pages), delta",collections_A.csv,measure == 'stratum',delta,1,-0.34,2
-Table 3,"Stratum (pages), ci_low",collections_A.csv,measure == 'stratum',ci_low,1,-0.50,2
-Table 3,"Stratum (pages), ci_high",collections_A.csv,measure == 'stratum',ci_high,1,-0.15,2
-Table 4,"1976–1983, books",medians_by_period.csv,period == '1976-1983',books,1,24,0
-Table 4,"1976–1983, pages",medians_by_period.csv,period == '1976-1983',pages,1,97.5,1
-Table 4,"1976–1983, decisions",medians_by_period.csv,period == '1976-1983',decisions,1,29,0
-Table 4,"1976–1983, endings",medians_by_period.csv,period == '1976-1983',endings,1,28,0
-Table 4,"1976–1983, pages_per_reading",medians_by_period.csv,period == '1976-1983',pages_per_reading,1,10.6,1
-Table 4,"1984–1986, books",medians_by_period.csv,period == '1984-1986',books,1,34,0
-Table 4,"1984–1986, pages",medians_by_period.csv,period == '1984-1986',pages,1,97,0
-Table 4,"1984–1986, decisions",medians_by_period.csv,period == '1984-1986',decisions,1,22,0
-Table 4,"1984–1986, endings",medians_by_period.csv,period == '1984-1986',endings,1,22,0
-Table 4,"1984–1986, pages_per_reading",medians_by_period.csv,period == '1984-1986',pages_per_reading,1,12.3,1
-Table 4,"1987–1990, books",medians_by_period.csv,period == '1987-1990',books,1,13,0
-Table 4,"1987–1990, pages",medians_by_period.csv,period == '1987-1990',pages,1,96,0
-Table 4,"1987–1990, decisions",medians_by_period.csv,period == '1987-1990',decisions,1,20,0
-Table 4,"1987–1990, endings",medians_by_period.csv,period == '1987-1990',endings,1,21,0
-Table 4,"1987–1990, pages_per_reading",medians_by_period.csv,period == '1987-1990',pages_per_reading,1,14.3,1
-Table 4,"1991–1996, books",medians_by_period.csv,period == '1991-1996',books,1,19,0
-Table 4,"1991–1996, pages",medians_by_period.csv,period == '1991-1996',pages,1,94,0
-Table 4,"1991–1996, decisions",medians_by_period.csv,period == '1991-1996',decisions,1,11,0
-Table 4,"1991–1996, endings",medians_by_period.csv,period == '1991-1996',endings,1,13,0
-Table 4,"1991–1996, pages_per_reading",medians_by_period.csv,period == '1991-1996',pages_per_reading,1,19.8,1
-Table 5,"Pages, median_main",adams_2019.csv,measure == 'pages',median_main,1,96,0
-Table 5,"Pages, r_main",adams_2019.csv,measure == 'pages',r_main,1,-0.37,2
-Table 5,"Pages, ci_low",adams_2019.csv,measure == 'pages',ci_low,1,-0.54,2
-Table 5,"Pages, ci_high",adams_2019.csv,measure == 'pages',ci_high,1,-0.18,2
-Table 5,"Endings, median_main",adams_2019.csv,measure == 'endings',median_main,1,22,0
-Table 5,"Endings, r_main",adams_2019.csv,measure == 'endings',r_main,1,-0.77,2
-Table 5,"Endings, ci_low",adams_2019.csv,measure == 'endings',ci_low,1,-0.85,2
-Table 5,"Endings, ci_high",adams_2019.csv,measure == 'endings',ci_high,1,-0.68,2
-Table 5,"Decision pages, median_main",adams_2019.csv,measure == 'decision_pages',median_main,1,22,0
-Table 5,"Decision pages, r_main",adams_2019.csv,measure == 'decision_pages',r_main,1,-0.80,2
-Table 5,"Decision pages, ci_low",adams_2019.csv,measure == 'decision_pages',ci_low,1,-0.86,2
-Table 5,"Decision pages, ci_high",adams_2019.csv,measure == 'decision_pages',ci_high,1,-0.71,2
-Table 5,"Shortest reading (pages), median_main",adams_2019.csv,measure == 'shortest_reading',median_main,1,9,0
-Table 5,"Shortest reading (pages), r_main",adams_2019.csv,measure == 'shortest_reading',r_main,1,0.62,2
-Table 5,"Shortest reading (pages), ci_low",adams_2019.csv,measure == 'shortest_reading',ci_low,1,0.47,2
-Table 5,"Shortest reading (pages), ci_high",adams_2019.csv,measure == 'shortest_reading',ci_high,1,0.73,2
-Table 5,"Longest reading (pages), median_main",adams_2019.csv,measure == 'longest_reading',median_main,1,27,0
-Table 5,"Longest reading (pages), r_main",adams_2019.csv,measure == 'longest_reading',r_main,1,0.57,2
-Table 5,"Longest reading (pages), ci_low",adams_2019.csv,measure == 'longest_reading',ci_low,1,0.41,2
-Table 5,"Longest reading (pages), ci_high",adams_2019.csv,measure == 'longest_reading',ci_high,1,0.70,2
-Table 6,"Works, Large tree",groups_medians.csv,group == 'Large tree',works,1,248,0
-Table 6,"Works, Small tree",groups_medians.csv,group == 'Small tree',works,1,259,0
-Table 6,"Works, Reconverging",groups_medians.csv,group == 'Reconverging',works,1,136,0
-Table 6,"Works, Looping",groups_medians.csv,group == 'Looping',works,1,34,0
-Table 6,"Pages, Large tree",groups_medians.csv,group == 'Large tree',pages,1,104,0
-Table 6,"Pages, Small tree",groups_medians.csv,group == 'Small tree',pages,1,76,0
-Table 6,"Pages, Reconverging",groups_medians.csv,group == 'Reconverging',pages,1,94,0
-Table 6,"Pages, Looping",groups_medians.csv,group == 'Looping',pages,1,101,0
-Table 6,"Decisions, Large tree",groups_medians.csv,group == 'Large tree',decisions,1,24,0
-Table 6,"Decisions, Small tree",groups_medians.csv,group == 'Small tree',decisions,1,9,0
-Table 6,"Decisions, Reconverging",groups_medians.csv,group == 'Reconverging',decisions,1,20,0
-Table 6,"Decisions, Looping",groups_medians.csv,group == 'Looping',decisions,1,13,0
-Table 6,"Endings, Large tree",groups_medians.csv,group == 'Large tree',endings,1,25,0
-Table 6,"Endings, Small tree",groups_medians.csv,group == 'Small tree',endings,1,10,0
-Table 6,"Endings, Reconverging",groups_medians.csv,group == 'Reconverging',endings,1,14,0
-Table 6,"Endings, Looping",groups_medians.csv,group == 'Looping',endings,1,1,0
-Table 6,"Reconverging options, Large tree",groups_medians.csv,group == 'Large tree',reconverging_options,1,0.03,2
-Table 6,"Reconverging options, Small tree",groups_medians.csv,group == 'Small tree',reconverging_options,1,0.00,2
-Table 6,"Reconverging options, Reconverging",groups_medians.csv,group == 'Reconverging',reconverging_options,1,0.23,2
-Table 6,"Reconverging options, Looping",groups_medians.csv,group == 'Looping',reconverging_options,1,0.51,2
-Table 6,"Nodes in loops, Large tree",groups_medians.csv,group == 'Large tree',share_in_loops,1,0.00,2
-Table 6,"Nodes in loops, Small tree",groups_medians.csv,group == 'Small tree',share_in_loops,1,0.00,2
-Table 6,"Nodes in loops, Reconverging",groups_medians.csv,group == 'Reconverging',share_in_loops,1,0.00,2
-Table 6,"Nodes in loops, Looping",groups_medians.csv,group == 'Looping',share_in_loops,1,0.83,2
-Table 6,"Treeness, Large tree",groups_medians.csv,group == 'Large tree',treeness,1,0.73,2
-Table 6,"Treeness, Small tree",groups_medians.csv,group == 'Small tree',treeness,1,0.71,2
-Table 6,"Treeness, Reconverging",groups_medians.csv,group == 'Reconverging',treeness,1,0.44,2
-Table 6,"Treeness, Looping",groups_medians.csv,group == 'Looping',treeness,1,0.00,2
-Table 7,"Year only, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'year',balanced_accuracy,100,29,0
-Table 7,"Year only, ci_low",recognition.csv,problem == '18 collections' and features == 'year',ci_low,100,26,0
-Table 7,"Year only, ci_high",recognition.csv,problem == '18 collections' and features == 'year',ci_high,100,32,0
-Table 7,"Types of ending only, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'types of ending',balanced_accuracy,100,33,0
-Table 7,"Types of ending only, ci_low",recognition.csv,problem == '18 collections' and features == 'types of ending',ci_low,100,30,0
-Table 7,"Types of ending only, ci_high",recognition.csv,problem == '18 collections' and features == 'types of ending',ci_high,100,37,0
-Table 7,"Shape only, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'shape',balanced_accuracy,100,51,0
-Table 7,"Shape only, ci_low",recognition.csv,problem == '18 collections' and features == 'shape',ci_low,100,46,0
-Table 7,"Shape only, ci_high",recognition.csv,problem == '18 collections' and features == 'shape',ci_high,100,55,0
-Table 7,"Size only, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'size',balanced_accuracy,100,61,0
-Table 7,"Size only, ci_low",recognition.csv,problem == '18 collections' and features == 'size',ci_low,100,57,0
-Table 7,"Size only, ci_high",recognition.csv,problem == '18 collections' and features == 'size',ci_high,100,66,0
-Table 7,"Size and shape, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'size and shape',balanced_accuracy,100,62,0
-Table 7,"Size and shape, ci_low",recognition.csv,problem == '18 collections' and features == 'size and shape',ci_low,100,57,0
-Table 7,"Size and shape, ci_high",recognition.csv,problem == '18 collections' and features == 'size and shape',ci_high,100,67,0
-Table 7,"Size, shape and types of ending, balanced_accuracy",recognition.csv,"problem == '18 collections' and features == 'size, shape and types of ending'",balanced_accuracy,100,64,0
-Table 7,"Size, shape and types of ending, ci_low",recognition.csv,"problem == '18 collections' and features == 'size, shape and types of ending'",ci_low,100,61,0
-Table 7,"Size, shape and types of ending, ci_high",recognition.csv,"problem == '18 collections' and features == 'size, shape and types of ending'",ci_high,100,69,0
-Table 7,"Year and size, balanced_accuracy",recognition.csv,problem == '18 collections' and features == 'year and size',balanced_accuracy,100,71,0
-Table 7,"Year and size, ci_low",recognition.csv,problem == '18 collections' and features == 'year and size',ci_low,100,66,0
-Table 7,"Year and size, ci_high",recognition.csv,problem == '18 collections' and features == 'year and size',ci_high,100,76,0
-Table 8,"Extremely randomised trees, size, balanced_accuracy",models_with_endings.csv,model == 'Extremely randomised trees' and features == 'size',balanced_accuracy,100,63,0
-Table 8,"Extremely randomised trees, size, ci_low",models_with_endings.csv,model == 'Extremely randomised trees' and features == 'size',ci_low,100,58,0
-Table 8,"Extremely randomised trees, size, ci_high",models_with_endings.csv,model == 'Extremely randomised trees' and features == 'size',ci_high,100,67,0
-Table 8,"Extremely randomised trees, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",balanced_accuracy,100,71,0
-Table 8,"Extremely randomised trees, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_low,100,66,0
-Table 8,"Extremely randomised trees, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_high,100,75,0
-Table 8,"Extremely randomised trees, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,77,0
-Table 8,"Extremely randomised trees, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'year, size, shape and types of ending'",ci_low,100,73,0
-Table 8,"Extremely randomised trees, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'year, size, shape and types of ending'",ci_high,100,81,0
-Table 8,"Extremely randomised trees, gain from shape, difference",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'shape',difference,100,4,0
-Table 8,"Extremely randomised trees, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'shape',ci_low,100,0,0
-Table 8,"Extremely randomised trees, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'shape',ci_high,100,8,0
-Table 8,"Extremely randomised trees, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'types of ending',difference,100,4,0
-Table 8,"Extremely randomised trees, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'types of ending',ci_low,100,1,0
-Table 8,"Extremely randomised trees, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'types of ending',ci_high,100,7,0
-Table 8,"Random forest, size, balanced_accuracy",models_with_endings.csv,model == 'Random forest' and features == 'size',balanced_accuracy,100,60,0
-Table 8,"Random forest, size, ci_low",models_with_endings.csv,model == 'Random forest' and features == 'size',ci_low,100,56,0
-Table 8,"Random forest, size, ci_high",models_with_endings.csv,model == 'Random forest' and features == 'size',ci_high,100,65,0
-Table 8,"Random forest, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Random forest' and features == 'size, shape and types of ending'",balanced_accuracy,100,67,0
-Table 8,"Random forest, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Random forest' and features == 'size, shape and types of ending'",ci_low,100,63,0
-Table 8,"Random forest, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Random forest' and features == 'size, shape and types of ending'",ci_high,100,72,0
-Table 8,"Random forest, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Random forest' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,73,0
-Table 8,"Random forest, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Random forest' and features == 'year, size, shape and types of ending'",ci_low,100,69,0
-Table 8,"Random forest, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Random forest' and features == 'year, size, shape and types of ending'",ci_high,100,78,0
-Table 8,"Random forest, gain from shape, difference",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'shape',difference,100,4,0
-Table 8,"Random forest, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'shape',ci_low,100,0,0
-Table 8,"Random forest, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'shape',ci_high,100,7,0
-Table 8,"Random forest, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'types of ending',difference,100,3,0
-Table 8,"Random forest, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'types of ending',ci_low,100,0,0
-Table 8,"Random forest, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'types of ending',ci_high,100,6,0
-Table 8,"Gradient boosting, size, balanced_accuracy",models_with_endings.csv,model == 'Gradient boosting' and features == 'size',balanced_accuracy,100,56,0
-Table 8,"Gradient boosting, size, ci_low",models_with_endings.csv,model == 'Gradient boosting' and features == 'size',ci_low,100,51,0
-Table 8,"Gradient boosting, size, ci_high",models_with_endings.csv,model == 'Gradient boosting' and features == 'size',ci_high,100,60,0
-Table 8,"Gradient boosting, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Gradient boosting' and features == 'size, shape and types of ending'",balanced_accuracy,100,64,0
-Table 8,"Gradient boosting, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Gradient boosting' and features == 'size, shape and types of ending'",ci_low,100,60,0
-Table 8,"Gradient boosting, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Gradient boosting' and features == 'size, shape and types of ending'",ci_high,100,69,0
-Table 8,"Gradient boosting, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Gradient boosting' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,70,0
-Table 8,"Gradient boosting, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Gradient boosting' and features == 'year, size, shape and types of ending'",ci_low,100,66,0
-Table 8,"Gradient boosting, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Gradient boosting' and features == 'year, size, shape and types of ending'",ci_high,100,74,0
-Table 8,"Gradient boosting, gain from shape, difference",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'shape',difference,100,6,0
-Table 8,"Gradient boosting, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'shape',ci_low,100,2,0
-Table 8,"Gradient boosting, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'shape',ci_high,100,9,0
-Table 8,"Gradient boosting, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'types of ending',difference,100,3,0
-Table 8,"Gradient boosting, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'types of ending',ci_low,100,0,0
-Table 8,"Gradient boosting, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'types of ending',ci_high,100,6,0
-Table 8,"Linear discriminant, size, balanced_accuracy",models_with_endings.csv,model == 'Linear discriminant' and features == 'size',balanced_accuracy,100,62,0
-Table 8,"Linear discriminant, size, ci_low",models_with_endings.csv,model == 'Linear discriminant' and features == 'size',ci_low,100,57,0
-Table 8,"Linear discriminant, size, ci_high",models_with_endings.csv,model == 'Linear discriminant' and features == 'size',ci_high,100,67,0
-Table 8,"Linear discriminant, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Linear discriminant' and features == 'size, shape and types of ending'",balanced_accuracy,100,64,0
-Table 8,"Linear discriminant, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Linear discriminant' and features == 'size, shape and types of ending'",ci_low,100,59,0
-Table 8,"Linear discriminant, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Linear discriminant' and features == 'size, shape and types of ending'",ci_high,100,68,0
-Table 8,"Linear discriminant, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Linear discriminant' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,70,0
-Table 8,"Linear discriminant, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Linear discriminant' and features == 'year, size, shape and types of ending'",ci_low,100,65,0
-Table 8,"Linear discriminant, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Linear discriminant' and features == 'year, size, shape and types of ending'",ci_high,100,75,0
-Table 8,"Linear discriminant, gain from shape, difference",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'shape',difference,100,1,0
-Table 8,"Linear discriminant, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'shape',ci_low,100,-5,0
-Table 8,"Linear discriminant, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'shape',ci_high,100,6,0
-Table 8,"Linear discriminant, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'types of ending',difference,100,1,0
-Table 8,"Linear discriminant, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'types of ending',ci_low,100,-3,0
-Table 8,"Linear discriminant, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Linear discriminant' and gain_from == 'types of ending',ci_high,100,6,0
-Table 8,"Naive Bayes, size, balanced_accuracy",models_with_endings.csv,model == 'Naive Bayes' and features == 'size',balanced_accuracy,100,59,0
-Table 8,"Naive Bayes, size, ci_low",models_with_endings.csv,model == 'Naive Bayes' and features == 'size',ci_low,100,54,0
-Table 8,"Naive Bayes, size, ci_high",models_with_endings.csv,model == 'Naive Bayes' and features == 'size',ci_high,100,64,0
-Table 8,"Naive Bayes, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Naive Bayes' and features == 'size, shape and types of ending'",balanced_accuracy,100,60,0
-Table 8,"Naive Bayes, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Naive Bayes' and features == 'size, shape and types of ending'",ci_low,100,55,0
-Table 8,"Naive Bayes, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Naive Bayes' and features == 'size, shape and types of ending'",ci_high,100,64,0
-Table 8,"Naive Bayes, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Naive Bayes' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,65,0
-Table 8,"Naive Bayes, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Naive Bayes' and features == 'year, size, shape and types of ending'",ci_low,100,60,0
-Table 8,"Naive Bayes, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Naive Bayes' and features == 'year, size, shape and types of ending'",ci_high,100,70,0
-Table 8,"Naive Bayes, gain from shape, difference",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'shape',difference,100,-2,0
-Table 8,"Naive Bayes, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'shape',ci_low,100,-7,0
-Table 8,"Naive Bayes, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'shape',ci_high,100,3,0
-Table 8,"Naive Bayes, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'types of ending',difference,100,2,0
-Table 8,"Naive Bayes, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'types of ending',ci_low,100,-2,0
-Table 8,"Naive Bayes, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Naive Bayes' and gain_from == 'types of ending',ci_high,100,7,0
-Table 8,"Logistic regression, size, balanced_accuracy",models_with_endings.csv,model == 'Logistic regression' and features == 'size',balanced_accuracy,100,58,0
-Table 8,"Logistic regression, size, ci_low",models_with_endings.csv,model == 'Logistic regression' and features == 'size',ci_low,100,53,0
-Table 8,"Logistic regression, size, ci_high",models_with_endings.csv,model == 'Logistic regression' and features == 'size',ci_high,100,63,0
-Table 8,"Logistic regression, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Logistic regression' and features == 'size, shape and types of ending'",balanced_accuracy,100,59,0
-Table 8,"Logistic regression, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Logistic regression' and features == 'size, shape and types of ending'",ci_low,100,55,0
-Table 8,"Logistic regression, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Logistic regression' and features == 'size, shape and types of ending'",ci_high,100,64,0
-Table 8,"Logistic regression, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Logistic regression' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,63,0
-Table 8,"Logistic regression, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Logistic regression' and features == 'year, size, shape and types of ending'",ci_low,100,58,0
-Table 8,"Logistic regression, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Logistic regression' and features == 'year, size, shape and types of ending'",ci_high,100,68,0
-Table 8,"Logistic regression, gain from shape, difference",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'shape',difference,100,1,0
-Table 8,"Logistic regression, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'shape',ci_low,100,-5,0
-Table 8,"Logistic regression, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'shape',ci_high,100,7,0
-Table 8,"Logistic regression, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'types of ending',difference,100,1,0
-Table 8,"Logistic regression, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'types of ending',ci_low,100,-4,0
-Table 8,"Logistic regression, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Logistic regression' and gain_from == 'types of ending',ci_high,100,5,0
-Table 8,"Support vectors (radial), size, balanced_accuracy",models_with_endings.csv,model == 'Support vectors (radial)' and features == 'size',balanced_accuracy,100,60,0
-Table 8,"Support vectors (radial), size, ci_low",models_with_endings.csv,model == 'Support vectors (radial)' and features == 'size',ci_low,100,56,0
-Table 8,"Support vectors (radial), size, ci_high",models_with_endings.csv,model == 'Support vectors (radial)' and features == 'size',ci_high,100,65,0
-Table 8,"Support vectors (radial), size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'size, shape and types of ending'",balanced_accuracy,100,59,0
-Table 8,"Support vectors (radial), size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'size, shape and types of ending'",ci_low,100,55,0
-Table 8,"Support vectors (radial), size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'size, shape and types of ending'",ci_high,100,63,0
-Table 8,"Support vectors (radial), year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,65,0
-Table 8,"Support vectors (radial), year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'year, size, shape and types of ending'",ci_low,100,61,0
-Table 8,"Support vectors (radial), year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Support vectors (radial)' and features == 'year, size, shape and types of ending'",ci_high,100,70,0
-Table 8,"Support vectors (radial), gain from shape, difference",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'shape',difference,100,-2,0
-Table 8,"Support vectors (radial), gain from shape, ci_low",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'shape',ci_low,100,-7,0
-Table 8,"Support vectors (radial), gain from shape, ci_high",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'shape',ci_high,100,3,0
-Table 8,"Support vectors (radial), gain from types of ending, difference",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'types of ending',difference,100,0,0
-Table 8,"Support vectors (radial), gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'types of ending',ci_low,100,-4,0
-Table 8,"Support vectors (radial), gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Support vectors (radial)' and gain_from == 'types of ending',ci_high,100,4,0
-Table 8,"Neural network, size, balanced_accuracy",models_with_endings.csv,model == 'Neural network' and features == 'size',balanced_accuracy,100,37,0
-Table 8,"Neural network, size, ci_low",models_with_endings.csv,model == 'Neural network' and features == 'size',ci_low,100,34,0
-Table 8,"Neural network, size, ci_high",models_with_endings.csv,model == 'Neural network' and features == 'size',ci_high,100,41,0
-Table 8,"Neural network, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Neural network' and features == 'size, shape and types of ending'",balanced_accuracy,100,54,0
-Table 8,"Neural network, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Neural network' and features == 'size, shape and types of ending'",ci_low,100,50,0
-Table 8,"Neural network, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Neural network' and features == 'size, shape and types of ending'",ci_high,100,59,0
-Table 8,"Neural network, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Neural network' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,60,0
-Table 8,"Neural network, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Neural network' and features == 'year, size, shape and types of ending'",ci_low,100,56,0
-Table 8,"Neural network, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Neural network' and features == 'year, size, shape and types of ending'",ci_high,100,65,0
-Table 8,"Neural network, gain from shape, difference",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'shape',difference,100,16,0
-Table 8,"Neural network, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'shape',ci_low,100,11,0
-Table 8,"Neural network, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'shape',ci_high,100,21,0
-Table 8,"Neural network, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'types of ending',difference,100,1,0
-Table 8,"Neural network, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'types of ending',ci_low,100,-3,0
-Table 8,"Neural network, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Neural network' and gain_from == 'types of ending',ci_high,100,5,0
-Table 8,"Decision tree, size, balanced_accuracy",models_with_endings.csv,model == 'Decision tree' and features == 'size',balanced_accuracy,100,56,0
-Table 8,"Decision tree, size, ci_low",models_with_endings.csv,model == 'Decision tree' and features == 'size',ci_low,100,51,0
-Table 8,"Decision tree, size, ci_high",models_with_endings.csv,model == 'Decision tree' and features == 'size',ci_high,100,60,0
-Table 8,"Decision tree, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Decision tree' and features == 'size, shape and types of ending'",balanced_accuracy,100,54,0
-Table 8,"Decision tree, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Decision tree' and features == 'size, shape and types of ending'",ci_low,100,49,0
-Table 8,"Decision tree, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Decision tree' and features == 'size, shape and types of ending'",ci_high,100,58,0
-Table 8,"Decision tree, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Decision tree' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,58,0
-Table 8,"Decision tree, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Decision tree' and features == 'year, size, shape and types of ending'",ci_low,100,53,0
-Table 8,"Decision tree, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Decision tree' and features == 'year, size, shape and types of ending'",ci_high,100,62,0
-Table 8,"Decision tree, gain from shape, difference",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'shape',difference,100,-1,0
-Table 8,"Decision tree, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'shape',ci_low,100,-5,0
-Table 8,"Decision tree, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'shape',ci_high,100,3,0
-Table 8,"Decision tree, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'types of ending',difference,100,-1,0
-Table 8,"Decision tree, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'types of ending',ci_low,100,-4,0
-Table 8,"Decision tree, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Decision tree' and gain_from == 'types of ending',ci_high,100,2,0
-Table 8,"Nearest neighbours, size, balanced_accuracy",models_with_endings.csv,model == 'Nearest neighbours' and features == 'size',balanced_accuracy,100,55,0
-Table 8,"Nearest neighbours, size, ci_low",models_with_endings.csv,model == 'Nearest neighbours' and features == 'size',ci_low,100,51,0
-Table 8,"Nearest neighbours, size, ci_high",models_with_endings.csv,model == 'Nearest neighbours' and features == 'size',ci_high,100,60,0
-Table 8,"Nearest neighbours, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'size, shape and types of ending'",balanced_accuracy,100,47,0
-Table 8,"Nearest neighbours, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'size, shape and types of ending'",ci_low,100,44,0
-Table 8,"Nearest neighbours, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'size, shape and types of ending'",ci_high,100,51,0
-Table 8,"Nearest neighbours, year, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'year, size, shape and types of ending'",balanced_accuracy,100,53,0
-Table 8,"Nearest neighbours, year, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'year, size, shape and types of ending'",ci_low,100,49,0
-Table 8,"Nearest neighbours, year, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Nearest neighbours' and features == 'year, size, shape and types of ending'",ci_high,100,58,0
-Table 8,"Nearest neighbours, gain from shape, difference",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'shape',difference,100,-8,0
-Table 8,"Nearest neighbours, gain from shape, ci_low",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'shape',ci_low,100,-13,0
-Table 8,"Nearest neighbours, gain from shape, ci_high",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'shape',ci_high,100,-3,0
-Table 8,"Nearest neighbours, gain from types of ending, difference",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'types of ending',difference,100,0,0
-Table 8,"Nearest neighbours, gain from types of ending, ci_low",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'types of ending',ci_low,100,-5,0
-Table 8,"Nearest neighbours, gain from types of ending, ci_high",models_gains_with_endings.csv,model == 'Nearest neighbours' and gain_from == 'types of ending',ci_high,100,5,0
-Table 9,"Pages, forest, shapley",shapley.csv,game == 'forest' and players == 'pages',shapley,100,19.5,1
-Table 9,"Pages, forest, ci_low",shapley.csv,game == 'forest' and players == 'pages',ci_low,100,17.1,1
-Table 9,"Pages, forest, ci_high",shapley.csv,game == 'forest' and players == 'pages',ci_high,100,21.9,1
-Table 9,"Pages, discriminant, shapley",shapley.csv,game == 'discriminant' and players == 'pages',shapley,100,13.9,1
-Table 9,"Pages, discriminant, ci_low",shapley.csv,game == 'discriminant' and players == 'pages',ci_low,100,12.1,1
-Table 9,"Pages, discriminant, ci_high",shapley.csv,game == 'discriminant' and players == 'pages',ci_high,100,15.7,1
-Table 9,"Pages, forest with year, shapley",shapley.csv,game == 'forest with year' and players == 'pages',shapley,100,18.0,1
-Table 9,"Pages, forest with year, ci_low",shapley.csv,game == 'forest with year' and players == 'pages',ci_low,100,15.8,1
-Table 9,"Pages, forest with year, ci_high",shapley.csv,game == 'forest with year' and players == 'pages',ci_high,100,20.3,1
-Table 9,"Pages, forest, structure only, shapley",shapley.csv,"game == 'forest, structure only' and players == 'pages'",shapley,100,18.9,1
-Table 9,"Pages, forest, structure only, ci_low",shapley.csv,"game == 'forest, structure only' and players == 'pages'",ci_low,100,16.3,1
-Table 9,"Pages, forest, structure only, ci_high",shapley.csv,"game == 'forest, structure only' and players == 'pages'",ci_high,100,21.3,1
-Table 9,"Shape, forest, shapley",shapley.csv,game == 'forest' and players == 'shape',shapley,100,18.5,1
-Table 9,"Shape, forest, ci_low",shapley.csv,game == 'forest' and players == 'shape',ci_low,100,15.6,1
-Table 9,"Shape, forest, ci_high",shapley.csv,game == 'forest' and players == 'shape',ci_high,100,21.6,1
-Table 9,"Shape, discriminant, shapley",shapley.csv,game == 'discriminant' and players == 'shape',shapley,100,20.5,1
-Table 9,"Shape, discriminant, ci_low",shapley.csv,game == 'discriminant' and players == 'shape',ci_low,100,16.9,1
-Table 9,"Shape, discriminant, ci_high",shapley.csv,game == 'discriminant' and players == 'shape',ci_high,100,24.0,1
-Table 9,"Shape, forest with year, shapley",shapley.csv,game == 'forest with year' and players == 'shape',shapley,100,15.5,1
-Table 9,"Shape, forest with year, ci_low",shapley.csv,game == 'forest with year' and players == 'shape',ci_low,100,12.6,1
-Table 9,"Shape, forest with year, ci_high",shapley.csv,game == 'forest with year' and players == 'shape',ci_high,100,18.5,1
-Table 9,"Shape, forest, structure only, shapley",shapley.csv,"game == 'forest, structure only' and players == 'shape'",shapley,100,22.4,1
-Table 9,"Shape, forest, structure only, ci_low",shapley.csv,"game == 'forest, structure only' and players == 'shape'",ci_low,100,19.4,1
-Table 9,"Shape, forest, structure only, ci_high",shapley.csv,"game == 'forest, structure only' and players == 'shape'",ci_high,100,25.3,1
-Table 9,"Number of decisions and endings, forest, shapley",shapley.csv,game == 'forest' and players == 'decisions and endings',shapley,100,11.2,1
-Table 9,"Number of decisions and endings, forest, ci_low",shapley.csv,game == 'forest' and players == 'decisions and endings',ci_low,100,9.4,1
-Table 9,"Number of decisions and endings, forest, ci_high",shapley.csv,game == 'forest' and players == 'decisions and endings',ci_high,100,12.9,1
-Table 9,"Number of decisions and endings, discriminant, shapley",shapley.csv,game == 'discriminant' and players == 'decisions and endings',shapley,100,13.0,1
-Table 9,"Number of decisions and endings, discriminant, ci_low",shapley.csv,game == 'discriminant' and players == 'decisions and endings',ci_low,100,11.4,1
-Table 9,"Number of decisions and endings, discriminant, ci_high",shapley.csv,game == 'discriminant' and players == 'decisions and endings',ci_high,100,14.7,1
-Table 9,"Number of decisions and endings, forest with year, shapley",shapley.csv,game == 'forest with year' and players == 'decisions and endings',shapley,100,10.2,1
-Table 9,"Number of decisions and endings, forest with year, ci_low",shapley.csv,game == 'forest with year' and players == 'decisions and endings',ci_low,100,8.4,1
-Table 9,"Number of decisions and endings, forest with year, ci_high",shapley.csv,game == 'forest with year' and players == 'decisions and endings',ci_high,100,11.9,1
-Table 9,"Number of decisions and endings, forest, structure only, shapley",shapley.csv,"game == 'forest, structure only' and players == 'decisions and endings'",shapley,100,11.9,1
-Table 9,"Number of decisions and endings, forest, structure only, ci_low",shapley.csv,"game == 'forest, structure only' and players == 'decisions and endings'",ci_low,100,10.0,1
-Table 9,"Number of decisions and endings, forest, structure only, ci_high",shapley.csv,"game == 'forest, structure only' and players == 'decisions and endings'",ci_high,100,13.6,1
-Table 9,"Types of ending, forest, shapley",shapley.csv,game == 'forest' and players == 'types of ending',shapley,100,10.3,1
-Table 9,"Types of ending, forest, ci_low",shapley.csv,game == 'forest' and players == 'types of ending',ci_low,100,7.6,1
-Table 9,"Types of ending, forest, ci_high",shapley.csv,game == 'forest' and players == 'types of ending',ci_high,100,12.6,1
-Table 9,"Types of ending, discriminant, shapley",shapley.csv,game == 'discriminant' and players == 'types of ending',shapley,100,9.6,1
-Table 9,"Types of ending, discriminant, ci_low",shapley.csv,game == 'discriminant' and players == 'types of ending',ci_low,100,6.6,1
-Table 9,"Types of ending, discriminant, ci_high",shapley.csv,game == 'discriminant' and players == 'types of ending',ci_high,100,12.8,1
-Table 9,"Types of ending, forest with year, shapley",shapley.csv,game == 'forest with year' and players == 'types of ending',shapley,100,8.9,1
-Table 9,"Types of ending, forest with year, ci_low",shapley.csv,game == 'forest with year' and players == 'types of ending',ci_low,100,6.4,1
-Table 9,"Types of ending, forest with year, ci_high",shapley.csv,game == 'forest with year' and players == 'types of ending',ci_high,100,11.1,1
-Table 9,"Year, forest with year, shapley",shapley.csv,game == 'forest with year' and players == 'year',shapley,100,12.1,1
-Table 9,"Year, forest with year, ci_low",shapley.csv,game == 'forest with year' and players == 'year',ci_low,100,10.4,1
-Table 9,"Year, forest with year, ci_high",shapley.csv,game == 'forest with year' and players == 'year',ci_high,100,13.6,1
-4.3,"endings, without the original series",collections_subsets.csv,comparison == 'without the 101 titles of the original series' and measure == 'endings',delta,1,0.49,2
-4.3,"decisions, without the original series",collections_subsets.csv,comparison == 'without the 101 titles of the original series' and measure == 'decisions',delta,1,0.36,2
-4.3,"reconverging_options, without the original series",collections_subsets.csv,comparison == 'without the 101 titles of the original series' and measure == 'reconverging_options',delta,1,-0.37,2
-4.3,"decisions, without original and sister series, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',delta,1,0.19,2
-4.3,"decisions, without original and sister series, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',ci_low,1,-0.04,2
-4.3,"decisions, without original and sister series, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',ci_high,1,0.41,2
-4.3,"endings, without original and sister series, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',delta,1,0.36,2
-4.3,"endings, without original and sister series, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',ci_low,1,0.11,2
-4.3,"endings, without original and sister series, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',ci_high,1,0.57,2
-4.3,"reconverging_options, without original and sister series, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',delta,1,-0.47,2
-4.3,"reconverging_options, without original and sister series, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',ci_low,1,-0.63,2
-4.3,"reconverging_options, without original and sister series, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',ci_high,1,-0.30,2
-4.3,works without original and sister series,collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'pages',works,1,405,0
-4.3,"endings, same period, 1976-1986",collections_subsets.csv,"comparison == 'same period, 1976-1986' and measure == 'endings'",delta,1,0.50,2
-4.3,"reconvergence, same period, 1976-1986",collections_subsets.csv,"comparison == 'same period, 1976-1986' and measure == 'reconverging_options'",delta,1,-0.28,2
-4.3,"endings, same period, 1987-1998",collections_subsets.csv,"comparison == 'same period, 1987-1998' and measure == 'endings'",delta,1,0.47,2
-4.3,"reconvergence, same period, 1987-1998",collections_subsets.csv,"comparison == 'same period, 1987-1998' and measure == 'reconverging_options'",delta,1,-0.39,2
-4.3,"decisions, original series, same period, 1987-1998",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'decisions'",delta,1,0.12,2
-4.3,"endings, original series, same period, 1987-1998",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'endings'",delta,1,0.18,2
+Table 3,"Stratum (pages), low",collections_A.csv,measure == 'stratum',ci_low,1,-0.50,2
+Table 3,"Stratum (pages), high",collections_A.csv,measure == 'stratum',ci_high,1,-0.15,2
+Table 4,"1976–83, books",medians_by_period.csv,period == '1976-1983',books,1,24,0
+Table 4,"1976–83, pages",medians_by_period.csv,period == '1976-1983',pages,1,97.5,1
+Table 4,"1976–83, decisions",medians_by_period.csv,period == '1976-1983',decisions,1,29,0
+Table 4,"1976–83, endings",medians_by_period.csv,period == '1976-1983',endings,1,28,0
+Table 4,"1976–83, pages_per_reading",medians_by_period.csv,period == '1976-1983',pages_per_reading,1,10.6,1
+Table 4,"1976–83, decision pages",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_median,100,31,0
+Table 4,"1976–83, readings",reading_effort_by_period.csv,period == '1976-1983',readings_half_median,1,16,0
+Table 4,"1984–86, books",medians_by_period.csv,period == '1984-1986',books,1,34,0
+Table 4,"1984–86, pages",medians_by_period.csv,period == '1984-1986',pages,1,97,0
+Table 4,"1984–86, decisions",medians_by_period.csv,period == '1984-1986',decisions,1,22,0
+Table 4,"1984–86, endings",medians_by_period.csv,period == '1984-1986',endings,1,22,0
+Table 4,"1984–86, pages_per_reading",medians_by_period.csv,period == '1984-1986',pages_per_reading,1,12.3,1
+Table 4,"1984–86, decision pages",reading_effort_by_period.csv,period == '1984-1986',decision_page_share_median,100,22,0
+Table 4,"1984–86, readings",reading_effort_by_period.csv,period == '1984-1986',readings_half_median,1,12.5,1
+Table 4,"1987–90, books",medians_by_period.csv,period == '1987-1990',books,1,13,0
+Table 4,"1987–90, pages",medians_by_period.csv,period == '1987-1990',pages,1,96,0
+Table 4,"1987–90, decisions",medians_by_period.csv,period == '1987-1990',decisions,1,20,0
+Table 4,"1987–90, endings",medians_by_period.csv,period == '1987-1990',endings,1,21,0
+Table 4,"1987–90, pages_per_reading",medians_by_period.csv,period == '1987-1990',pages_per_reading,1,14.3,1
+Table 4,"1987–90, decision pages",reading_effort_by_period.csv,period == '1987-1990',decision_page_share_median,100,21,0
+Table 4,"1987–90, readings",reading_effort_by_period.csv,period == '1987-1990',readings_half_median,1,10,0
+Table 4,"1991–96, books",medians_by_period.csv,period == '1991-1996',books,1,19,0
+Table 4,"1991–96, pages",medians_by_period.csv,period == '1991-1996',pages,1,94,0
+Table 4,"1991–96, decisions",medians_by_period.csv,period == '1991-1996',decisions,1,11,0
+Table 4,"1991–96, endings",medians_by_period.csv,period == '1991-1996',endings,1,13,0
+Table 4,"1991–96, pages_per_reading",medians_by_period.csv,period == '1991-1996',pages_per_reading,1,19.8,1
+Table 4,"1991–96, decision pages",reading_effort_by_period.csv,period == '1991-1996',decision_page_share_median,100,12,0
+Table 4,"1991–96, readings",reading_effort_by_period.csv,period == '1991-1996',readings_half_median,1,6,0
+4.2,"decisions per reading, without reconvergence, observed",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',observed,1,3.41,2
+4.2,"decisions per reading, without reconvergence, expected",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',expected,1,3.40,2
+4.2,"decisions per reading, without reconvergence, p",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',p,1,0.80,2
+4.2,"decisions per reading, with reconvergence, observed",null_models_subsets.csv,books == 'with reconvergence' and model == 'tree' and measure == 'decisions_per_reading',observed,1,4.11,2
+4.2,"decisions per reading, with reconvergence, expected",null_models_subsets.csv,books == 'with reconvergence' and model == 'tree' and measure == 'decisions_per_reading',expected,1,3.66,2
+4.2,"decisions per reading, with reconvergence, p",null_models_subsets.csv,books == 'with reconvergence' and model == 'tree' and measure == 'decisions_per_reading',p,1,0.002,3
+4.2,"decisions per reading, 1991-1996, observed",null_models_subsets.csv,books == '1991-1996' and model == 'tree' and measure == 'decisions_per_reading',observed,1,2.93,2
+4.2,"decisions per reading, 1991-1996, expected",null_models_subsets.csv,books == '1991-1996' and model == 'tree' and measure == 'decisions_per_reading',expected,1,3.01,2
+4.2,"decisions per reading, 1991-1996, p",null_models_subsets.csv,books == '1991-1996' and model == 'tree' and measure == 'decisions_per_reading',p,1,0.28,2
+4.2,books above late trees,null_models_subsets.csv,books == 'all' and model == 'late' and measure == 'decisions_per_reading',books_above,1,63,0
+4.2,"shortcuts without Harlowe Thrombey, observed",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',observed,1,0.35,2
+4.2,"shortcuts without Harlowe Thrombey, expected",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',expected,1,0.23,2
+4.2,"shortcuts without Harlowe Thrombey, p",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',p,1,0.002,3
+3.4,"links kept, distance",null_models_checks.csv,check == 'share of option links kept by the replicates' and model == 'distance',observed,100,77,0
+3.4,"links kept, strict",null_models_checks.csv,check == 'share of option links kept by the replicates' and model == 'strict',observed,100,78,0
+4.2,"distance to endings, main, bad",ending_distance.csv,group == 'main' and unit == 'pages',bad,1,15.7,1
+4.2,"distance to endings, main, good",ending_distance.csv,group == 'main' and unit == 'pages',good,1,17.5,1
+4.2,"distance to endings, main, difference",ending_distance.csv,group == 'main' and unit == 'pages',difference,1,-1.8,1
+4.2,"distance to endings, main, ci_low",ending_distance.csv,group == 'main' and unit == 'pages',ci_low,1,-2.4,1
+4.2,"distance to endings, main, ci_high",ending_distance.csv,group == 'main' and unit == 'pages',ci_high,1,-1.2,1
+4.2,"distance to endings, main, books_bad_first",ending_distance.csv,group == 'main' and unit == 'pages',books_bad_first,1,62,0
+4.2,"distance to endings, main, books",ending_distance.csv,group == 'main' and unit == 'pages',books,1,81,0
+4.2,"distance to endings, other collections, difference",ending_distance.csv,group == 'other collections' and unit == 'pages',difference,1,-3.0,1
+4.2,"distance to endings, other collections, ci_low",ending_distance.csv,group == 'other collections' and unit == 'pages',ci_low,1,-4.5,1
+4.2,"distance to endings, other collections, ci_high",ending_distance.csv,group == 'other collections' and unit == 'pages',ci_high,1,-1.6,1
+4.2,"distance to endings, other collections, books",ending_distance.csv,group == 'other collections' and unit == 'pages',books,1,155,0
 4.3,compactness adjusted for size,collections_adjusted_for_size.csv,measure == 'compactness',delta_adjusted,1,-0.18,2
 4.3,stratum adjusted for size,collections_adjusted_for_size.csv,measure == 'stratum',delta_adjusted,1,-0.12,2
-4.3,treeness adjusted for size,collections_adjusted_for_size.csv,measure == 'treeness',delta_adjusted,1,0.24,2
-4.2,"shortcuts without Harlowe Thrombey, observed",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',observed,1,0.35,2
-4.2,"shortcuts without Harlowe Thrombey, strict",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',expected,1,0.23,2
-4.2,"shortcuts without Harlowe Thrombey, p",null_models_checks.csv,check == 'shortcuts without book 05 (Harlowe Thrombey)' and model == 'strict',p,1,0.002,3
-4.2,treeness of the 35 books without reconvergence,null_models_checks.csv,model == 'tree',observed,1,0.776,3
-3.4,"links kept, distance (%)",null_models_checks.csv,check == 'share of option links kept by the replicates' and model == 'distance',observed,100,77,0
-3.4,"links kept, strict (%)",null_models_checks.csv,check == 'share of option links kept by the replicates' and model == 'strict',observed,100,78,0
-4.4,"decisions, rho with year",year_author.csv,measure == 'decisions',rho_year,1,-0.78,2
-4.4,"endings, rho with year",year_author.csv,measure == 'endings',rho_year,1,-0.74,2
-4.4,"pages_per_reading, rho with year",year_author.csv,measure == 'pages_per_reading',rho_year,1,0.73,2
-4.4,"pages_to_first_decision, rho with year",year_author.csv,measure == 'pages_to_first_decision',rho_year,1,0.62,2
-4.4,"reconverging_options, rho with year",year_author.csv,measure == 'reconverging_options',rho_year,1,-0.31,2
-4.4,"treeness, rho with year",year_author.csv,measure == 'treeness',rho_year,1,0.03,2
-4.4,"reconvergence, q",year_author.csv,measure == 'reconverging_options',q_year,1,0.004,3
-4.4,"treeness, q",year_author.csv,measure == 'treeness',q_year,1,0.75,2
-4.5,"decisions, explained by author (%)",year_author.csv,measure == 'decisions',partial_r2_author,100,52,0
-4.5,"endings, explained by author (%)",year_author.csv,measure == 'endings',partial_r2_author,100,52,0
-4.5,"reconverging_options, explained by author (%)",year_author.csv,measure == 'reconverging_options',partial_r2_author,100,47,0
-4.5,"options_per_decision, explained by author (%)",year_author.csv,measure == 'options_per_decision',partial_r2_author,100,41,0
-4.5,"pages, explained by author (%)",year_author.csv,measure == 'pages',partial_r2_author,100,4,0
-4.5,"pages, q of author",year_author.csv,measure == 'pages',q_author,1,0.85,2
-4.5,"Louise Munro Foley, median decisions",medians_by_author.csv,author == 'Louise Munro Foley',decisions,1,17,0
-4.5,"Jay Leibold, median decisions",medians_by_author.csv,author == 'Jay Leibold',decisions,1,35,0
-4.5,"Edward Packard, median reconverging_options",medians_by_author.csv,author == 'Edward Packard',reconverging_options,100,6.9,1
-4.5,"Louise Munro Foley, median reconverging_options",medians_by_author.csv,author == 'Louise Munro Foley',reconverging_options,100,0,0
-4.5,"R. A. Montgomery, median reconverging_options",medians_by_author.csv,author == 'R. A. Montgomery',reconverging_options,100,0,0
-4.4,"decisions, other titles of the original series",year_original_series.csv,books == 'other titles of the original series' and measure == 'decisions',rho_year,1,-0.34,2
-4.4,"endings, other titles of the original series",year_original_series.csv,books == 'other titles of the original series' and measure == 'endings',rho_year,1,-0.29,2
-4.4,number of other titles of the original series,year_original_series.csv,books == 'other titles of the original series' and measure == 'endings',n,1,100,0
-4.4,"decisions, main books and other titles",year_original_series.csv,books == 'main books and other titles' and measure == 'decisions',rho_year,1,-0.74,2
-4.4,"endings, main books and other titles",year_original_series.csv,books == 'main books and other titles' and measure == 'endings',rho_year,1,-0.72,2
-4.4,number of main books and other titles,year_original_series.csv,books == 'main books and other titles' and measure == 'endings',n,1,190,0
-4.6,"Montgomery and others, endings, p",adams_2019_montgomery.csv,measure == 'endings',p,1,0.10,2
-4.6,"Montgomery and others, decision pages, p",adams_2019_montgomery.csv,measure == 'decision_pages',p,1,0.29,2
-4.6,"Mystery of the Maya, paths",kontopoulou_2012.csv,source == 'AR02',paths,1,95,0
-4.7,"main, pages, books",ending_distance.csv,group == 'main' and unit == 'pages',books,1,81,0
-4.7,"main, pages, bad",ending_distance.csv,group == 'main' and unit == 'pages',bad,1,15.7,1
-4.7,"main, pages, good",ending_distance.csv,group == 'main' and unit == 'pages',good,1,17.5,1
-4.7,"main, pages, difference",ending_distance.csv,group == 'main' and unit == 'pages',difference,1,-1.8,1
-4.7,"main, pages, ci_low",ending_distance.csv,group == 'main' and unit == 'pages',ci_low,1,-2.4,1
-4.7,"main, pages, ci_high",ending_distance.csv,group == 'main' and unit == 'pages',ci_high,1,-1.2,1
-4.7,"main, pages, p_bad_first",ending_distance.csv,group == 'main' and unit == 'pages',p_bad_first,1,0.63,2
-4.7,"main, pages, books_bad_first",ending_distance.csv,group == 'main' and unit == 'pages',books_bad_first,1,62,0
-4.7,"main, decisions, difference",ending_distance.csv,group == 'main' and unit == 'decisions',difference,1,-0.34,2
-4.7,"main, decisions, ci_low",ending_distance.csv,group == 'main' and unit == 'decisions',ci_low,1,-0.51,2
-4.7,"main, decisions, ci_high",ending_distance.csv,group == 'main' and unit == 'decisions',ci_high,1,-0.18,2
-4.7,"other collections, pages, books",ending_distance.csv,group == 'other collections' and unit == 'pages',books,1,155,0
-4.7,"other collections, pages, difference",ending_distance.csv,group == 'other collections' and unit == 'pages',difference,1,-3.0,1
-4.7,"other collections, pages, ci_low",ending_distance.csv,group == 'other collections' and unit == 'pages',ci_low,1,-4.5,1
-4.7,"other collections, pages, ci_high",ending_distance.csv,group == 'other collections' and unit == 'pages',ci_high,1,-1.6,1
-3.2,reliability of pages between editions,editions_reliability.csv,measure == 'pages',reliability,1,0.984,3
-5.1,"silhouette, 2 groups",groups_quality.csv,k == 2,silhouette,1,0.55,2
-5.1,"silhouette_without_groups, 2 groups",groups_quality.csv,k == 2,silhouette_without_groups,1,0.21,2
-5.1,"silhouette, 4 groups",groups_quality.csv,k == 4,silhouette,1,0.23,2
-5.1,"silhouette_without_groups, 4 groups",groups_quality.csv,k == 4,silhouette_without_groups,1,0.16,2
-5.1,"stability, 4 groups",groups_quality.csv,k == 4,stability,1,0.95,2
-5.1,"agreement_ward, 4 groups",groups_quality.csv,k == 4,agreement_ward,1,0.43,2
-5.1,"agreement_mixture, 4 groups",groups_quality.csv,k == 4,agreement_mixture,1,0.41,2
-5.1,"agreement_collections, 4 groups",groups_quality.csv,k == 4,agreement_collections,1,0.23,2
-5.1,"p_collections, 4 groups",groups_quality.csv,k == 4,p_collections,1,0.005,3
-5.1,"groups with and without the gallery, works",groups_agreement.csv,comparison == 'with and without the gallery networks',works,1,442,0
-5.1,"groups with and without the gallery, adjusted_rand",groups_agreement.csv,comparison == 'with and without the gallery networks',adjusted_rand,1,0.90,2
-5.1,"groups with and without the gallery, moved",groups_agreement.csv,comparison == 'with and without the gallery networks',moved,1,15,0
-5.1,"groups with and without the 16 works, option A",choice_only/groups_agreement.csv,"comparison == 'with and without the 16 works, option A'",adjusted_rand,1,0.99,2
-5.1,"groups with and without the 16 works, option B",choice_only/groups_agreement.csv,"comparison == 'with and without the 16 works, option B'",adjusted_rand,1,0.98,2
-5.1,works in the groups without the 16 works,choice_only/groups_agreement.csv,"comparison == 'with and without the 16 works, option A'",works,1,662,0
-5.2,"gain from shape, eight largest collections, balanced_accuracy",recognition.csv,features == 'gain from shape',balanced_accuracy,100,7,0
-5.2,"gain from shape, eight largest collections, ci_low",recognition.csv,features == 'gain from shape',ci_low,100,2,0
-5.2,"gain from shape, eight largest collections, ci_high",recognition.csv,features == 'gain from shape',ci_high,100,11,0
-5.2,"random forest, 26 collections, balanced_accuracy",recognition.csv,features == 'size and shape' and collections == 26,balanced_accuracy,100,57,0
-5.2,"random forest, 26 collections, same series correct, balanced_accuracy",recognition.csv,"features == 'size and shape, same series correct'",balanced_accuracy,100,72,0
-5.2,"26 collections, extremely randomised trees, size and shape, balanced_accuracy",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',balanced_accuracy,100,60,0
-5.2,"26 collections, extremely randomised trees, size and shape, ci_low",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',ci_low,100,56,0
-5.2,"26 collections, extremely randomised trees, size and shape, ci_high",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',ci_high,100,64,0
-5.2,"26 collections, extremely randomised trees, size, balanced_accuracy",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size',balanced_accuracy,100,54,0
-5.2,"26 collections, extremely randomised trees, size, ci_low",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size',ci_low,100,50,0
-5.2,"26 collections, extremely randomised trees, size, ci_high",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size',ci_high,100,58,0
-5.2,"books, structure only",models_structure_only.csv,model == 'Random forest' and features == 'size',books,1,489,0
-5.2,"collections, structure only",models_structure_only.csv,model == 'Random forest' and features == 'size',collections,1,26,0
-5.2,"26 collections, gain from shape, Extremely randomised trees, difference",models_gains_structure_only.csv,model == 'Extremely randomised trees' and gain_from == 'shape',difference,100,6,0
-5.2,"26 collections, gain from shape, Random forest, difference",models_gains_structure_only.csv,model == 'Random forest' and gain_from == 'shape',difference,100,4,0
-5.2,"26 collections, gain from shape, Gradient boosting, difference",models_gains_structure_only.csv,model == 'Gradient boosting' and gain_from == 'shape',difference,100,7,0
-5.2,"Shapley, MG, types of ending, shapley",shapley_collections.csv,collection == 'MG' and players == 'types of ending',shapley,100,61,0
-5.2,"Shapley, SO, shape, shapley",shapley_collections.csv,collection == 'SO' and players == 'shape',shapley,100,52,0
-5.2,"Shapley, IJ, pages, shapley",shapley_collections.csv,collection == 'IJ' and players == 'pages',shapley,100,45,0
-5.2,"Shapley, PE, pages, shapley",shapley_collections.csv,collection == 'PE' and players == 'pages',shapley,100,41,0
-5.2,"Shapley, ETPA, shape, shapley",shapley_collections.csv,collection == 'ETPA' and players == 'shape',shapley,100,29,0
-5.2,"Shapley, ETPA, types of ending, shapley",shapley_collections.csv,collection == 'ETPA' and players == 'types of ending',shapley,100,26,0
-5.2,"without the 16 works, extremely randomised trees, balanced_accuracy",choice_only/models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",balanced_accuracy,100,69,0
-5.2,"without the 16 works, extremely randomised trees, ci_low",choice_only/models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_low,100,65,0
-5.2,"without the 16 works, extremely randomised trees, ci_high",choice_only/models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_high,100,74,0
-5.2,"without the 16 works, books",choice_only/models_with_endings.csv,model == 'Random forest' and features == 'size',books,1,319,0
-5.2,"without the 16 works, collections",choice_only/models_with_endings.csv,model == 'Random forest' and features == 'size',collections,1,17,0
-5.2,"without the 16 works, gain from shape, Extremely randomised trees, difference",choice_only/models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'shape',difference,100,4,0
-5.2,"without the 16 works, gain from shape, Random forest, difference",choice_only/models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'shape',difference,100,4,0
-5.2,"without the 16 works, gain from shape, Gradient boosting, difference",choice_only/models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'shape',difference,100,5,0
-5.2,"without the 16 works, gain from types of ending, Extremely randomised trees, difference",choice_only/models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'types of ending',difference,100,1,0
-5.2,"without the 16 works, gain from types of ending, Random forest, difference",choice_only/models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'types of ending',difference,100,1,0
-5.2,"without the 16 works, Shapley of types of ending, shapley",choice_only/shapley.csv,players == 'types of ending',shapley,100,7.6,1
-5.2,"without the 16 works, 25 collections, structure only, balanced_accuracy",choice_only/models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',balanced_accuracy,100,61,0
+4.3,collections with fewer endings,collections_against_main.csv,measure == 'endings',below_main,1,39,0
+4.3,collections compared,collections_against_main.csv,measure == 'endings',collections,1,49,0
+4.3,collections with more reconvergence,collections_against_main.csv,measure == 'reconverging_options',above_main,1,34,0
+4.3,"without original and sister series, decisions, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',delta,1,0.19,2
+4.3,"without original and sister series, decisions, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',ci_low,1,-0.04,2
+4.3,"without original and sister series, decisions, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'decisions',ci_high,1,0.41,2
+4.3,"without original and sister series, endings, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',delta,1,0.36,2
+4.3,"without original and sister series, endings, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',ci_low,1,0.11,2
+4.3,"without original and sister series, endings, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',ci_high,1,0.57,2
+4.3,"without original and sister series, reconverging_options, delta",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',delta,1,-0.47,2
+4.3,"without original and sister series, reconverging_options, ci_low",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',ci_low,1,-0.63,2
+4.3,"without original and sister series, reconverging_options, ci_high",collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'reconverging_options',ci_high,1,-0.30,2
+4.3,works without original and sister series,collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',works,1,405,0
+4.3,"original series 1987-98, decisions",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'decisions'",delta,1,0.12,2
+4.3,"original series 1987-98, endings",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'endings'",delta,1,0.18,2
+4.4,"rho with year, decisions",year_author.csv,measure == 'decisions',rho_year,1,-0.78,2
+4.4,"rho with year, endings",year_author.csv,measure == 'endings',rho_year,1,-0.74,2
+4.4,"rho with year, pages_per_reading",year_author.csv,measure == 'pages_per_reading',rho_year,1,0.73,2
+4.4,"rho with year, pages_to_first_decision",year_author.csv,measure == 'pages_to_first_decision',rho_year,1,0.62,2
+4.4,"rho with year, reconverging_options",year_author.csv,measure == 'reconverging_options',rho_year,1,-0.31,2
+4.4,"rho with year, treeness",year_author.csv,measure == 'treeness',rho_year,1,0.03,2
+4.4,"q, reconvergence",year_author.csv,measure == 'reconverging_options',q_year,1,0.004,3
+4.4,"q, treeness",year_author.csv,measure == 'treeness',q_year,1,0.75,2
+4.4,"decisions and year, all authors, within author",trend_within_author.csv,"books == 'main' and author == 'all authors, within author' and measure == 'decisions'",rho,1,-0.86,2
+4.4,"decisions and year, Edward Packard",trend_within_author.csv,books == 'main' and author == 'Edward Packard' and measure == 'decisions',rho,1,-0.87,2
+4.4,"decisions and year, R. A. Montgomery",trend_within_author.csv,books == 'main' and author == 'R. A. Montgomery' and measure == 'decisions',rho,1,-0.92,2
+4.4,authors with two books,trend_within_author.csv,"books == 'main' and author == 'all authors, within author' and measure == 'decisions'",authors,1,11,0
+4.4,"other titles, 1979-1998, decisions",year_original_series.csv,"books == 'other titles, 1979-1998' and measure == 'decisions'",rho_year,1,-0.56,2
+4.4,"other titles, 1979-1998, endings",year_original_series.csv,"books == 'other titles, 1979-1998' and measure == 'endings'",rho_year,1,-0.51,2
+4.4,"other titles, 1979-1998, n",year_original_series.csv,"books == 'other titles, 1979-1998' and measure == 'decisions'",n,1,91,0
+4.4,"main books and other titles, to 1998, decisions",year_original_series.csv,"books == 'main books and other titles, to 1998' and measure == 'decisions'",rho_year,1,-0.83,2
+4.4,"main books and other titles, to 1998, endings",year_original_series.csv,"books == 'main books and other titles, to 1998' and measure == 'endings'",rho_year,1,-0.80,2
+4.4,"main books and other titles, to 1998, n",year_original_series.csv,"books == 'main books and other titles, to 1998' and measure == 'decisions'",n,1,181,0
+4.4,"AIC, step",trend_shape.csv,books == 'main' and shape == 'step',aic,1,-228,0
+4.4,"AIC, line",trend_shape.csv,books == 'main' and shape == 'line',aic,1,-264,0
+4.4,"AIC, decline then level",trend_shape.csv,books == 'main' and shape == 'decline then level',aic,1,-271,0
+4.4,"decline, year",trend_shape.csv,books == 'main' and shape == 'decline then level',year,1,1992,0
+4.4,"decline, year_low",trend_shape.csv,books == 'main' and shape == 'decline then level',year_low,1,1991,0
+4.4,"decline, year_high",trend_shape.csv,books == 'main' and shape == 'decline then level',year_high,1,1994,0
+4.4,"decline, change_per_year",trend_shape.csv,books == 'main' and shape == 'decline then level',change_per_year,100,-9,0
+4.5,"author, decisions",author_effect.csv,measure == 'decisions',partial_r2,100,52,0
+4.5,"author adjusted, decisions",author_effect.csv,measure == 'decisions',adjusted,100,47,0
+4.5,"author, endings",author_effect.csv,measure == 'endings',partial_r2,100,52,0
+4.5,"author adjusted, endings",author_effect.csv,measure == 'endings',adjusted,100,47,0
+4.5,"author, reconverging_options",author_effect.csv,measure == 'reconverging_options',partial_r2,100,47,0
+4.5,"author adjusted, reconverging_options",author_effect.csv,measure == 'reconverging_options',adjusted,100,42,0
+4.5,"author, options_per_decision",author_effect.csv,measure == 'options_per_decision',partial_r2,100,41,0
+4.5,"author adjusted, options_per_decision",author_effect.csv,measure == 'options_per_decision',adjusted,100,35,0
+4.5,"author, pages",year_author.csv,measure == 'pages',partial_r2_author,100,4,0
+4.5,"author, pages, q",year_author.csv,measure == 'pages',q_author,1,0.85,2
+4.5,"decisions, Louise Munro Foley",medians_by_author.csv,author == 'Louise Munro Foley',decisions,1,17,0
+4.5,"decisions, Jay Leibold",medians_by_author.csv,author == 'Jay Leibold',decisions,1,35,0
+4.5,"reconvergence, median_packard",packard_montgomery.csv,measure == 'reconverging_options',median_packard,100,6.9,1
+4.5,"reconvergence, median_montgomery",packard_montgomery.csv,measure == 'reconverging_options',median_montgomery,100,0.0,1
+4.6,"endings, median_adams",adams_2019.csv,measure == 'endings',median_adams,1,20,0
+4.6,"endings, median_main",adams_2019.csv,measure == 'endings',median_main,1,22,0
+4.6,"endings, r_adams_34",adams_2019.csv,measure == 'endings',r_adams_34,1,-0.74,2
+4.6,"endings, r_adams_40",adams_2019.csv,measure == 'endings',r_adams_40,1,-0.49,2
+4.6,"endings, r_main",adams_2019.csv,measure == 'endings',r_main,1,-0.77,2
+4.6,"pages, median_adams",adams_2019.csv,measure == 'pages',median_adams,1,98,0
+4.6,"pages, median_main",adams_2019.csv,measure == 'pages',median_main,1,96,0
+5,"silhouette, 2 groups",groups_quality.csv,k == 2,silhouette,1,0.55,2
+5,"silhouette_without_groups, 2 groups",groups_quality.csv,k == 2,silhouette_without_groups,1,0.21,2
+5,"silhouette, 4 groups",groups_quality.csv,k == 4,silhouette,1,0.23,2
+5,"silhouette_without_groups, 4 groups",groups_quality.csv,k == 4,silhouette_without_groups,1,0.16,2
+5,"agreement_ward, 4 groups",groups_quality.csv,k == 4,agreement_ward,1,0.43,2
+5,"agreement_mixture, 4 groups",groups_quality.csv,k == 4,agreement_mixture,1,0.41,2
+5,looping works,groups_medians.csv,group == 'Looping',works,1,34,0
+5,"Extremely randomised trees, size, balanced_accuracy",models_with_endings.csv,model == 'Extremely randomised trees' and features == 'size',balanced_accuracy,100,69,0
+5,"Random forest, size, balanced_accuracy",models_with_endings.csv,model == 'Random forest' and features == 'size',balanced_accuracy,100,70,0
+5,"Extremely randomised trees, size, shape and types of ending, balanced_accuracy",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",balanced_accuracy,100,79,0
+5,"Extremely randomised trees, size, shape and types of ending, ci_low",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_low,100,75,0
+5,"Extremely randomised trees, size, shape and types of ending, ci_high",models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",ci_high,100,84,0
+5,"structure only, balanced_accuracy",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',balanced_accuracy,100,74,0
+5,"structure only, ci_low",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',ci_low,100,70,0
+5,"structure only, ci_high",models_structure_only.csv,model == 'Extremely randomised trees' and features == 'size and shape',ci_high,100,78,0
+5,"gain from shape, Extremely randomised trees",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'shape',difference,100,4,0
+5,"gain from endings, Extremely randomised trees",models_gains_with_endings.csv,model == 'Extremely randomised trees' and gain_from == 'types of ending',difference,100,6,0
+5,"gain from shape, Random forest",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'shape',difference,100,3,0
+5,"gain from endings, Random forest",models_gains_with_endings.csv,model == 'Random forest' and gain_from == 'types of ending',difference,100,3,0
+5,"gain from shape, Gradient boosting",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'shape',difference,100,6,0
+5,"gain from endings, Gradient boosting",models_gains_with_endings.csv,model == 'Gradient boosting' and gain_from == 'types of ending',difference,100,4,0
+5,"series with several authors, authors apart",recognition.csv,"problem == 'series with several authors, authors apart' and features == 'size, shape and types of ending'",balanced_accuracy,100,67,0
+5,series with several authors,recognition.csv,"problem == 'series with several authors' and features == 'size, shape and types of ending'",balanced_accuracy,100,70,0
+5,"Shapley, pages",shapley.csv,game == 'forest' and players == 'pages',shapley,100,21,0
+5,"Shapley, shape",shapley.csv,game == 'forest' and players == 'shape',shapley,100,19,0
+5,"Shapley, decisions and endings",shapley.csv,game == 'forest' and players == 'decisions and endings',shapley,100,12,0
+5,"Shapley, types of ending",shapley.csv,game == 'forest' and players == 'types of ending',shapley,100,12,0
+5,best model without the 16 works,choice_only/models_with_endings.csv,"model == 'Extremely randomised trees' and features == 'size, shape and types of ending'",balanced_accuracy,100,79,0
+6,"1976-1983, decision_page_share_median",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_median,100,31,0
+6,"1976-1983, decision_page_share_min",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_min,100,20,0
+6,"1976-1983, decision_page_share_max",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_max,100,49,0
+6,"1976-1983, pages_per_decision_in_reading_median",reading_effort_by_period.csv,period == '1976-1983',pages_per_decision_in_reading_median,1,2.5,1
+6,"1991-1996, decision_page_share_median",reading_effort_by_period.csv,period == '1991-1996',decision_page_share_median,100,12,0
+6,"1991-1996, pages_per_decision_in_reading_median",reading_effort_by_period.csv,period == '1991-1996',pages_per_decision_in_reading_median,1,6.6,1
+4.1,median readings_half,reading_effort_summary.csv,measure == 'readings_half',median_main,1,11,0
+4.1,median readings_80,reading_effort_summary.csv,measure == 'readings_80',median_main,1,47,0

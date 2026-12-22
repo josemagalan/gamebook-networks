@@ -1,6 +1,6 @@
-"""Step 8. Structural groups (Section 5.1, Table 6 and Figure 4).
+"""Step 9. Structural groups (Section 5, Figure 4a, Table S8 and Figure S1).
 
-Usage: python analysis/08_groups.py [--choice-only]
+Usage: python analysis/09_groups.py [--choice-only]
 """
 import numpy as np
 import pandas as pd
