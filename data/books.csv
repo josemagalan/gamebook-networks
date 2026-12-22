@@ -1,0 +1,744 @@
+book,title,original_title,author,year,collection,corpus,duplicate_of,start_page,network_source,beyond_choice
+01,La Cueva del Tiempo,The Cave of Time,Edward Packard,1979,ETPA,main,,2,own,0
+02,Las Joyas Perdidas de Nabooti,The Lost Jewels of Nabooti,R. A. Montgomery,1981,ETPA,main,,2,own,0
+03,Tu Clave es Jonás,Your Code Name is Jonah,Edward Packard,1980,ETPA,main,,2,own,0
+04,El Abominable Hombre de las Nieves,The Abominable Snowman,R. A. Montgomery,1982,ETPA,main,,1,own,0
+05,¿Quién Mato a H. Thrombey,Who Killed Harlowe Thrombey,Edward Packard,1981,ETPA,main,,2,own,0
+06,OVNI 54-40,Inside UFO 54-40,Edward Packard,1982,ETPA,main,,1,own,0
+07,El Gran Rallye,The Race Forever,R. A. Montgomery,1983,ETPA,main,,1,own,0
+08,El Reino Subterráneo,Underground Kingdom,Edward Packard,1983,ETPA,main,,1,own,0
+09,Más Allá del Espacio,Space and Beyond,R. A. Montgomery,1980,ETPA,main,,1,own,0
+10,El Castillo Prohibido,The Forbidden Castle,Edward Packard,1982,ETPA,main,,1,own,0
+11,¡Naufragio!,Survival at Sea,Edward Packard,1982,ETPA,main,,1,own,0
+12,El Secreto de las Pirámides,Secret of the Pyramids,Richard Brightfield,1983,ETPA,main,,1,own,0
+13,Evasión,Escape,R. A. Montgomery,1983,ETPA,main,,1,own,0
+14,Perdido en el Amazonas,Lost on the Amazon,R. A. Montgomery,1983,ETPA,main,,1,own,0
+15,Prisionero de las Hormigas,Prisoner of the Ant People,R. A. Montgomery,1983,ETPA,main,,1,own,0
+16,El Misterio de Chimney Rock,The Mystery of Chimney Rock,Edward Packard,1980,ETPA,main,,2,own,0
+17,El Expreso de los Vampiros,Vampire Express,Tony Koltz,1984,ETPA,main,,1,own,0
+18,Supervivencia en la Montaña,Mountain Survival,Edward Packard,1984,ETPA,main,,1,own,0
+19,El Submarino Fantasma,The Phantom Submarine,Richard Brightfield,1983,ETPA,main,,1,own,0
+20,La Guarida de los Dragones,The Dragons' Den,Richard Brightfield,1984,ETPA,main,,1,own,0
+21,El Tesoro del Galeón Hundido,Treasure Diver,Julius Goodman,1984,ETPA,main,,1,own,0
+22,Odisea en el Hiperespacio,Hyperspace,Edward Packard,1983,ETPA,main,,1,own,0
+23,Superordenador,Supercomputer,Edward Packard,1984,ETPA,main,,1,own,0
+24,La Tribu Perdida,The Lost Tribe,Louise Munro Foley,1983,ETPA,main,,1,own,0
+25,Patrulla Espacial,Space Patrol,Julius Goodman,1983,ETPA,main,,1,own,0
+26,Viaje Submarino,Journey Under the Sea,R. A. Montgomery,1977,ETPA,main,,2,own,0
+27,En Globo por el Sáhara,By Balloon to the Sahara,Douglas Terman,1979,ETPA,main,,1,own,0
+28,Sabotaje,Sabotage,Jay Leibold,1984,ETPA,main,,1,own,0
+29,El Trono de Zeus,The Throne of Zeus,Deborah Lerme Goodman,1985,ETPA,main,,1,own,0
+30,Viaje a Stonehenge,Journey to Stonehenge,Fred Graver,1984,ETPA,main,,1,own,0
+31,El Desafío de Robin Hood,Outlaws of Sherwood Forest,Ellen Kushner,1985,ETPA,main,,1,own,0
+32,Te Conviertes en Tiburón,You Are a Shark,Edward Packard,1985,ETPA,main,,1,own,0
+33,Sombra Mortal,The Deadly Shadow,Richard Brightfield,1985,ETPA,main,,1,own,0
+34,El Misterio del Medallón Escocés,The Mystery of the Highland Crest,Louise Munro Foley,1984,ETPA,main,,1,own,0
+35,Cazador de Fantasmas,Ghost Hunter,Edward Packard,1986,ETPA,main,,1,own,0
+36,El Tesoro Secreto del Tíbet,The Secret Treasure of Tibet,Richard Brightfield,1984,ETPA,main,,1,own,0
+37,Safari Fotográfico,Search for the Mountain Gorillas,Jim Wallace,1985,ETPA,main,,1,own,0
+38,La Magia del Unicornio,The Magic of the Unicorn,Deborah Lerme Goodman,1985,ETPA,main,,1,own,0
+39,Peligro en la Tierra,Trouble on Planet Earth,R. A. Montgomery,1984,ETPA,main,,1,own,0
+40,Odisea en el Gran Cañon del Colorado,Grand Canyon Odyssey,Jay Leibold,1985,ETPA,main,,1,own,0
+41,El Amo del Poder Maligno,War with the Evil Power Master,R. A. Montgomery,1984,ETPA,main,,1,own,0
+42,El Misterio del Albergue del Eco,The Mystery of Echo Lodge,Louise Munro Foley,1985,ETPA,main,,1,own,0
+43a,El Secreto de los Ninja,Secret of the Ninja,Jay Leibold,1987,ETPA,main,,1,own,0
+43b,El Secreto de los Ninjas,Secret of the Ninja,Jay Leibold,1987,ETPA,duplicate,43a,1,own,0
+44,La Sirena Perdida,Seaside Mystery,Ann Hodgman,1987,ETPA,main,,1,own,0
+45,El Misterio de la Habitación Secreta,Mystery of the Secret Room,Ellen Kushner,1986,ETPA,main,,1,own,0
+46,La Trompeta del Terror,The Trumpet of Terror,Deborah Lerme Goodman,1986,ETPA,main,,1,own,0
+47,La Ceremonia del Té,The Mystery of Ura Senke,Shannon Gilligan,1985,ETPA,main,,1,own,0
+48,Más Allá de la Frontera,Beyond Escape!,R. A. Montgomery,1986,ETPA,main,,1,own,0
+49,El Triángulo de las Bermudas,Vanished!,Deborah Lerme Goodman,1986,ETPA,main,,1,own,0
+50,Regreso a la Cueva del Tiempo,Return to the Cave of Time,Edward Packard,1985,ETPA,main,,1,own,0
+51,La Cimitarra de Plata,Volcano!,Meryl Siegman,1987,ETPA,main,,1,own,0
+52,La Maldición de Batterslea Hall,The Curse of Batterslea Hall,Richard Brightfield,1984,ETPA,main,,1,own,0
+53,El Rey de la Seda,The Case of the Silk King,Shannon Gilligan,1986,ETPA,main,,1,own,0
+54,Mundos Paralelos,The Antimatter Formula,Jay Leibold,1986,ETPA,main,,1,own,0
+55,El Misterio del Rock and Roll,Rock and Roll Mystery,Jim Wallace,1987,ETPA,main,,1,own,0
+56,La Montaña del Águila,Secret of the Sun God,Andrea Packard,1987,ETPA,main,,1,own,0
+57,La Flecha Fantasma,The Horror of High Ridge,Julius Goodman,1983,ETPA,main,,1,own,0
+58,La Mina del Ancla,Danger at Anchor Mine,Louise Munro Foley,1985,ETPA,main,,1,own,0
+59,La Isla del Terror,Terror Island,Tony Koltz,1986,ETPA,main,,1,own,0
+60,El Reino Encantado,The Enchanted Kingdom,Ellen Kushner,1986,ETPA,main,,1,own,0
+61,La Isla de la Caña de Azúcar,Sugarcane Island,Edward Packard,1976,ETPA,main,,1,own,0
+62,El Árbol de los Espíritus,Forest of Fear,Louise Munro Foley,1986,ETPA,main,,1,own,0
+63,El Misterio de la Casa Roja,The Mardi Gras Mystery,Louise Munro Foley,1987,ETPA,main,,1,own,0
+64,El Hechizo de la Estatua de la Libertad,Statue of Liberty Adventure,Ellen Kushner,1986,ETPA,main,,1,own,0
+65,El Tesoro del Dragón de Ónice,The Treasure of the Onyx Dragon,Alison Gilligan,1990,ETPA,main,,1,own,0
+66,El Campeón de Monopatín,Skateboard Champion,Edward Packard,1991,ETPA,main,,1,own,0
+67,Dragones Chinos,Chinese Dragons,R. A. Montgomery,1991,ETPA,main,,1,own,0
+68,La Isla del Tiempo,The Island of Time,R. A. Montgomery,1991,ETPA,main,,1,own,0
+69,Regreso a la Atlántida,Return to Atlantis,R. A. Montgomery,1988,ETPA,main,,1,own,0
+70,El Misterio de las Piedras Sagradas,Mystery of the Sacred Stones,Louise Munro Foley,1988,ETPA,main,,1,own,0
+71,El Planeta de los Dragones,Planet of the Dragons,Richard Brightfield,1988,ETPA,main,,1,own,0
+72,¡La Mona Lisa ha desaparecido!,The Mona Lisa is Missing,Ramsey Montgomery,1988,ETPA,main,,1,own,0
+73,El Vampiro del Espacio,Space Vampire,Edward Packard,1987,ETPA,main,,1,own,0
+74,Seres Microscópicos,You Are Microscopic,Edward Packard,1992,ETPA,main,,1,own,0
+75,Eres un Genio,You Are a Genius,Edward Packard,1989,ETPA,main,,1,own,0
+76,El Tren Fantasma,Ghost Train,Louise Munro Foley,1991,ETPA,main,,1,own,0
+77,La Máquina de Realidad Virtual,The Reality Machine,Edward Packard,1993,ETPA,main,,1,own,0
+78,Terror en Daredevil Park,Daredevil Park,Sara Compton; Spencer Compton,1991,ETPA,main,,1,own,0
+79,Los Ordenadores Toman el Poder,The Computer Takeover,Edward Packard,1995,ETPA,main,,1,own,0
+80,Noche de Terror,Fright Night,Edward Packard,1995,ETPA,main,,1,own,0
+81,El Tatuaje de la Muerte,Tattoo of Death,R. A. Montgomery,1995,ETPA,main,,1,own,0
+82,¡Rehenes!,Hostage!,Edward Packard,1996,ETPA,main,,1,own,0
+83,Campeón de Snowboard,Snowboard Racer,Anson Montgomery,1995,ETPA,main,,1,own,0
+84,La Maldición de los Piratas,"Greed, Guns, and Gold",Edward Packard,1996,ETPA,main,,1,own,0
+85,Canasta Triple,Sky-Jam!,Edward Packard,1995,ETPA,main,,1,own,0
+86,Atrapados en el Futuro,The Power Dome,Edward Packard,1996,ETPA,main,,1,own,0
+87,La Desaparición de los Delfines,Search the Amazon!,Doug Wilhelm,1994,ETPA,main,,1,own,0
+88,A Través de la Puerta Electrónica,The Antimatter Universe,Kate Mueller,1994,ETPA,main,,1,own,0
+89,¡Peligro! Nos Ataca un Cometa,Comet Crash,Edward Packard,1994,ETPA,main,,1,own,0
+90,¿Quién Eres Tú,Who Are You?,Edward Packard,1994,ETPA,main,,1,own,0
+AE01,Aventura en las estrellas,,Jacqueline Balcells; Ana María Güiraldes; Alberto Balcells,1987,AE,comparison,,7,own,0
+AI01,Viaje por las galaxias,Space and Beyond,R. A. Montgomery,1980,AI,duplicate,09,1,own,0
+AI09,¿Quién mató al presidente? (versión condensada),Who Killed Harlowe Thrombey,Edward Packard,1981,AI,duplicate,05,4,own,0
+AI11,El misterio de los mayas,Mystery of the Maya,R. A. Montgomery,1981,AI,comparison,,1,own,0
+AI36,El oro de los incas,Inca Gold,James (Jim) Becket,1988,AI,comparison,,1,own,0
+AI38,El caso del rey de la seda,The Case of the Silk King,Shannon Gilligan,1986,AI,duplicate,53,1,own,0
+AI41,El planeta perfecto,The Perfect Planet,Edward Packard,1988,AI,comparison,,1,own,0
+AI42,Buscadores de tesoros,Treasure Diver,Julius Goodman,1984,AI,duplicate,21,1,own,0
+AI47,El secreto de los delfines,Secret of the Dolphins,Edward Packard,1993,AI,comparison,,1,own,0
+AI48,Hoy es tu día de suerte,The Luckiest Day of Your Life,Edward Packard,1993,AI,comparison,,1,own,0
+AI50,El planeta olvidado,The Forgotten Planet,Doug Wilhelm,1993,AI,comparison,,1,own,0
+AI51,El retorno de los ninjas,Return of the Ninja,Jay Leibold,1989,AI,comparison,,1,own,0
+AI53,La isla de los dinosaurios,Dinosaur Island,Edward Packard,1993,AI,comparison,,1,own,0
+AI54,Invasión extraterrestre,Invaders from Within,Edward Packard,1991,AI,comparison,,1,own,0
+AI57,El secreto de la colina del misterio,The Secret of Mystery Hill,Doug Wilhelm,1993,AI,comparison,,1,own,0
+AI59,Estrella de fútbol,Soccer Star,Edward Packard,1994,AI,comparison,,1,own,0
+AI60,Maestro de judo,Master of Judo,Richard Brightfield,1994,AI,comparison,,1,own,0
+AI61,El choque del cometa,Comet Crash,Edward Packard,1994,AI,duplicate,89,1,own,0
+AI62,La última carrera,Last Run,R. A. Montgomery,1994,AI,comparison,,1,own,0
+AI63,Terror en el Titanic,Terror on the Titanic,Jim Wallace,1996,AI,comparison,,1,own,0
+AI64,Ciber-guerra interespacial,Cyberspace Warrior,Edward Packard,1994,AI,comparison,,1,own,0
+AI65,Ciclismo todo terreno,Mountain Biker,Edward Packard,1996,AI,comparison,,1,own,0
+AI66,Ciborg ninja,Ninja Cyborg,Jay Leibold,1995,AI,comparison,,1,own,0
+AI67,Huracán,Typhoon!,Edward Packard,1995,AI,comparison,,1,own,0
+AI68,Misión secreta,U.N. Adventure,Ramsey Montgomery,1995,AI,comparison,,1,own,0
+AI70,El regreso del ninjaborg,Ninja Avenger,Jay Leibold,1997,AI,comparison,,1,own,0
+AR01,Prisionero de las hormigas,Prisoner of the Ant People,R. A. Montgomery,1983,AR,duplicate,15,1,own,0
+AR02,El misterio de los mayas,Mystery of the Maya,R. A. Montgomery,1981,AR,duplicate,AI11,1,own,0
+AR03,El regreso a la Atlántida,Return to Atlantis,R. A. Montgomery,1988,AR,duplicate,69,1,own,0
+AR07,La brillante doctora Wogan,The Brilliant Dr. Wogan,R. A. Montgomery,1987,AR,comparison,,1,own,0
+AR11,Alas de plata,Silver Wings,R. A. Montgomery,1992,AR,comparison,,1,own,0
+AR18,Detrás del volante,Behind the Wheel,R. A. Montgomery,1992,AR,comparison,,1,own,0
+ART05,La magia del unicornio,The Magic of the Unicorn,Deborah Lerme Goodman,1985,ART,duplicate,38,1,own,0
+ART11,Sangre en la daga,Blood on the Handle,R. A. Montgomery,1989,ART,comparison,,1,own,0
+ART12,El trono de Zeus,The Throne of Zeus,Deborah Lerme Goodman,1985,ART,duplicate,29,1,own,0
+ART13,La trompeta del terror,The Trumpet of Terror,Deborah Lerme Goodman,1986,ART,duplicate,46,1,own,0
+ART14,Zombi,Zombie Penpal,Ken McMurtry,2010,ART,comparison,,1,own,0
+ART15,Escape del almacén embrujado,Escape from the Haunted Warehouse,Anson Montgomery,2010,ART,comparison,,1,own,0
+ART16,La mansión de las brujas,Eighth Grade Witch,C. E. Simpson,2014,ART,comparison,,1,own,0
+ART17,Isla sangrienta,Blood Island,Liz Windover,2014,ART,comparison,,1,own,0
+ART23,Antártida,Antarctica!,Lily Simonson,2022,ART,comparison,,1,own,0
+ART24,El vuelo del unicornio,The Flight of the Unicorn,Deborah Lerme Goodman,2022,ART,comparison,,1,own,0
+ART27,El brujo y el unicornio,The Warlock and the Unicorn,Deborah Lerme Goodman,2023,ART,comparison,,1,own,0
+AX02,Misión Alfa Centauro,,Jacqueline Balcells; Ana María Güiraldes; Alberto Balcells,1988,AX,comparison,,7,own,0
+BA01,Pánico en las Nubes,,Eugenio Sotillos,,BA,comparison,,6,own,0
+BA02,El Hombre de las Estrellas,,J. M.ª Ll. Olivé,,BA,comparison,,6,own,0
+BA03,La Moto Fantástica,,Eugenio Sotillos,1989,BA,comparison,,6,own,0
+BA04,La Mariposa de Oro,,Eugenio Sotillos,,BA,comparison,,6,own,0
+DA01,La Senda de las Palmeras (Los Elefantes),,Ricardo Alcántara,,DA,comparison,,1,own,0
+DA02,Aventura en Australia (Los Canguros),,Elisa Ramón,,DA,comparison,,1,own,0
+DA03,Contraseña Sagitario-Azul (Los Osos Polares),,Ricardo Alcántara,1987,DA,comparison,,1,own,0
+DA04,La Desaparición de la Doctora Rinner (Los Gorilas),,Elisa Ramón,,DA,comparison,,1,own,0
+DA05,En Alas del Peligro,,Ricardo Alcántara,,DA,comparison,,1,own,0
+DA06,El Aullido de los Lobos (Los Lobos),,Elisa Ramón,,DA,comparison,,1,own,0
+DA07,Los Ojos del Desierto (Los Camellos),,Ricardo Alcántara,,DA,comparison,,1,own,0
+DA08,El Fantasma del Capitán Ahab (Las Ballenas),,Elisa Ramón,,DA,comparison,,1,own,0
+DD01,Las cavernas del terror,Dungeon of Dread,Rose Estes,1982,DD,comparison,,2,own,0
+DD02,La montaña de los espejos,Mountain of Mirrors,Rose Estes,1982,DD,comparison,,2,own,0
+DD03,Las columnas de Pentegarn,Pillars of Pentegarn,Rose Estes,1982,DD,comparison,,2,own,0
+DD04,Retorno a Brookmere,Return to Brookmere,Rose Estes,1982,DD,comparison,,2,own,0
+DD05,La rebelión de los enanos,Revolt of the Dwarves,Rose Estes,1983,DD,comparison,,5,own,0
+DD06,La venganza de los dragones del arco iris,Revenge of the Rainbow Dragons,Rose Estes,1983,DD,comparison,,5,own,0
+DD07,El dragón negro,Dragon of Doom,Rose Estes,1983,DD,comparison,,4,own,0
+DD08,Las alas del dragón,Under Dragon's Wing,John Kendall,1984,DD,comparison,,6,own,0
+DD09,El tesoro del rey,King's Quest,Tom McGowen,1984,DD,comparison,,6,own,0
+DD10,El castillo de las pesadillas,Raid on Nightmare Castle,Catherine McGuire,1983,DD,comparison,,6,own,0
+DD11,La guarida del cadáver errante,Lair of the Lich,Bruce Algozin,1985,DD,comparison,,6,own,0
+DD12,La torre de las tinieblas,Tower of Darkness,Regina Oehler Fultz,1985,DD,comparison,,6,own,0
+DD13,Los guerreros del templo de la luna,Duel of the Masters,Chris Martindale,1984,DD,comparison,,6,own,0
+DD14,El tributo del dragón,The Dragon's Ransom,Laura French,1984,DD,comparison,,6,own,0
+DD15,Prisionero de Elderwood,Prisoner of Elderwood,Bruce Algozin,1986,DD,comparison,,7,own,0
+DD16,Catacumbas infernales,The Endless Catacombs,Margaret (Baldwin) Weis,1984,DD,comparison,,7,own,0
+DD17,En las entrañas del volcán,The Fireseed,Morris Simon,1985,DD,comparison,,6,own,0
+DD18,El circo del terror,Circus of Fear,Rose Estes,1983,DD,comparison,,7,own,0
+DD19,Caballero de ilusión,Knight of Illusion,Mary L. Kirchoff,1986,DD,comparison,,6,own,0
+DD20,La garra del dragón,Claw of the Dragon,Bruce Algozin,1986,DD,comparison,,6,own,0
+DD21,Visiones de destrucción,Vision of Doom,Mary L. Kirchoff,1986,DD,comparison,,6,own,0
+DD22,El misterio de los antiguos,Mystery of the Ancients,Morris Simon,1985,DD,comparison,,6,own,0
+DD23,El cántico del druida,Song of the Dark Druid,Josepha Sherman,1987,DD,comparison,,6,own,0
+DD53,Huida de la Infraoscuridad,Escape the Underdark,Matt Forbeck,2018,DD,comparison,,1,own,0
+DD54,Huida del castillo de Ravenloft,Escape from Castle Ravenloft,Matt Forbeck,2019,DD,comparison,,1,own,0
+DM01,La Búsqueda del Tesoro,,Stewart Cowley,1986,DM,comparison,,6,own,0
+DM02,El Globo Fugitivo,,Stewart Cowley,1986,DM,comparison,,6,own,0
+DM03,Perdido en el País del Sueño,,Stewart Cowley,1986,DM,comparison,,6,own,0
+DM04,La Gran Carrera,,Stewart Cowley,1986,DM,comparison,,6,own,0
+DN01,La mina del terror,,,,DN,comparison,,1,own,1
+DN02,La búsqueda del zafiro robado,,,,DN,comparison,,1,own,1
+DT01,La venganza de Tyrna,,Rhondi Vilott,,DT,comparison,,5,own,0
+DT02,La cueva del Rey de la Montaña,Runesword!,Rhondi Vilott,1984,DT,comparison,,7,own,0
+EA02,Delincuentes Del Espacio,Thieves from Space,E. T. Randall,1985,EA,comparison,,1,own,0
+EA03,El Misterio de la Desaparición del Cantante de Rock,The Missing Rock Star Caper,R. Parker McVey,1985,EA,comparison,,1,own,0
+EA04,El Misterio De Loch Ness,Mystery at Loch Ness,Roy Wandelmaier,1985,EA,comparison,,1,own,0
+EA05,El Náufrago De La Isla Misteriosa,Shipwrecked on Mystery Island,Roy Wandelmaier,1985,EA,comparison,,1,own,0
+EA06,Objetivo - La Tierra,Target: Earth,E. T. Randall,1985,EA,comparison,,1,own,0
+EA07,El Pueblo Aterrorizado,Town in Terror,E. T. Randall,1985,EA,comparison,,1,own,0
+EA08,Secuestradores Cósmicos,Cosmic Kidnappers,E. T. Randall,1985,EA,comparison,,1,own,0
+EE01,El Valle del Misterio,,Edward Aral,1990,EE,comparison,,6,own,0
+EE02,El Nieto de Frankenstein,,Edward Aral,1990,EE,comparison,,6,own,0
+EE03,El Rally de los Faraones,,Eugenio Sotillos,1990,EE,comparison,,6,own,0
+EE04,El Tesoro del Pirata,,Eugenio Sotillos,1990,EE,comparison,,6,own,0
+EI02,El Pirata Galáctico,The Galactic Pirate,Seth McEvoy,1983,EI,comparison,,1,own,0
+EI03,Robotlandia,Robot World,Seth McEvoy,1983,EI,comparison,,1,own,0
+EI04,Olimpíada Espacial,Space Olympics,Ron Martinez,1983,EI,comparison,,1,own,0
+EM01,Terrores de la era espacial,Space Age Terrors,Hilary Milton,1983,EM,comparison,,1,own,0
+EM02,Tienda de pesadilla,Nightmare Store,Hilary Milton,1982,EM,comparison,,1,own,0
+EM03,Fuga de la ciudad maldita,Escape from High Doom,Hilary Milton,1984,EM,comparison,,1,own,0
+EM04,Hotel del horror,Horror Hotel,Hilary Milton,1983,EM,comparison,,1,own,0
+EM05,El museo de los muertos vivientes,Museum of the Living Dead,Hilary Milton,1985,EM,comparison,,1,own,0
+EM06,Horror en la mansión Craven,Craven House Horrors,Hilary Milton,1982,EM,comparison,,1,own,0
+EM07,Terror en el parque de diversiones,Fun House Terrors,Hilary Milton,1984,EM,comparison,,1,own,0
+EM08,Los demonios de las mazmorras,Dungeon Demons,Hilary Milton,1985,EM,comparison,,1,own,0
+GA01,El Genio de la Botella,The Genie in the Bottle,Jim Razzi,1983,GA,comparison,,1,own,0
+GA02,La Casa Encantada,The Haunted House,R. A. Montgomery,1981,GA,comparison,,2,own,0
+GA03,Tu Robot Particular,Your Very Own Robot,R. A. Montgomery,1982,GA,comparison,,1,own,0
+GA04,Estás Encogiéndote,Help! You're Shrinking,Edward Packard,1983,GA,comparison,,1,own,0
+GA05,El Monstruo de la Laguna,The Creature from Miller's Pond,Susan Saunders,1983,GA,comparison,,1,own,0
+GA06,¡Dragones!,Dragons,Jim Razzi,1984,GA,comparison,,1,own,0
+GA07,Sendero Indio,Indian Trail,R. A. Montgomery,1983,GA,comparison,,1,own,0
+GA08,El Lodo Verde,The Green Slime,Susan Saunders,1982,GA,comparison,,1,own,0
+GA09,El Circo,The Circus,Edward Packard,1981,GA,comparison,,1,own,0
+GA10,El Tesoro Sumergido,Sunken Treasure,Edward Packard,1982,GA,comparison,,1,own,0
+GA11,Viajes de Ensueño,Dream Trips,Edward Packard,1983,GA,comparison,,1,own,0
+GA12,"Gorga, el Monstruo Espacial","Gorga, The Space Monster",Edward Packard,1982,GA,comparison,,1,own,0
+GA13,Los Tres Deseos,The Three Wishes,Shannon Gilligan,1984,GA,comparison,,1,own,0
+GA14,País de Caballos Salvajes,Wild Horse Country,Lynn Sonberg,1984,GA,comparison,,1,own,0
+GA15,Problemas en el Espacio,Trouble in Space,John Woodcock,1984,GA,comparison,,1,own,0
+GA16,El Sendero Mágico,The Magic Path,Julius Goodman,1985,GA,comparison,,1,own,0
+GA17,La Tumba de la Momia,The Mummy's Tomb,Stephanie Spinner,1985,GA,comparison,,1,own,0
+GA18,El Rapto del Hada,"Fairy Kidnap,The",Shannon Gilligan,1985,GA,comparison,,1,own,0
+GA19,Viaje Espacial,Runaway Spaceship,Susan Saunders,1985,GA,comparison,,1,own,0
+GA20,La Cueva de Hielo,Ice Cave,Susan Saunders,1985,GA,comparison,,1,own,0
+GA21,El Expreso del Oso Polar,The Polar Bear Express,Edward Packard,1984,GA,comparison,,1,own,0
+GA22,El Puerto Embrujado,Haunted Harbor,Shannon Gilligan,1986,GA,comparison,,1,own,0
+GA23,El Hechicero Malvado,The Evil Wizard,Andea Packard,1984,GA,comparison,,1,own,0
+GA24,La Torre de Londres,The Tower of London,Ralph Reese; Susan Saunders,1984,GA,comparison,,1,own,0
+GA25,La Caravana,Caravan,R. A. Montgomery,1987,GA,comparison,,1,own,0
+GA26,El Castillo de Arena,Sand Castle,R. A. Montgomery,1986,GA,comparison,,1,own,0
+GA27,El Caso del Perro Perdido,Lost Dog,R. A. Montgomery,1985,GA,comparison,,1,own,0
+GA28,Intriga durante el Rodaje,The Movie Mystery,Susan Saunders,1987,GA,comparison,,1,own,0
+GA29,Mona ha Desaparecido,Mona is Missing,Shannon Gilligan,1984,GA,comparison,,1,own,0
+GA30,Campamento de Verano,Summer Camp,Judy Gitenstein,1984,GA,comparison,,1,own,0
+GA31,El Árbol de Navidad,Home in Time for Christmas,Shannon Gilligan; R. A. Montgomery,1987,GA,comparison,,1,own,0
+GA32,Tempestad sobre el Cisne Negro,Blizzard at Black Swan Inn,Susan Saunders,1986,GA,comparison,,1,own,0
+GA33,El Árbol de los Búhos,The Owl Tree,R. A. Montgomery,1986,GA,comparison,,1,own,0
+GA34,El Monstruo Piesgrandes,The Bigfoot Mystery,Lynn Sonberg,1983,GA,comparison,,1,own,0
+GA35,¡Fuego!,Fire,R. A. Montgomery,1985,GA,comparison,,1,own,0
+GA36,Resplandor en la Montaña,Light on Burro Mountain,Susan Saunders,1987,GA,comparison,,1,own,0
+GA37,El Gran Tesoro,The Great Zopper Toothpaste Treasure,Jennifer Bach; Amy Brost,1988,GA,comparison,,1,own,0
+GA38,Aventuras en la Estatua de la Libertad,The Miss Liberty Caper,Susan Saunders,1986,GA,comparison,,1,own,0
+GA39,La Carrera del Año,Race of the Year,R. A. Montgomery,1989,GA,comparison,,1,own,0
+GA40,Rescate en el Océano,Stranded,Sara Compton,1989,GA,comparison,,1,own,0
+GV01,El cumpleaños,Little Pig's Birthday,Marcia Leonard,1984,GV,comparison,,2,own,0
+GV02,El panda se ha perdido,Little Panda Gets Lost,Marcia Leonard,1985,GV,comparison,,2,own,0
+GV03,El pequeño búho abandona el nido,Little Owl Leaves the Nest,Marcia Leonard,1984,GV,duplicate,PA01,2,own,0
+GV05,Hacemos las paces,Little Fox's Best Friend,Marcia Leonard,1987,GV,comparison,,2,own,0
+GV06,El conejo y su hermana,Little Rabbit's Baby Sister,Marcia Leonard,1984,GV,comparison,,2,own,0
+GV07,El mapache va a la playa,Little Raccoon Goes to the Beach,Marcia Leonard,1985,GV,comparison,,2,own,0
+GV08,El pato encuentra a un amigo,Little Duck Finds a Friend,Marcia Leonard,1984,GV,duplicate,PA04,2,own,0
+GV09,Una noche en casa de los abuelos,Little Kitten Sleeps Over,Marcia Leonard,1987,GV,comparison,,2,own,0
+GV10,Una tarde lluviosa,Little Puppy's Rainy Day,Marcia Leonard,1987,GV,comparison,,2,own,0
+GV11,¡Vaya día!,Little Kangaroo's Bad Day,Marcia Leonard,1985,GV,comparison,,2,own,0
+GV12,¡Vamos a divertirnos!,Little Goat's Big Brother,Marcia Leonard,1987,GV,comparison,,2,own,0
+HE01,Baakra Está en Peligro,Faster than Light,Edward Packard,1991,HE,comparison,,1,own,0
+HE02,La Invasión de los Céfids,Alien Invaders,Edward Packard,1991,HE,comparison,,1,own,0
+HE03,La Fortaleza Espacial,Space Fortress,Edward Packard,1991,HE,comparison,,1,own,0
+HE04,Los Señores de los Cometas,The Comet Masters,Edward Packard,1991,HE,comparison,,1,own,0
+IF10,Indiana Jones y la máscara del elefante,Indiana Jones and the Mask of the Elephant,Megan Stine; H. William Stine,1987,IF,comparison,,1,own,0
+IF11,Indiana Jones y los monos esclavos de la isla de los aullidos,Indiana Jones and the Ape Slaves of Howling Island,R.L. Stine,1987,IF,comparison,,1,own,0
+IJ01,Indiana Jones y la maldición de la isla del horror,Indiana Jones and the Curse of Horror Island,R.L. Stine,1984,IJ,comparison,,1,own,0
+IJ02,Indiana Jones y el tesoro perdido de Saba,Indiana Jones and the Lost Treasure of Sheba,Rose Estes,1984,IJ,comparison,,1,own,0
+IJ03,Indiana Jones y los gigantes de la torre de plata,Indiana Jones and the Giants of the Silver Tower,R.L. Stine,1984,IJ,comparison,,1,own,0
+IJ04,Indiana Jones y el ojo de los hados,Indiana Jones and the Eye of the Fates,Richard Wenk,1984,IJ,comparison,,1,own,0
+IJ05,Indiana Jones y la copa del vampiro,Indiana Jones and the Cup of the Vampire,Andrew Helfer,1984,IJ,comparison,,1,own,0
+IJ06,Indiana Jones y la legión de la muerte,Indiana Jones and the Legion of Death,Richard Wenk,1984,IJ,comparison,,1,own,0
+IJ07,Indiana Jones y el culto de la cripta de la momia,Indiana Jones and the Cult of the Mummy's Crypt,R.L. Stine,1985,IJ,comparison,,1,own,0
+IJ08,Indiana Jones y el dragón de la venganza,Indiana Jones and the Dragon of Vengeance,H. William Stine; Megan Stine,1985,IJ,comparison,,1,own,0
+IJ09,Indiana Jones y el oro de Gengis Kan,Indiana Jones and the Gold of Genghis Khan,Ellen Weiss,1985,IJ,comparison,,1,own,0
+IO01,El incidente Carlisle,,,1996,IO,comparison,,1,own,1
+IO02,Indiana Jones y la venganza de los antiguos,Indiana Jones in Revenge of the Ancients,,1987,IO,comparison,,6,own,0
+JD01,El laberinto y el dragón mágico,The Maze and the Magic Dragon,Linda Lowery,1985,JD,comparison,,6,own,0
+JD02,El libro de los hechizos,The Witch's Spell Book,Linda Jacobs,1985,JD,comparison,,6,own,0
+JD03,El rey sin corona,The King Who Wore No Crown,Linda Jacobs,1985,JD,comparison,,6,own,0
+JD04,La magia al revés,Backward Magic,Jean Blashfield,1985,JD,comparison,,6,own,0
+JD05,Los ladrones de estrellas,The Star Snatchers,Linda Lowery,1985,JD,comparison,,6,own,0
+JD06,La torre de los sueños de medianoche,Tower of Midnight Dreams,Margaret (Baldwin) Weis,1985,JD,comparison,,6,own,0
+JI01,El valle de los reyes,The Valley of the Kings,Richard Brightfield,1992,JI,comparison,,1,own,0
+JI02,Al sur de la frontera,South of the Border,Richard Brightfield,1992,JI,comparison,,1,own,0
+JI03,La revolución rusa,Revolution in Russia,Richard Brightfield,1992,JI,comparison,,1,own,0
+JI04,Los maestros del Louvre,Masters of the Louvre,Richard Brightfield,1992,JI,comparison,,1,own,0
+JI05,Safari en África,African Safari,Richard Brightfield,1993,JI,comparison,,1,own,0
+JI06,Más allá de la Gran Muralla,Behind the Great Wall,Richard Brightfield,1993,JI,comparison,,1,own,0
+JP01,Elige tu camino hacia el Mundo Perdido de Jurassic Park,Find Your Way to the Lost World,Lara Bergen,1997,JP,duplicate,MP01,3,own,0
+JP03,Elige tu destino en Parque Jurásico,Find Your Way to Jurassic Park,Dinah Sawyer,1994,JP,comparison,,1,own,0
+LT01,Desafío al computador,The Video Avenger,Douglas Colligan,1983,LT,comparison,,6,own,0
+LT02,Carrera hacia el pasado,Race into the Past,Megan Stine; H. William Stine,1983,LT,comparison,,8,own,0
+LT03,Los siniestros estudios de televisión,The Sinister Studios of KESP-TV,Louise Munro Foley,1983,LT,comparison,,3,own,0
+LT04,El secreto de la isla perdida,Secrets of the Lost Island,Lynn Beach,1984,LT,comparison,,3,own,0
+LT05,La brigada de los agentes secretos,Mission of the Secret Spy Squad,Ruth Glick; Eileen Buckholtz,1984,LT,comparison,,2,own,0
+LT06,El corsario del tiempo,The Time Raider,R.L. Stine,1982,LT,comparison,,2,own,0
+LT07,Viaje a Vérnico 5,Journey to Vernico 5,Megan Stine; H. William Stine,1984,LT,comparison,,2,own,0
+LT08,El hechicero,Spellcaster,Katy Brown,1984,LT,comparison,,1,own,0
+LT09,Los jinetes fantasmas de Goldspur,Ghost Riders of Goldspur,Barbara Siegel; Scott Siegel,1985,LT,comparison,,2,own,0
+LV01,A bordo de la lanzadera espacial,The Fantastic Journey of the Space Shuttle Astra,Barbara B. (B.B.) Hiller,1984,LV,comparison,,1,own,0
+LV02,El misterio de las burbujas rosas,The Amazing Bubblegum Caper,Jane O'Connor; Joyce Milton,1983,LV,comparison,,1,own,0
+LV03,Misterio en el hotel de las montañas,Mystery at Mockingbird Manor,Laurie Pascal; Jamie Pascal,1983,LV,comparison,,1,own,0
+LV04,El misterio del diamante Dundee,The Dandee Diamond Mystery,Jane O'Connor; Joyce Milton,1982,LV,comparison,,1,own,0
+LV05,El misterio de la peonza mágica,The Magic Top Mystery,Jane O'Connor; Jim O'Connor,1984,LV,comparison,,1,own,0
+LV06,El misterio de la momia desaparecida,The Mystery of the Missing Mummy,Kate McMullan,1984,LV,comparison,,6,own,0
+LV07,"Rim, el robot rebelde","RIM, The Rebel Robot",Nora Logan,1984,LV,comparison,,1,own,0
+LV08,El caso de la banda del Perrito Caliente,The Hot Dog Gang Caper,Barbara (B.B.) Hiller; Neil W. Hiller,1985,LV,comparison,,1,own,0
+MG01,El bosque de los sueños que desorientan,The Forest of Twisted Dreams,R.L. Stine,1984,MG,comparison,,1,own,1
+MG02,El castillo del cuervo maldito,The Haunted Castle of Ravencurse,Lynn Beach,1985,MG,comparison,,1,own,1
+MG03,El cerco de los dragones,The Siege of the Dragonriders,Eric Affabee (R.L. Stine),1984,MG,comparison,,1,own,1
+MG04,La venganza de la reina de dragones,The Dragon Queen's Revenge,Eric Affabee (R.L. Stine),1986,MG,comparison,,1,own,1
+MG05,Los caballeros fantasmas de Camelot,Ghost Knights of Camelot,David Anthony Kraft,1984,MG,comparison,,1,own,1
+MG06,¿Quién secuestra a la princesa Saralín?,Who Kidnapped Princess Saralinda,Megan Stine; H. William Stine,1984,MG,comparison,,1,own,1
+MG07,El desafío del caballero lobo,Challenge of the Wolf Knight,R.L. Stine,1985,MG,comparison,,1,own,1
+MG08,La amenaza del dueño del tiempo,Conquest of the Time Master,Lynn Beach,1985,MG,comparison,,1,own,1
+MG09,La venganza del caballero halcón,Revenge of the Falcon Knight,Scott Siegel,1985,MG,comparison,,1,own,1
+MG10,Torneo de terror,Tournament for Terror,Megan Stine; H. William Stine,1986,MG,comparison,,1,own,1
+MP01,Vive tu propia aventura en el Mundo Perdido,Find Your Way to the Lost World,Lara Bergen,1997,MP,comparison,,1,own,0
+MT01,El enigma de la Santa María,Voyage with Columbus,Seymour V. Reit,1986,MT,comparison,,1,own,0
+MT02,La leyenda de Hiawatha,The Legend of Hiawatha,Carol Gaskin,1986,MT,comparison,,1,own,0
+MT03,Los primeros colonos,The First Settlers,Carol Gaskin,1987,MT,comparison,,1,own,0
+MT04,El sorprendente Ben Franklin,The Amazing Ben Franklin,Peter Lerangis,1987,MT,comparison,,1,own,0
+MV01,Nuevo viaje al centro de la tierra,,Pedro Montero,1986,MV,comparison,,5,own,0
+MV02,Los caballeros de la galaxia,,Carlos Saiz Cidoncha,1986,MV,comparison,,10,own,0
+MV03,El caso Brackenstall,,Pablo Barrena,1986,MV,comparison,,2,own,0
+MV04,Los viajeros del tiempo,,Pedro Montero,1986,MV,comparison,,4,own,0
+MV05,Tu nombre es Robinson,,Miguel González Casquell,1986,MV,comparison,,5,own,0
+MV06,Aventuras en el Mississippi,,José Ramón Azpiri; José María Méndez,1986,MV,comparison,,5,own,0
+MV07,El mundo perdido del profesor Challenger,,José Ramón Azpiri; José María Méndez,1986,MV,comparison,,4,own,0
+MV08,El secreto de la isla misteriosa,,Pedro Montero,1986,MV,comparison,,4,own,0
+MV09,El sabueso del infierno,,Pablo Barrena,1986,MV,comparison,,5,own,0
+MV10,Soy invisible,,Pedro Montero,1986,MV,comparison,,4,own,0
+MV11,El invitado de Drácula,,José Ramón Azpiri,1986,MV,comparison,,2,own,1
+MV12,En la corte del rey Arturo,,José Antonio Azcano,1986,MV,comparison,,4,own,0
+MV13,Capitán de nave estelar,,Antonio M. Ferrer Abelló; Carlos Saiz Cidoncha,1986,MV,comparison,,4,own,0
+MV14,Los piratas de Malasia,,Miguel González Casquell,1986,MV,comparison,,4,own,0
+MV15,El castillo de Hangyord,,Carlos Saiz Cidoncha,1986,MV,comparison,,4,own,0
+MV16,Viajes a otras dimensiones,,Pedro Montero,1986,MV,comparison,,4,own,0
+MV17,"Fantasmas, S.A.",,José Ramón Azpiri; José María Méndez,1986,MV,comparison,,8,own,1
+MV18,En busca de la ciudad del oro,,Miguel González Casquell,1986,MV,comparison,,4,own,0
+MV19,Viajes en un OVNI,,Pedro Montero,1986,MV,comparison,,4,own,0
+MV20,El ojo de Khoriand'r,,José Ramón Azpiri; José María Méndez,1986,MV,comparison,,9,own,1
+MV21,La mansión de la luna pálida,,Jorgen,2025,MV,comparison,,1,own,0
+ND01,El secreto de la espada de Bromley Hall,The Secret of the Knight's Sword,Carolyn Keene; Franklin W. Dixon,1984,ND,comparison,,1,own,0
+ND02,Peligro sobre el hielo,Danger on Ice,Carolyn Keene; Franklin W. Dixon,1984,ND,comparison,,1,own,0
+ND03,La serpiente emplumada,The Feathered Serpent,Carolyn Keene; Franklin W. Dixon,1984,ND,comparison,,1,own,0
+ND04,Cargamento secreto,Secret Cargo,Carolyn Keene; Franklin W. Dixon,1984,ND,comparison,,1,own,0
+ND05,El enigma de Alaska,,Carolyn Keene; Franklin W. Dixon,,ND,comparison,,1,own,0
+ND06,El misterio del dinero desaparecido,The Missing Money Mystery,Carolyn Keene; Franklin W. Dixon,1985,ND,comparison,,1,own,0
+PA01,El pequeño búho deja el nido,Little Owl Leaves the Nest,Marcia Leonard,1984,PA,comparison,,2,own,0
+PA03,La hermana menor del conejito,Little Rabbit's Baby Sister,Marcia Leonard,1984,PA,duplicate,GV06,2,own,0
+PA04,El patito encuentra un amigo,Little Duck Finds a Friend,Marcia Leonard,1984,PA,comparison,,2,own,0
+PA05,La ratita hace líos,Little Mouse Makes a Mess,Marcia Leonard,1985,PA,comparison,,2,own,0
+PA06,El pequeño panda se pierde,Little Panda Gets Lost,Marcia Leonard,1985,PA,duplicate,GV02,2,own,0
+PE01,La Noche del Hombre Lobo,Night of the Werewolf,Edward Packard,1995,PE,comparison,,1,own,0
+PE02,El Castillo de la Oscuridad,Castle of Darkness,R. A. Montgomery,1995,PE,comparison,,1,own,0
+PE03,¡Soy una Mosca!,Bugged Out,Laban Carrick Hill,1996,PE,comparison,,1,own,0
+PE04,La Momia que no Quería Morir,The Mummy Who Wouldn't Die,E.A.M. Jakab,1996,PE,comparison,,1,own,0
+PE05,La Fiesta de Halloween,The Halloween Party,E.A.M. Jakab,1995,PE,comparison,,1,own,0
+PE06,Joel ha Desaparecido,It Happened at Camp Pine Tree,Janet Hubbard-Brown; R. A. Montgomery,1996,PE,comparison,,1,own,0
+PE07,La Isla Maldita,Island of Doom,Richard Brightfield,1995,PE,comparison,,1,own,0
+PE08,El Bosque Tenebroso,Something's in the Woods,Richard Brightfield,,PE,comparison,,1,own,0
+PE09,El Veneno de la Serpiente,Beware the Snake's Venom,Ken McMurtry,1995,PE,comparison,,1,own,0
+PE10,Un Vampiro en la Oscuridad,Biting for Blood,Edward Packard,1996,PE,comparison,,1,own,0
+PE11,El Espejo Diabólico,How I Became a Freak,Richard Brightfield,1997,PE,comparison,,1,own,0
+PE12,Terror en el Hospital,Welcome to Horror Hospital,Laban Carrick Hill,1997,PE,comparison,,1,own,0
+PE13,La Niña Embrujada,The Haunted Baby,Edward Packard,1997,PE,comparison,,1,own,0
+PE14,Un Amigo Peligroso,The Evil Pen Pal,Laban Carrick Hill,1997,PE,comparison,,1,own,0
+PE15,Arriesga tu Vida en el Arcade,Risk Your Life Arcade,Ken McMurtry,1995,PE,comparison,,1,own,0
+PE16,Cuidado con la Habitación 13,Watch Out for Room 13,Laban Carrick Hill,1996,PE,comparison,,1,own,0
+PE17,El Ataque de la Máscara Viviente,Attack of the Living Mask,Robert Hirschfeld,1997,PE,comparison,,1,own,0
+PE18,La Juguetería del Terror,The Toy Shop of Terror,Laban Carrick Hill,1997,PE,comparison,,1,own,0
+PEIS,Invasión de Serpientes,Snake Invasion,Doug Wilhelm,2016,PEIS,comparison,,2,own,0
+PP05,La supercarrera de mountain-bike,The Super Trail Bike Race,Richard Wenk,1983,PP,comparison,,1,own,0
+PP11,La aventura del dinosaurio,Dinosaur Adventure,Nora Logan,1984,PP,comparison,,1,own,0
+PP12,El misterio de la bailarina,The Ballerina Mystery,Jamie Pascal; Laurie Pascal,1984,PP,comparison,,1,own,0
+PP13,El secreto de la 13,The Secret of 13,Barbara (B.B.) Hiller,1984,PP,comparison,,2,own,0
+PP16,Aventura en el campamento Schoonover,Adventure at Camp Schoonover,Richard Wenk,1985,PP,comparison,,1,own,0
+PP17,"Murf, el monstruo",Murf the Monster,Nora Logan,1985,PP,comparison,,1,own,0
+RBA01,Viaje submarino,Journey Under the Sea,R. A. Montgomery,1977,RBA,duplicate,26,1,own,0
+RBA02,Más allá del espacio,Space and Beyond,R. A. Montgomery,1980,RBA,duplicate,09,1,own,0
+RBA03,El abominable hombre de las nieves,The Abominable Snowman,R. A. Montgomery,1982,RBA,duplicate,04,1,own,0
+RG01,Planetas en Peligro,Planets in Peril,Christopher Black,1984,RG,comparison,,1,own,0
+RG02,La Invasión Androide,The Android Invasion,Christopher Black,1984,RG,comparison,,1,own,0
+RG03,El Planeta Ludus,The Cosmic Funhouse,Christopher Black,1984,RG,comparison,,1,own,0
+RG04,Astros en Desintegración,The Exploding Suns,Christopher Black,1984,RG,comparison,,1,own,0
+RG05,Bandidos de la Galaxia,Galactic Raiders,Christopher Black,1984,RG,comparison,,1,own,0
+RG06,El Sector Maligno,The Weird Zone,Christopher Black,1984,RG,comparison,,1,own,0
+RG07,Dimensión Maldita,Dimension of Doom,Christopher Black,1985,RG,comparison,,1,own,0
+RG08,Planeta Perdido,The Lost Planet,Christopher Black,1985,RG,comparison,,1,own,0
+RG09,Lunas Misteriosas,Moons of Mystery,Christopher Black,1985,RG,comparison,,1,own,0
+RG10,Planeta Hechizado,The Haunted Planet,Christopher Black,1985,RG,comparison,,1,own,0
+RR01,La rebelión de los robots,,Jacqueline Balcells; Ana María Güiraldes; Alberto Balcells,1989,RR,comparison,,7,own,0
+SA01,Viaje al año 3000,Journey to the Year 3000,Edward Packard,1987,SA,comparison,,1,own,0
+SA02,Peligro en Oriente,Danger Zones,R. A. Montgomery,1987,SA,comparison,,1,own,0
+SJ01,El camino del Jedi,The Way of the Jedi,Jake T. Forbes,2008,SJ,comparison,,3,own,0
+SM02,Hasta el infinito y más allá,Space and Beyond,R. A. Montgomery,1980,SM,duplicate,09,1,own,0
+SM03,Peligro en la casa,House of Danger,R. A. Montgomery,1982,SM,comparison,,1,own,0
+SM07,Problemas en el planeta Tierra,Trouble on Planet Earth,R. A. Montgomery,1984,SM,duplicate,39,1,own,0
+SM10,Regreso a la Atlántida,Return to Atlantis,R. A. Montgomery,1988,SM,duplicate,69,1,own,0
+SO01,El Mundo Imaginado,,Jesús Zatón,1985,SO,comparison,,9,own,0
+SO02,La Serpiente de Fuego,,Jesús Zatón,1985,SO,comparison,,8,own,0
+SO03,El Secreto del Unicornio,,Jesús R. Castellano,1986,SO,comparison,,9,own,0
+SO04,La Trama de Argel,,José Luis García Martín,1986,SO,comparison,,7,own,0
+SO05,"Viejo Amigo, Sherlock",,M. Quinto Grané,1986,SO,comparison,,10,own,0
+SO06,Misión Rescate Oculto,,Ángel de la Calle,1986,SO,comparison,,9,own,0
+SO07,Robo en el Templo,,Luis Antonio Alías,1986,SO,comparison,,9,own,0
+SO08,El Enviado,,Juan Antonio de Blas,1986,SO,comparison,,7,own,0
+SO09,Caza y captura del Mago Sopablá,,M.ª Carmen Villar,1986,SO,comparison,,10,own,0
+SO10,La Reina de los Cíclopes,,Carlota Marval,1986,SO,comparison,,9,own,0
+SO11,La Ciudad de los Deseos,,Rosa Romá,1986,SO,comparison,,9,own,0
+SO12,Viaje al Futuro,,Kalondi,1986,SO,comparison,,9,own,0
+SO13,Samurai,,Jesús R. Castellano,1987,SO,comparison,,11,own,0
+SO14,El Misterio de los Grandes Almacenes,,Carmen Morales,1987,SO,comparison,,9,own,0
+SO15,En la Isla de Tahir,,Pablo Mérida,1987,SO,comparison,,9,own,0
+SO16,Nacerá Un Robot,,Ángel de la Calle,1987,SO,comparison,,10,own,0
+SO17,La Espada Mágica,,Daniel Tubau,1987,SO,comparison,,9,own,0
+SO18,"Orbil, Un Mundo De Fantasía",,Isidoro Lander,1988,SO,comparison,,9,own,0
+SO19,Ídolo del Rock,,Carlos René,1988,SO,comparison,,9,own,0
+SO20,El Laberinto de Krochne,,José Benito Tucho Calvo,1988,SO,comparison,,1,own,0
+SO21,El Secreto de los Alquimistas,,Elvira Menéndez,1987,SO,comparison,,11,own,0
+SO22,El Valle del Buda,,Luis Antonio Alías,1987,SO,comparison,,9,own,0
+SO23,El Medallón Granate,,Tena; Amat,1988,SO,comparison,,7,own,0
+SO24,La Ciudad de Hielo,,Alfredo Muñoz,1988,SO,comparison,,9,own,0
+SO25,El Secreto del Abismo,,Francisco J. Gutiérrez,1988,SO,comparison,,9,own,0
+SO26,La Ciudad de Cristal,,José Antonio Perozo,1987,SO,comparison,,7,own,0
+SO27,Dínamo Kid,,Pablo Mérida,1988,SO,comparison,,9,own,0
+SO28,Satélite Maldito,,Eduardo García,1988,SO,comparison,,7,own,0
+SW01,Han y Chewie,,Cavan Scott,2018,SW,comparison,,1,own,0
+SW02,Luke y Leia,,Cavan Scott,2018,SW,comparison,,11,own,0
+SW03,Obi-Wan y Anakin,,Cavan Scott,2019,SW,comparison,,9,own,0
+SW04,Finn y Poe,,Cavan Scott,2019,SW,comparison,,7,own,0
+TF01,La Guerra de los Dinobots,Dinobot War,Dave Morris,1985,TF,comparison,,1,own,0
+TF02,Peligro en las Estrellas,Peril from the Stars,Dave Morris,1985,TF,comparison,,1,own,0
+TF03,La Isla del Terror,Island of Fear,Dave Morris,1986,TF,comparison,,1,own,0
+TF04,Choque en la Autopista,Highway Clash,Dave Morris,1986,TF,comparison,,1,own,0
+TF05,El Pantano del Escorpion,Swamp of the Scorpion,Dave Morris,1987,TF,comparison,,1,own,0
+TF06,Desierto Peligroso,,Dave Morris,1987,TF,comparison,,1,own,0
+TJ01,Los Dinobots Contraatacan,Dinobots Strike Back,Casey Todd,1985,TJ,comparison,,1,own,0
+TJ02,Camino a la Batalla,Battle Drive,Barbara Siegel; Scott Siegel,1985,TJ,comparison,,1,own,0
+TJ03,El Ataque de los Insecticons,Attack of the Insecticons,Lynn Beach,1985,TJ,comparison,,1,own,0
+TJ04,Terremoto,Earthquake,Ann Matthews,1986,TJ,comparison,,1,own,0
+TJ05,Combate en el Desierto,Desert Flight,Jim Razzi,1986,TJ,comparison,,1,own,0
+TJ06,El Veneno de los Decepticons,Decepticon Poison,Judith Bauer Stamper,1986,TJ,comparison,,1,own,0
+TJ07,Alerta Autobot,Autobot Alert,Judith Bauer Stamper,1986,TJ,comparison,,1,own,0
+TJ08,Proyecto Roba-Cerebros,Project Brain Drain,Barbara Siegel; Scott Siegel,1986,TJ,comparison,,1,own,0
+TJ09,La Amenaza Invisible,The Invisibility Factor,Josepha Sherman,1986,TJ,comparison,,1,own,0
+TM01,El Abominable Hombre de las Nieves,The Abominable Snowman,R. A. Montgomery,1982,TM,duplicate,04,1,own,0
+TM02,Viaje al Fondo del Mar,Journey Under the Sea,R. A. Montgomery,1977,TM,duplicate,26,1,own,0
+TM03,El Espacio y Más Allá,Space and Beyond,R. A. Montgomery,1980,TM,duplicate,09,1,own,0
+TM04,Las Joyas Perdidas de Nabotti,The Lost Jewels of Nabooti,R. A. Montgomery,1981,TM,duplicate,02,1,own,0
+TM05,El Misterio de los Mayas,Mystery of the Maya,R. A. Montgomery,1981,TM,duplicate,AI11,1,own,0
+TM06,La Casa del Peligro,House of Danger,R. A. Montgomery,1982,TM,duplicate,SM03,1,own,0
+TM07,Correr por siempre,The Race Forever,R. A. Montgomery,1983,TM,duplicate,07,1,own,0
+TM08,Escapar,Escape,R. A. Montgomery,1983,TM,duplicate,13,1,own,0
+TR01,El tercer planeta de Altair,The Third Planet from Altair,Edward Packard,1979,TR,comparison,,1,own,0
+TR02,Espía para George Washington,Spy for George Washington,Jay Leibold,1985,TR,comparison,,1,own,0
+TR03,Ciudad Deadwood,Deadwood City,Edward Packard,1979,TR,comparison,,1,own,0
+TT01,El secreto de los caballeros,Secret of the Knights,Jim Gasperini,1984,TT,comparison,,1,own,0
+TT02,Al encuentro de los dinosaurios,Search for Dinosaurs,David Bischoff,1984,TT,comparison,,1,own,0
+TT03,La espada del samurai,Sword of the Samurai,Michael Reaves,1984,TT,comparison,,1,own,0
+TT04,La ruta de los piratas,Sail with Pirates,Jim Gasperini,1984,TT,comparison,,1,own,0
+TT05,La guerra de Secesión,Civil War Secret Agent,Steve Perry,1984,TT,comparison,,1,own,0
+TT06,Los anillos de Saturno,The Rings of Saturn,Arthur Byron Cover,1985,TT,comparison,,1,own,0
+TT07,La era glacial,Ice Age Explorer,Dougal Dixon,1985,TT,comparison,,1,own,0
+TT08,El misterio de la Atlántida,The Mystery of Atlantis,Jim Gasperini,1985,TT,comparison,,1,own,0
+TT09,El Pony Express,Wild West Rider,Stephen Overholser,1985,TT,comparison,,1,own,0
+TT10,La Revolución americana,American Revolutionary,Arthur Byron Cover,1985,TT,comparison,,1,own,0
+TT11,Misión en la II Guerra Mundial,Mission to World War II,Susan Nanus; Marc Kornblatt,1986,TT,comparison,,1,own,0
+TT12,En busca de las fuentes del Nilo,Search for the Nile,Robert W. Walker,1986,TT,comparison,,1,own,0
+TT13,El secreto del tesoro real,Secret of the Royal Treasure,Carol Gaskin,1986,TT,comparison,,1,own,0
+TT14,La hoja de la guillotina,Blade of the Guillotine,Arthur Byron Cover,1986,TT,comparison,,1,own,0
+TT15,En busca de las ciudades de oro,Quest for the Cities of Gold,Richard Glatzer,1987,TT,comparison,,1,own,0
+TT16,El detective de Scotland Yard,Scotland Yard Detective,Seymour V. Reit,1987,TT,comparison,,1,own,0
+TT17,La mascarilla del héroe,Death Mask of Pancho Villa,Carol Gaskin,1987,TT,comparison,,1,own,0
+TT18,La espada de César,Sword of Caesar,Robin Stevenson; Bruce Stevenson,1987,TT,comparison,,1,own,0
+TT19,Rumbo a Australia,Bound for Australia,Nancy Bailey,1987,TT,comparison,,1,own,0
+TT20,El imperio mongol,Caravan to China,Carol Gaskin,1987,TT,comparison,,1,own,0
+TT21,La leyenda del rey Arturo,Quest for King Arthur,Ruth Ashby,1988,TT,comparison,,1,own,0
+TT22,El último dinosaurio,Last of the Dinosaurs,Peter Lerangis,1988,TT,comparison,,1,own,0
+TT23,El Barón Rojo,World War I Flying Ace,Richard Mueller,1988,TT,comparison,,1,own,0
+TT24,Las claves secretas,World War II Code Breaker,Peter Lerangis,1989,TT,comparison,,1,own,0
+TT25,El fuego de la Inquisición,Flame of the Inquisition,Marc Kornblatt,1986,TT,comparison,,1,own,0
+TV01,En Busca del Tesoro,,Eugenio Sotillos; J. Nabau,,TV,comparison,,6,own,0
+TV02,La Esfera del Tiempo,,Eugenio Sotillos; J. Nabau,,TV,comparison,,6,own,0
+TV03,Vacaciones Peligrosas,,Eugenio Sotillos; J. Nabau,,TV,comparison,,6,own,0
+TV04,El Misterio del Pato Azul,,Eugenio Sotillos; J. Nabau,,TV,comparison,,6,own,0
+TW02,El tren del terror,The Train of Terror,Louise Munro Foley,1982,TW,comparison,,1,own,0
+TW03,La fórmula de los problemas,The Formula for Trouble,Megan Stine; H. William Stine,1983,TW,comparison,,1,own,0
+TW04,La espada dorada de Dragonwalk,Golden Sword of Dragonwalk,R.L. Stine,1983,TW,comparison,,1,own,0
+TW06,Aterrizaje forzoso,Crash Landing,Arthur Roth,1983,TW,comparison,,1,own,0
+TW10,Los horrores del museo embrujado,Horrors of the Haunted Museum,R.L. Stine,1983,TW,comparison,,1,own,0
+TW11,Acampada en la montaña del peligro,Camp-Out on Danger Mountain,Barbara B. (B.B. Hiller),1984,TW,comparison,,1,own,0
+TW13,Medianoche en la mansión de los monstruos,Midnight at Monster Mansion,Steven Otfinoski,1984,TW,comparison,,1,own,0
+TW14,Millonario al instante,Instant Millionaire,R.L. Stine,1984,TW,comparison,,1,own,0
+TW18,Llamando al espacio exterior,Calling Outer Space,Jean Nugent,1985,TW,comparison,,1,own,0
+VT01,En Busca del Paso Secreto,,Ascensión Tudela,1985,VT,comparison,,7,own,0
+VT02,Hacia El Nuevo Mundo,,Jaime Collyer; Patricia Fernández Bieberach,2001,VT,comparison,,13,own,0
+WD01,Las aventuras de Pinocho,Pinocchio's Adventures,Jim Razzi,1985,WD,comparison,,1,own,0
+WD02,Blancanieves en el bosque encantado,Snow White in the Enchanted Forest,Jim Razzi,1985,WD,comparison,,1,own,0
+WD03,La Bella Durmiente y el príncipe,Sleeping Beauty and the Prince,Jim Razzi,1985,WD,comparison,,1,own,0
+WD04,Aventuras de Alicia en el País de las Maravillas,Alice's Wonderland Adventure,Jim Razzi,1985,WD,comparison,,1,own,0
+WD05,Peter Pan en el País de Nunca Jamás,Peter Pan in Never-Land,Jim Razzi,1986,WD,comparison,,1,own,0
+WD06,Bambi,Bambi's Woodland Adventure,Jim Razzi,1987,WD,comparison,,1,own,0
+WD07,El libro de la selva,Jungle Book Adventure,Jim Razzi,1986,WD,comparison,,1,own,0
+WD08,La mágica aventura de Cenicienta,Cinderella's Magic Adventure,Jim Razzi,1985,WD,comparison,,1,own,0
+WD09,El circo de Dumbo,Dumbo's Circus,Jim Razzi,1985,WD,comparison,,1,own,0
+ZK01,Las Fuerzas de Krill,The Forces of Krill,S. Eric Meretsky,1983,ZK,comparison,,8,own,0
+ZK02,La Búsqueda de Malifestro,The Malifestro Quest,S. Eric Meretsky,1983,ZK,comparison,,7,own,0
+ZK03,La Caverna del Destino,The Cavern of Doom,S. Eric Meretsky,1983,ZK,comparison,,8,own,0
+ZK04,Conquista en Quendor,Conquest at Quendor,S. Eric Meretsky,1984,ZK,comparison,,6,own,0
+WW01,The Castle of No Return,The Castle of No Return,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW02,"Vampires, Spies and Alien Beings","Vampires, Spies and Alien Beings","R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW03,The Spell of the Black Raven,The Spell of the Black Raven,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW04,Famous and Rich,Famous and Rich,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW05,Lost in a Strange Land,Lost in a Strange Land,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW07,Curse of the Sunken Treasure,Curse of the Sunken Treasure,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW08,Cosmic Encounters,Cosmic Encounters,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW09,Creatures of the Dark,Creatures of the Dark,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1982,WW,comparison,,1,gallery,0
+WW10,Invasion of the Black Slime,Invasion of the Black Slime,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WW,comparison,,1,gallery,0
+WW11,Space Raiders and the Planet of Doom,Space Raiders and the Planet of Doom,Stephen Mooser,1983,WW,comparison,,1,gallery,0
+WW12,Trapped in the Black Box,Trapped in the Black Box,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WW,comparison,,1,gallery,0
+WW13,Starship Warrior,Starship Warrior,Stephen Mooser,1984,WW,comparison,,1,gallery,0
+WW14,"Poltergeists, Ghosts and Psychic Encounters","Poltergeists, Ghosts and Psychic Encounters","R.G. Austin, Rita Golden Gelman, Nancy Lamb",1984,WW,comparison,,1,gallery,0
+WW15,Star Trek: Voyage to Adventure,Star Trek: Voyage to Adventure,Michael J. Dodge (John M. Ford),1984,WW,comparison,,1,gallery,0
+WW16,The Shadow Stealers,The Shadow Stealers,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1984,WW,comparison,,1,gallery,0
+WW17,Invasion of the Mutants,Invasion of the Mutants,Stephen Mooser,1985,WW,comparison,,1,gallery,0
+WW18,Islands of Terror,Islands of Terror,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1985,WW,comparison,,1,gallery,0
+WW19,Nightmare Planet,Nightmare Planet,Stephen Mooser,1985,WW,comparison,,1,gallery,0
+WW20,Mind Bandits,Mind Bandits,Stephen Mooser,1985,WW,comparison,,1,gallery,0
+WW21,Ten-Ton Monster,Ten-Ton Monster,"R.G. Austin, Nancy Lamb",1985,WW,comparison,,1,gallery,0
+WW22,The Champ of TV Wrestling,The Champ of TV Wrestling,"Barbara Siegel, Scott Siegel",1986,WW,comparison,,1,gallery,0
+WW23,Monster Express,Monster Express,Stephen Mooser,1986,WW,comparison,,1,gallery,0
+WW24,Star Trek: Phaser Fight,Star Trek: Phaser Fight,"Barbara Siegel, Scott Siegel",1986,WW,comparison,,1,gallery,0
+AT01,The First Journey,The First Journey,K.A. Applegate,1999,AT,comparison,,1,gallery,0
+AT02,The Next Passage,The Next Passage,K.A. Applegate,2000,AT,comparison,,1,gallery,0
+BM01,The Case of the Mummy's Tomb,The Case of the Mummy's Tomb,Milo Dennison,1985,BM,comparison,,5,gallery,0
+BM02,The Secrets of Stonehenge,The Secrets of Stonehenge,Milo Dennison,1986,BM,comparison,,5,gallery,0
+CH01,Choose,Choose,Carey Wallace,2005,CH,comparison,,1,gallery,0
+CR01,Tales from the Crypt: Name Your Nightmare,Tales from the Crypt: Name Your Nightmare,J.D. Lowder,1995,CR,comparison,,1,gallery,0
+CY01,Beyond the Great Wall,Beyond the Great Wall,Jay Leibold (Jay Montavon),1987,CY,comparison,,1,gallery,0
+CY02,Longhorn Territory,Longhorn Territory,Marc Newman,1987,CY,comparison,,1,gallery,0
+CY03,The First Olympics,The First Olympics,Ben M. Baglio,1988,CY,comparison,,1,gallery,0
+CY04,Terror in Australia,Terror in Australia,Shannon Gilligan,1988,CY,comparison,,1,gallery,0
+CY05,Hurricane,Hurricane,Richard Brightfield,1988,CY,comparison,,1,gallery,0
+CY06,Track of the Bear,Track of the Bear,R.A. Montgomery,1988,CY,comparison,,1,gallery,0
+CY07,You Are a Monster,You Are a Monster,Edward Packard,1988,CY,comparison,,1,gallery,0
+CY08,Exiled to Earth,Exiled to Earth,R.A. Montgomery,1988,CY,comparison,,1,gallery,0
+CY09,Master of Kung Fu,Master of Kung Fu,Richard Brightfield,1989,CY,comparison,,1,gallery,0
+CY10,South Pole Sabotage,South Pole Sabotage,Seddon Johnson,1989,CY,comparison,,1,gallery,0
+CY11,Mutiny in Space,Mutiny in Space,"R.A. Montgomery, Edward Packard",1989,CY,comparison,,1,gallery,0
+CY12,You Are a Superstar,You Are a Superstar,Edward Packard,1989,CY,comparison,,1,gallery,0
+CY13,Captive,Captive,"Bill Hampton, Luann Hampton",1989,CY,comparison,,1,gallery,0
+CY14,Stock Car Champion,Stock Car Champion,R.A. Montgomery,1989,CY,comparison,,1,gallery,0
+CY15,Through the Black Hole,Through the Black Hole,Edward Packard,1990,CY,comparison,,1,gallery,0
+CY16,You Are a Millionaire,You Are a Millionaire,Jay Leibold (Jay Montavon),1990,CY,comparison,,1,gallery,0
+CY17,Revenge of the Russian Ghost,Revenge of the Russian Ghost,Jay Leibold (Jay Montavon),1990,CY,comparison,,1,gallery,0
+CY18,The Worst Day of Your Life,The Worst Day of Your Life,Edward Packard,1990,CY,comparison,,1,gallery,0
+CY19,"Alien, Go Home","Alien, Go Home",Seddon Johnson,1990,CY,comparison,,1,gallery,0
+CY20,Master of Tae Kwon Do,Master of Tae Kwon Do,Richard Brightfield,1990,CY,comparison,,1,gallery,0
+CY21,Grave Robbers,Grave Robbers,Ramsey Montgomery,1990,CY,comparison,,1,gallery,0
+CY22,The Cobra Connection,The Cobra Connection,Louise Munro Foley,1990,CY,comparison,,1,gallery,0
+CY23,Hijacked,Hijacked,Richard Brightfield,1990,CY,comparison,,1,gallery,0
+CY24,Fight for Freedom,Fight for Freedom,Jay Leibold (Jay Montgomery),1990,CY,comparison,,1,gallery,0
+CY25,Master of Karate,Master of Karate,Richard Brightfield,1990,CY,comparison,,1,gallery,0
+CY26,Smoke Jumper,Smoke Jumper,R.A. Montgomery,1991,CY,comparison,,1,gallery,0
+CY27,The Lost Ninja,The Lost Ninja,Jay Leibold (Jay Montavon),1991,CY,comparison,,1,gallery,0
+CY28,Kidnapped,Kidnapped,Edward Packard,1991,CY,comparison,,1,gallery,0
+CY29,The Search for Aladdin's Lamp,The Search for Aladdin's Lamp,Jay Leibold (Jay Montavon),1991,CY,comparison,,1,gallery,0
+CY30,Vampire Invaders,Vampire Invaders,Edward Packard,1991,CY,comparison,,1,gallery,0
+CY31,The Terrorist Trap,The Terrorist Trap,Shannon Gilligan,1991,CY,comparison,,1,gallery,0
+CY32,Magic Master,Magic Master,Edward Packard,1992,CY,comparison,,1,gallery,0
+CY33,Superbike,Superbike,Edward Packard,1992,CY,comparison,,1,gallery,0
+CY34,Outlaw Gulch,Outlaw Gulch,Ramsey Montgomery,1992,CY,comparison,,1,gallery,0
+CY35,Master of Martial Arts,Master of Martial Arts,Richard Brightfield,1992,CY,comparison,,1,gallery,0
+CY36,Viking Raiders,Viking Raiders,Edward Packard,1992,CY,comparison,,1,gallery,0
+CY37,Earthquake,Earthquake,Alison Gilligan,1992,CY,comparison,,1,gallery,0
+CY38,Surf Monkeys,Surf Monkeys,Jay Leibold (Jay Montavon),1992,CY,comparison,,1,gallery,0
+CY39,Playoff Champion,Playoff Champion,Felix Von Moschzisker,1993,CY,comparison,,1,gallery,0
+CY40,Roller Star,Roller Star,Edward Packard,1993,CY,comparison,,1,gallery,0
+CY41,Scene of the Crime,Scene of the Crime,Doug Wilhelm,1993,CY,comparison,,1,gallery,0
+CY42,Motocross Mania,Motocross Mania,R.A. Montgomery,1993,CY,comparison,,1,gallery,0
+CY43,Horror House,Horror House,Edward Packard,1993,CY,comparison,,1,gallery,0
+CY44,Project UFO,Project UFO,R.A. Montgomery,1994,CY,comparison,,1,gallery,0
+CY45,Everest Adventure,Everest Adventure,A.C. Montgomery,1994,CY,comparison,,1,gallery,0
+CY46,War with the Mutant Spider Ants,War with the Mutant Spider Ants,Edward Packard,1994,CY,comparison,,1,gallery,0
+CY47,You Are an Alien,You Are an Alien,Edward Packard,1995,CY,comparison,,1,gallery,0
+CY48,Possessed,Possessed,R.A. Montgomery,1995,CY,comparison,,1,gallery,0
+CY49,Shadow of the Swastika,Shadow of the Swastika,Doug Wilhelm,1995,CY,comparison,,1,gallery,0
+CY50,Master of Aikido,Master of Aikido,Richard Brightfield,1995,CY,comparison,,1,gallery,0
+CY51,Moon Quest,Moon Quest,Anson Montgomery,1996,CY,comparison,,1,gallery,0
+CY52,Death in the Dorm,Death in the Dorm,R.A. Montgomery,1996,CY,comparison,,1,gallery,0
+CY53,The Gold Medal Secret,The Gold Medal Secret,Doug Wilhelm,1996,CY,comparison,,1,gallery,0
+CY54,The Underground Railroad,The Underground Railroad,Doug Wilhelm,1996,CY,comparison,,1,gallery,0
+CY55,Master of Kendo,Master of Kendo,Richard Brightfield,1997,CY,comparison,,1,gallery,0
+CY56,Killer Virus,Killer Virus,R.A. Montgomery,1997,CY,comparison,,1,gallery,0
+CY57,River of No Return,River of No Return,Vince Lahey,1997,CY,comparison,,1,gallery,0
+CY58,Stampede,Stampede,Laban Carrick Hill,1997,CY,comparison,,1,gallery,0
+CY59,Fire on Ice,Fire on Ice,Edward Packard,1998,CY,comparison,,1,gallery,0
+CY60,Fugitive,Fugitive,Edward Packard,1998,CY,comparison,,1,gallery,0
+CY61,CyberHacker,CyberHacker,Anson Montgomery,1998,CY,comparison,,1,gallery,0
+CY62,Mayday,Mayday,"Andrea Packard, Edward Packard",1998,CY,comparison,,1,gallery,0
+CY63,Forecast from Stonehenge,Forecast from Stonehenge,R.A. Montgomery,2007,CY,comparison,,1,gallery,0
+CY64,Track Star,Track Star,R.A. Montgomery,2009,CY,comparison,,1,gallery,0
+CY65,Showdown,Showdown,Shannon Gilligan,1992,CY,comparison,,1,gallery,0
+CY66,Gunfire at Gettysburg,Gunfire at Gettysburg,Doug Wilhelm,,CY,comparison,,1,gallery,0
+DJ01,The Melting Pot: An Adventure in New York,The Melting Pot: An Adventure in New York,Kenneth D. Roseman,1984,DJ,comparison,,1,gallery,0
+DJ02,Until the Messiah Comes,Until the Messiah Comes,Kenneth D. Roseman,1999,DJ,comparison,,1,gallery,0
+DP01,The Saturday Night Bash,The Saturday Night Bash,Linda Joy Singleton,1994,DP,comparison,,4,gallery,0
+DP02,Spring Break,Spring Break,Linda Joy Singleton,1994,DP,comparison,,4,gallery,0
+DR01,Holiday Romance,Holiday Romance,Julie Cahn,1983,DR,comparison,,1,gallery,0
+DW01,Escape from Fire Island,Escape from Fire Island,James H. English,2003,DW,comparison,,1,gallery,0
+DW02,Night of a Thousand Boyfriends,Night of a Thousand Boyfriends,Miranda Clarke,2003,DW,comparison,,1,gallery,0
+DY01,Under Whose Influence,Under Whose Influence,Judy Laik,1994,DY,comparison,,0,gallery,0
+EQ01,Captive Planet,Captive Planet,Morris Simon,1984,EQ,comparison,,5,gallery,0
+EQ02,Conan the Undaunted,Conan the Undaunted,James M. Ward,1984,EQ,comparison,,5,gallery,0
+EQ03,Conan and the Prophecy,Conan and the Prophecy,Roger E. Moore,1984,EQ,comparison,,5,gallery,0
+EQ04,Trouble on Artule,Trouble on Artule,Catherine McGuire,1984,EQ,comparison,,5,gallery,0
+EQ05,Conan the Outlaw,Conan the Outlaw,Roger E. Moore,1984,EQ,comparison,,5,gallery,0
+EQ06,Tarzan and the Well of Slaves,Tarzan and the Well of Slaves,Dougles Niles,1985,EQ,comparison,,5,gallery,0
+EQ07,Tarzan and the Tower of Diamonds,Tarzan and the Tower of Diamonds,Richard Reinsmith,1985,EQ,comparison,,5,gallery,0
+EQ08,Dungeon of Fear,Dungeon of Fear,Michael Andews,1994,EQ,comparison,,0,gallery,0
+EQ09,Castle of the Undead,Castle of the Undead,George Barr,1994,EQ,comparison,,1,gallery,0
+EQ10,Secret of the Djinn,Secret of the Djinn,Jean Rabe,1994,EQ,comparison,,0,gallery,0
+EQ11,Siege of the Tower,Siege of the Tower,Ken Antilles,1994,EQ,comparison,,1,gallery,0
+EQ12,A Wild Ride,A Wild Ride,Louis Anderson,1994,EQ,comparison,,1,gallery,0
+EQ13,American Knights,American Knights,Nicholas (Nick) Pollotta,1995,EQ,comparison,,1,gallery,0
+EQ14,Night of the Tiger,Night of the Tiger,Jean Rabe,1995,EQ,comparison,,1,gallery,0
+EQ15,Galactic Challenge,Galactic Challenge,Allen Varney,1995,EQ,comparison,,1,gallery,0
+EQ16,Forest of Darkness,Forest of Darkness,Michael Andrews,,EQ,comparison,,1,gallery,0
+ET01,Tenopia Island,Tenopia Island,Edward Packard,1986,ET,comparison,,1,gallery,0
+ET02,Trapped in the Sea Kingdom,Trapped in the Sea Kingdom,Richard Brightfield,1986,ET,comparison,,1,gallery,0
+ET03,Terror on Kabran,Terror on Kabran,Richard Brightfield,1986,ET,comparison,,1,gallery,0
+ET04,Star System Tenopia,Star System Tenopia,Richard Brightfield,1986,ET,comparison,,1,gallery,0
+EX01,Journey to the Center of the Atom,Journey to the Center of the Atom,Carol Gaskin,1987,EX,comparison,,1,gallery,0
+EX02,Destination: Brain,Destination: Brain,Seth McEvoy,1987,EX,comparison,,1,gallery,0
+EX03,In Search of a Shark,In Search of a Shark,Peter Lerangis,1987,EX,comparison,,1,gallery,0
+EX04,Escape from Jupiter,Escape from Jupiter,Seth McEvoy,1987,EX,comparison,,1,gallery,0
+FF01,The Master of Mazes,The Master of Mazes,Carol Gaskin,1985,FF,comparison,,1,gallery,0
+FF02,The Forbidden Towers,The Forbidden Towers,Carol Gaskin,1985,FF,comparison,,1,gallery,0
+FH01,Summer in the Sun,Summer in the Sun,Jan Gelman,1983,FH,comparison,,1,gallery,0
+FH02,"Sun, Sea and Boys","Sun, Sea and Boys",Caroline B. Cooney,1984,FH,comparison,,1,gallery,0
+FH03,Lots of Boys,Lots of Boys,Jan Gelman,1985,FH,comparison,,1,gallery,0
+FH04,Seven-Boy Vacation,Seven-Boy Vacation,Jan Gelman,1986,FH,comparison,,1,gallery,0
+FO01,"The Ring, the Sword, and the Unicorn","The Ring, the Sword, and the Unicorn",James M. Ward,1983,FO,comparison,,7,gallery,0
+FR01,The Thundercats and the Ghost Warrior,The Thundercats and the Ghost Warrior,"H. William Stine, Megan Stine",1985,FR,comparison,,7,gallery,0
+FR02,The Thundercats and the Snowmen of Hook Mountain,The Thundercats and the Snowmen of Hook Mountain,"H. William Stine, Megan Stine",1985,FR,comparison,,7,gallery,0
+FR03,The Three Investigators in: The Case of the Weeping Coffin,The Three Investigators in: The Case of the Weeping Coffin,"H. William Stine, Megan Stine",1985,FR,comparison,,3,gallery,0
+FR04,The Three Investigators in: The Case of the House of Horrors,The Three Investigators in: The Case of the House of Horrors,"H. William Stine, Megan Stine",1986,FR,comparison,,9,gallery,0
+FR05,The Three Investigators in: The Case of the Savage Statue,The Three Investigators in: The Case of the Savage Statue,M.V. Carey,1987,FR,comparison,,5,gallery,0
+FT01,Secret of the Old Museum,Secret of the Old Museum,Roy Wandelmaier,1985,FT,comparison,,1,gallery,0
+GG01,Golden Girl and the Vanishing Unicorn,Golden Girl and the Vanishing Unicorn,R.L. Stine,1986,GG,comparison,,1,gallery,0
+GG02,Golden Girl in the Land of Dreams,Golden Girl in the Land of Dreams,Alice Storey,1986,GG,comparison,,1,gallery,0
+HE05,The Fiber People,The Fiber People,Edward Packard,1992,HE,comparison,,1,gallery,0
+HE06,The Planet Eater,The Planet Eater,,,HE,comparison,,1,gallery,0
+HX01,Have Your Own Extra-Terrestrial Adventure,Have Your Own Extra-Terrestrial Adventure,Douglas Hill,1983,HX,comparison,,1,gallery,0
+JI07,The Roaring Twenties,The Roaring Twenties,Richard Brightfield,1993,JI,comparison,,1,gallery,0
+JI08,The Irish Rebellion,The Irish Rebellion,Richard Brightfield,1993,JI,comparison,,1,gallery,0
+LG01,Woman Up the Corporate Ladder,Woman Up the Corporate Ladder,Angela Harper,1983,LG,comparison,,1,gallery,0
+LZ01,High Spy,High Spy,Robert Coulson,1987,LZ,comparison,,5,gallery,0
+LZ02,"Danger, Second Hand","Danger, Second Hand",Bruce Algozin,1987,LZ,comparison,,5,gallery,0
+LZ03,Invisible Rival,Invisible Rival,Bruce Algozin,1987,LZ,comparison,,5,gallery,0
+MA01,Tangle in Tijuana,Tangle in Tijuana,"Lilla Zuckerman, Nora Zuckerman",2003,MA,comparison,,3,gallery,0
+MB01,The Adventures of Thumbelina,The Adventures of Thumbelina,"Margaret Davidson, Carson Davidson",1987,MB,comparison,,1,gallery,0
+MB02,The Adventures of Puss in Boots,The Adventures of Puss in Boots,"Margaret Davidson, Carson Davidson",,MB,comparison,,1,gallery,0
+MB03,The Adventures of Snow White and the Seven Dwarfs,The Adventures of Snow White and the Seven Dwarfs,,,MB,comparison,,1,gallery,0
+MC01,The Cereal Box Adventures,The Cereal Box Adventures,Barbara Bartholomew,1981,MC,comparison,,1,gallery,0
+MC02,Professor Q's Mysterious Machine,Professor Q's Mysterious Machine,Donna Fletcher Crow,1982,MC,comparison,,1,gallery,0
+MC03,Flight into the Unknown,Flight into the Unknown,Barbara Bartholomew,1982,MC,comparison,,1,gallery,0
+MC04,The President's Stuck in the Mud and Other Wild West Escapades,The President's Stuck in the Mud and Other Wild West Escapades,Stephen A. Bly,1982,MC,comparison,,1,gallery,0
+MC05,Dr. Zarnof's Evil Plot,Dr. Zarnof's Evil Plot,Donna Fletcher Crow,1983,MC,comparison,,1,gallery,0
+MC06,A Horse Named Funny Bits,A Horse Named Funny Bits,Rose Marie Goble,1983,MC,comparison,,1,gallery,0
+MC07,Mr. X's Golden Scheme,Mr. X's Golden Scheme,Donna Fletcher Crow,1985,MC,comparison,,1,gallery,0
+MC08,Trouble in Quartz Mountain Tunnel,Trouble in Quartz Mountain Tunnel,Stephen A. Bly,1985,MC,comparison,,1,gallery,0
+MC09,Help! I'm Drowning! (and Other Emergencies),Help! I'm Drowning! (and Other Emergencies),Peggy Downing,1985,MC,comparison,,1,gallery,0
+MC10,The Hawaiian Computer Mystery,The Hawaiian Computer Mystery,Janet Bly,1985,MC,comparison,,1,gallery,0
+MC11,Help! I'm Shrinking,Help! I'm Shrinking,Peggy Downing,1986,MC,comparison,,1,gallery,0
+MC12,General K's Victory Tour,General K's Victory Tour,Donna Fletcher Crow,1987,MC,comparison,,1,gallery,0
+MD01,Angie's Choice,Angie's Choice,Mary Ellen Bradford,1984,MD,comparison,,1,gallery,0
+MD02,Winning at Love,Winning at Love,Amanda McNicol,1984,MD,comparison,,1,gallery,0
+MD03,Worthy Opponents,Worthy Opponents,Nicole Carr,1984,MD,comparison,,1,gallery,0
+MD04,Dream Date,Dream Date,Amanda McNicol,1984,MD,comparison,,1,gallery,0
+MH01,Master of the Past,Master of the Past,,1987,MH,comparison,,1,gallery,0
+NM01,Cave of Fear,Cave of Fear,Don Wulffson,1995,NM,comparison,,6,gallery,0
+NM02,Valley of the Screaming Statues,Valley of the Screaming Statues,Don Wulffson,1995,NM,comparison,,9,gallery,0
+NM03,Castle of Horror,Castle of Horror,Don Wulffson,1995,NM,comparison,,9,gallery,0
+NM04,Planet of Terror,Planet of Terror,Don Wulffson,1995,NM,comparison,,9,gallery,0
+PG01,Career-Day Blossom,Career-Day Blossom,Amy Goldschlager,2002,PG,comparison,,3,gallery,0
+PL01,Star Trek II: The Wrath of Khan - Distress Call,Star Trek II: The Wrath of Khan - Distress Call,William Rotsler,1982,PL,comparison,,1,gallery,0
+PL02,Staying Alive,Staying Alive,William Rotsler,1983,PL,comparison,,1,gallery,0
+PL03,Star Trek III: The Search for Spock - The Vulcan Treasure,Star Trek III: The Search for Spock - The Vulcan Treasure,William Rotsler,1984,PL,comparison,,1,gallery,0
+PM01,Pretty Little Mistakes: A Do-Over Novel,Pretty Little Mistakes: A Do-Over Novel,Heather McElhatton,2007,PM,comparison,,1,gallery,0
+PP02,The Roller Coaster Ghost,The Roller Coaster Ghost,Fran Manushkin,1983,PP,comparison,,1,gallery,0
+PP03,The Great Baseball Championship,The Great Baseball Championship,Richard Wenk,1983,PP,comparison,,1,gallery,0
+PP09,Jungle Adventure,Jungle Adventure,Nora Logan,1984,PP,comparison,,1,gallery,0
+PS01,Mystery of the Trans-Siberian Express,Mystery of the Trans-Siberian Express,Ken McMurtry,1992,PS,comparison,,1,gallery,0
+PS02,Tour De France,Tour De France,James (Jim) Becket,1992,PS,comparison,,1,gallery,0
+PS03,Forgotten Days,Forgotten Days,Kate Mueller,1992,PS,comparison,,1,gallery,0
+PS04,On Tour,On Tour,Ken McMurtry,1992,PS,comparison,,1,gallery,0
+PW01,Can You Win the Pennant,Can You Win the Pennant,Mitch Gelman,1983,PW,comparison,,1,gallery,0
+PW02,Pro Football Showdown,Pro Football Showdown,Mitch Gelman,1983,PW,comparison,,1,gallery,0
+PW03,World Series Pressure,World Series Pressure,Mitch Gelman,1984,PW,comparison,,1,gallery,0
+PW04,Super Bowl Sunday,Super Bowl Sunday,Mitch Gelman,1984,PW,comparison,,1,gallery,0
+PW05,Opening Day,Opening Day,Mitch Gelman,1985,PW,comparison,,1,gallery,0
+PW06,Defending Champions,Defending Champions,Mitch Gelman,1985,PW,comparison,,1,gallery,0
+RC01,Sudden Turn,Sudden Turn,Shane Breaux,2002,RC,comparison,,1,gallery,0
+SI01,"Baseball: You Are the Manager, You Call the Shots","Baseball: You Are the Manager, You Call the Shots",Michael Teitelbaum,1990,SI,comparison,,2,gallery,0
+SI02,"Football: You Are the Quarterback, You Call the Shots","Football: You Are the Quarterback, You Call the Shots",Michael Teitelbaum,1990,SI,comparison,,2,gallery,0
+SS01,Abracadanger,Abracadanger,Tracey West,2003,SS,comparison,,1,gallery,0
+SS02,"Now You See Me, Now You Don't","Now You See Me, Now You Don't",Tracey West,2003,SS,comparison,,5,gallery,0
+SS03,Eye Spy Aliens,Eye Spy Aliens,Tracey West,2003,SS,comparison,,5,gallery,0
+SS04,Revenge of the Gargoyle,Revenge of the Gargoyle,Tracey West,2003,SS,comparison,,5,gallery,0
+SS05,Three Strikes and You're a Monster,Three Strikes and You're a Monster,Tracey West,2004,SS,comparison,,5,gallery,0
+SS06,The Day of the Dead,The Day of the Dead,Tracey West,2004,SS,comparison,,5,gallery,0
+SS07,Curse of Count Blood,Curse of Count Blood,Tracey West,2004,SS,comparison,,5,gallery,0
+SS08,War of the Trolls,War of the Trolls,Tracey West,2004,SS,comparison,,5,gallery,0
+SZ01,The Golden Udder,The Golden Udder,Terry Denton,2002,SZ,comparison,,1,gallery,0
+VD01,En busca del Yeti,En busca del Yeti,Héctor Campillo Cuautli,1989,VD,comparison,,5,gallery,0
+VD02,"caballero de la mesa redonda, Un","caballero de la mesa redonda, Un",Héctor Campillo Cuautli,1989,VD,comparison,,5,gallery,0
+VD03,El tesoro de Moctezuma,El tesoro de Moctezuma,Héctor Campillo Cuautli,1989,VD,comparison,,5,gallery,0
+VD04,El monstruo de Loch Ness,El monstruo de Loch Ness,Héctor Campillo Cuautli,1989,VD,comparison,,5,gallery,0
+VD05,Encuentros extragalácticos,Encuentros extragalácticos,Héctor Campillo Cuautli,1989,VD,comparison,,5,gallery,0
+WI01,Follow the Lone Cry,Follow the Lone Cry,Laurie B. Clifford,1983,WI,comparison,,1,gallery,0
+WI02,Sneak Behind Enemy Lines,Sneak Behind Enemy Lines,Laurie B. Clifford,1984,WI,comparison,,1,gallery,0
+WI03,Accept the Royal Challenge,Accept the Royal Challenge,Laurie B. Clifford,1984,WI,comparison,,1,gallery,0
+WS01,"Giants, Elves and Scary Monsters","Giants, Elves and Scary Monsters","R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WS,comparison,,1,gallery,0
+WS02,The Haunted Castle,The Haunted Castle,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WS,comparison,,1,gallery,0
+WS03,The Secret Life of Toys,The Secret Life of Toys,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WS,comparison,,1,gallery,0
+WS04,The Visitor from Outer Space,The Visitor from Outer Space,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WS,comparison,,1,gallery,0
+WS05,The Inch-High Kid,The Inch-High Kid,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1983,WS,comparison,,1,gallery,0
+WS06,The Enchanted Forest,The Enchanted Forest,"R.G. Austin, Rita Golden Gelman, Nancy Lamb",1984,WS,comparison,,1,gallery,0
+YR01,The Search for Champ,The Search for Champ,Shannon Gilligan,1983,YR,comparison,,1,gallery,0
+YR02,Jungle Safari,Jungle Safari,Edward Packard,1983,YR,comparison,,1,gallery,0
+YR03,The Flying Carpet,The Flying Carpet,Jim Razzi,1985,YR,comparison,,1,gallery,0
+YR04,Attack of the Monster Plants,Attack of the Monster Plants,Susan Saunders,1986,YR,comparison,,1,gallery,0
+YR05,Haunted Halloween Party,Haunted Halloween Party,Susan Saunders,1986,YR,comparison,,1,gallery,0
+YR06,The Great Easter Bunny Adventure,The Great Easter Bunny Adventure,Edward Packard,1987,YR,comparison,,1,gallery,0
+YR07,You See the Future,You See the Future,Deborah Lerme Goodman,1988,YR,comparison,,1,gallery,0
+YR08,A Day with the Dinosaurs,A Day with the Dinosaurs,Edward Packard,1988,YR,comparison,,1,gallery,0
+YR09,Spooky Thanksgiving,Spooky Thanksgiving,R.A. Montgomery,1988,YR,comparison,,1,gallery,0
+YR10,You Are Invisible,You Are Invisible,Susan Saunders,1989,YR,comparison,,1,gallery,0
+YR11,"You Can Make a Difference: The Story of Martin Luther King, Jr","You Can Make a Difference: The Story of Martin Luther King, Jr",Ann Bailey,1990,YR,comparison,,1,gallery,0
+YR12,The Enchanted Attic,The Enchanted Attic,Adele Read,1992,YR,comparison,,1,gallery,0
+YR13,Your Purrr-fect Birthday,Your Purrr-fect Birthday,R.A. Montgomery,2007,YR,comparison,,1,gallery,0
+YR14,Ghost Island. (Haunted Harbor),Ghost Island. (Haunted Harbor),Shannon Gilligan,2007,YR,comparison,,1,gallery,0
+YR15,Always Picked Last,Always Picked Last,R.A. Montgomery,2009,YR,comparison,,1,gallery,0
+YR16,Your Very Own Robot Goes Cuckoo-Bananas,Your Very Own Robot Goes Cuckoo-Bananas,"R.A. Montgomery, Shannon Gilligan",2009,YR,comparison,,1,gallery,0
+YR17,Return to Haunted House,Return to Haunted House,R.A. Montgomery,2010,YR,comparison,,1,gallery,0
+YT01,Battle of the Alamo,Battle of the Alamo,Bryce Milligan,1990,YT,comparison,,7,gallery,0

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# computed by the scripts
+results/
+# networks of the Transverse Reading Gallery: downloaded, not redistributed
+data/gallery/
