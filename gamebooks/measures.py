@@ -6,7 +6,7 @@ import statistics
 
 import numpy as np
 
-from .network import contract, distances, nodes_in_loops, strong_components
+from .network import contract, distances, nodes_in_loops, reachable, strong_components
 
 NAN = float("nan")
 
@@ -51,24 +51,23 @@ def expected_visits(net, start):
 
 
 # ---------- bottlenecks ----------
-def bottlenecks(dec, start):
-    """Decisions, other than the first, that every reading must cross."""
-    endings = {u for u in dec if not dec[u]}
+def crossed_by_every_reading(net, start):
+    """Pages where paths meet and that every reading crosses, after the first page with a choice.
+
+    Measured on the page network. In a decision network without loops there can be none: every option of the last
+    decisions before such a page leads to it, so contraction removes them one after another.
+    """
+    before, u = {start}, start
+    while len(net[u]) == 1 and net[u][0] not in before:
+        u = net[u][0]
+        before.add(u)
     n = 0
-    for w in dec:
-        if w == start or w in endings:
+    for w in net:
+        if w in before or not net[w]:
             continue
-        seen, stack, avoidable = {start}, [start], False
-        while stack and not avoidable:
-            for v in dec[stack.pop()]:
-                if v == w or v in seen:
-                    continue
-                if v in endings:
-                    avoidable = True
-                    break
-                seen.add(v)
-                stack.append(v)
-        n += not avoidable
+        without = reachable({a: [v for v in b if v != w] for a, b in net.items()}, start)
+        if all(net[a] for a in without) and sum(w in net[a] for a in without) > 1:
+            n += 1
     return n
 
 
@@ -313,7 +312,7 @@ def book_measures(net, start):
     # share of options whose destination is also reached by another link (an option or a continuation)
     entries = collections.Counter(v for u in net for v in net[u])
     m["options_to_shared_pages"] = sum(entries[v] > 1 for _, v in choices) / len(choices) if choices else NAN
-    m["bottlenecks"] = bottlenecks(dec, first) if decisions else 0
+    m["crossed_by_every_reading"] = crossed_by_every_reading(net, start)
     m.update(decision_measures(dec, first))
     if not decisions:
         for k in ("ending_share", "ending_evenness", "likeliest_ending", "compactness_decisions",

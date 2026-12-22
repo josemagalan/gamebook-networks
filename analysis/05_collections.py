@@ -59,7 +59,7 @@ save(pd.DataFrame(rows), "collections_adjusted_for_size.csv", index=False)
 # medians by collection
 both = main + others
 medians = A.loc[both, MEASURES].groupby(col[both]).median()
-medians.insert(0, "works_with_bottleneck", (A.bottlenecks[both] > 0).groupby(col[both]).sum())
+medians.insert(0, "works_with_page_crossed_by_every_reading", (A.crossed_by_every_reading[both] > 0).groupby(col[both]).sum())
 medians.insert(0, "books", col[both].value_counts())
 medians.insert(0, "name", collections.name)
 save(medians, "collections_medians.csv", index_label="collection")

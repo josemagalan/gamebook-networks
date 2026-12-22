@@ -24,13 +24,13 @@ The first step needs a connection, because it downloads 238 networks from their 
 | Script in `analysis/` | What it does | In the article | Time |
 |---|---|---|---|
 | `01_fetch_gallery.py` | Downloads and converts the 238 gallery networks | Section 3.1 | 6 s |
-| `02_measures.py` | Measures of the 743 networks | Sections 4.1 and 5.1 | 28 s |
+| `02_measures.py` | Measures of the 743 networks | Sections 4.1 and 5.1 | 1 min |
 | `03_null_replicates.py` | 500 random networks per book and null model | Section 4.2 | 5 min |
 | `04_null_models.py` | The 90 books against the null models | Tables 2 and S2, Figure 2 | 1 s |
 | `05_collections.py` | The 90 books against the other collections | Tables 3 and S5, Figure 3 | 31 s |
 | `06_year_author.py` | Year, author and comparison with Adams et al. (2019) | Tables 4 and S4, Sections 5.1 and 5.4 | 2 s |
 | `07_checks_and_endings.py` | Consistency between editions, Kontopoulou et al. (2012), distance to bad and good endings | Sections 3.3, 5.1 and 5.2 | 2 s |
-| `08_trends_and_robustness.py` | Random trees by type of book, shape of the trend, trend inside each author, readings needed, missing endings, loops | Tables S3 to S7 | 1 min |
+| `08_trends_and_robustness.py` | Random networks by type of book, shape of the trend, trend inside each author, readings needed, missing endings, loops | Tables S3 to S7 | 1 min |
 | `09_groups.py` | Structural groups | Section 5.5, Figure 5a, Table S8 | 19 s |
 | `10_recognition.py` | Recognition of series with a random forest | Table S9 | 9 min |
 | `11_models.py` | Ten families of models, nested cross-validation | Section 5.5, Figure 5b, Table S10 | 28 min |

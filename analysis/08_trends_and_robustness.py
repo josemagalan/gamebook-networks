@@ -1,4 +1,4 @@
-"""Step 8. Null models by type of book, the trend with year in detail, and robustness checks (Sections 4.1 to 4.6)."""
+"""Step 8. Null models by type of book, the trend with year in detail, and robustness checks (Sections 5.1 to 5.4)."""
 import random
 
 import numpy as np
@@ -21,7 +21,7 @@ relation = books.collection.map(load_collections().relation)
 series = [b for b in others if relation[b] == "original series" and year[b] <= 1998]      # original run of the series
 period = pd.cut(year[main], [1975, 1983, 1986, 1990, 1996], labels=["1976-1983", "1984-1986", "1987-1990", "1991-1996"])
 
-# 1. random trees by type of book, period and author
+# 1. random networks by type of book, period and author
 replicates = {b: np.load(RESULTS / "null_replicates" / f"{b}_A.npz") for b in main}
 subsets = {"all": main, "without reconvergence": [b for b in main if A.reconverging_options[b] == 0],
            "with reconvergence": [b for b in main if A.reconverging_options[b] > 0]}
@@ -29,7 +29,7 @@ subsets |= {p: list(period.index[period == p]) for p in period.cat.categories}
 subsets |= {a: [b for b in main if author[b] == a] for a, n in author[main].value_counts().items() if n >= 4}
 rows = []
 for name, some in subsets.items():
-    for model in TREES:
+    for model in (*TREES, "distance", "strict"):
         for m in ("decisions_per_reading", "depth_first_ending", "depth_mean", "depth_sd", "ending_evenness"):
             values = np.array([replicates[b][f"{model}|{m}"] for b in some])
             null, observed = values.mean(0), A.loc[some, m]

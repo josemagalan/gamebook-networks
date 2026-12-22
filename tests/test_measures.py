@@ -42,15 +42,23 @@ def test_loop():
     m = book_measures(LOOP, 1)
     assert m["share_in_loops"] == pytest.approx(2 / 4)
     assert m["decisions_per_reading"] == pytest.approx(2)            # 1 + 1/2 + 1/4 + ...
-    assert m["bottlenecks"] == 0
 
 
-def test_bottleneck():
-    m = book_measures(prune({1: [2, 3], 2: [4, 5], 3: [4, 5], 4: [6, 7], 5: [6, 7], 6: [8, 9], 7: [6, 8]}, 1), 1)
-    assert m["bottlenecks"] == 0
+def test_crossed_by_every_reading():
+    pearls = {1: [2, 3], 2: [4], 3: [4], 4: [5, 6], 5: [7], 6: [7], 7: [8, 9]}
+    m = book_measures(prune(pearls, 1), 1)
+    assert m["crossed_by_every_reading"] == 2                        # pages 4 and 7
+    assert m["decisions"] == 1                                       # contraction leaves only the choice of page 7
+    m = book_measures(prune(pearls | {3: [4, 10]}, 1), 1)
+    assert m["crossed_by_every_reading"] == 0                        # page 10 is an ending
+    assert book_measures(prune(pearls | {3: [4], 1: [2]}, 1), 1)["crossed_by_every_reading"] == 1
+
+
+def test_partial_bottleneck():
     m = book_measures(prune({1: [2, 3], 2: [4, 5], 3: [4, 6], 5: [4, 6], 6: [4, 5], 4: [8, 9]}, 1), 1)
-    assert m["bottlenecks"] == 1
     assert m["partial_bottleneck"] == 1
+    m = book_measures(prune({1: [2, 3], 2: [4, 5], 3: [4, 6], 4: [7, 8]}, 1), 1)
+    assert m["partial_bottleneck"] == pytest.approx(2 / 4)
 
 
 def test_triads():

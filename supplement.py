@@ -39,6 +39,8 @@ def T(title,head,rows,note=None,size=8.5):
                 for r in p.runs:r.font.size=Pt(size)
     if len(head)>3:
         w=[Cm(4.6)]+[Cm(21/(len(head)-1))]*(len(head)-1); t.autofit=False
+        g=t._tbl.tblGrid.findall(qn('w:gridCol'))
+        for k,x in zip(g,w): k.set(qn('w:w'),str(int(x/635)))
         for row in t.rows:
             for c,x in zip(row.cells,w): c.width=x
     if note: P(note,size=9)
@@ -68,12 +70,12 @@ for m in obs.index:
     rows.append(r)
 T('Table S2. Means of the 90 books and expected values under the six null models.',['Measure','Observed']+list(MO.values()),rows,'q values correct for the false discovery rate within each model. A dash marks measures that are fixed by the model or do not apply. With 500 replicates the smallest p is 0.002.',7.5)
 z=rd('null_models_subsets'); rows=[]
-for (b,n),g in z[z.model.isin(['tree','late'])].groupby(['books','n'],sort=False):
+for (b,n),g in z.groupby(['books','n'],sort=False):
     g=g.set_index(['model','measure'])
     def c(q,m,k=2): x=g.loc[(q,m)]; return f'{f(x.expected,k)} ({pv(x.p)})'
-    o=g.loc['tree'].observed
-    rows.append([b.capitalize() if b[0].islower() else b.replace('-','–'),n,f(o.decisions_per_reading),c('tree','decisions_per_reading'),c('late','decisions_per_reading'),int(g.books_above['late','decisions_per_reading']),f(o.depth_sd),c('tree','depth_sd'),c('late','depth_sd'),f(o.ending_evenness,3),c('tree','ending_evenness',3),c('late','ending_evenness',3)])
-T('Table S3. The books against random trees, by type of book, period and author.',['Books','n','Decisions per reading','Growing tree (p)','Late-ending tree (p)','Books above late-ending mean','Spread of depths (SD)','Growing tree (p)','Late-ending tree (p)','Evenness','Growing tree (p)','Late-ending tree (p)'],rows,'p-values are not corrected. Authors with four or more books.',7.5)
+    o=g.loc['tree'].observed; dr='decisions_per_reading'
+    rows.append([b.capitalize() if b[0].islower() else b.replace('-','–'),n,f(o.decisions_per_reading)]+[c(q,dr) for q in ('tree','late','distance','strict')]+[int(g.books_above['late',dr]),f(o.depth_sd),c('tree','depth_sd'),c('late','depth_sd'),f(o.ending_evenness,3),c('tree','ending_evenness',3),c('late','ending_evenness',3)])
+T('Table S3. The books against random networks, by type of book, period and author.',['Books','n','Decisions per reading','Growing tree (p)','Late-ending tree (p)','Distance (p)','Strict (p)','Books above late-ending mean','Spread of depths (SD)','Growing tree (p)','Late-ending tree (p)','Evenness','Growing tree (p)','Late-ending tree (p)'],rows,'p-values are not corrected. Authors with four or more books. The random trees keep the decisions of each book but cannot join paths, so for the books with reconvergence they have more endings than the book (3.9 on average).',7)
 d.add_heading('S3. Year and author',1)
 z=rd('trend_shape'); SH={'line':'Straight line','step':'Step','decline then level':'Decline that stops','line and step':'Straight line and step'}
 T('Table S4a. Shape of the fall in decisions (logarithm) with the year of the original.',['Books','n','Shape','AIC','Year of change (95% interval)','Change per year'],[[{'main':'The 90 books','other titles':'Other titles of the series, 1979–98','all':'Both'}[r.books],r.n,SH[r['shape']],f(r.aic,1),'—' if pd.isna(r.year) else f'{r.year:.0f}'+('' if pd.isna(r.year_low) else f' ({r.year_low:.0f} to {r.year_high:.0f})'),'—' if pd.isna(r.change_per_year) else f(r.change_per_year*100,1)+'%'] for _,r in z.iterrows()],'Lower AIC is better. The year of change is searched between 1980 and 1995. In the straight line and step, the step is upwards.')
@@ -124,4 +126,5 @@ IM('figS2_recognition','*Figure S2.* Recognition of series by the random forest 
 IM('figS3_shapley_by_series','*Figure S3.* Points of accuracy contributed by each set of measures in each series (Shapley values, random forest). For series of eight or nine books the values are only indicative.',9)
 d.add_heading('References',1)
 for r in ["Breiman, L. (2001) ‘Random forests’, *Machine Learning*, 45: 5–32. https://doi.org/10.1023/A:1010933404324","Geurts, P., Ernst, D., and Wehenkel, L. (2006) ‘Extremely randomized trees’, *Machine Learning*, 63: 3–42. https://doi.org/10.1007/s10994-006-6226-1","Hubert, L. and Arabie, P. (1985) ‘Comparing partitions’, *Journal of Classification*, 2: 193–218. https://doi.org/10.1007/BF01908075","Ke, G. et al. (2017) ‘LightGBM: A highly efficient gradient boosting decision tree’, *Advances in Neural Information Processing Systems*, 30.","Lundberg, S. M. and Lee, S.-I. (2017) ‘A unified approach to interpreting model predictions’, *Advances in Neural Information Processing Systems*, 30.","Rousseeuw, P. J. (1987) ‘Silhouettes: A graphical aid to the interpretation and validation of cluster analysis’, *Journal of Computational and Applied Mathematics*, 20: 53–65. https://doi.org/10.1016/0377-0427(87)90125-7","Shapley, L. S. (1953) ‘A value for n-person games’, in *Contributions to the Theory of Games II*, pp. 307–18. Princeton: Princeton University Press. https://doi.org/10.1515/9781400881970-018","Vinh, N. X., Epps, J., and Bailey, J. (2010) ‘Information theoretic measures for clusterings comparison: Variants, properties, normalization and correction for chance’, *Journal of Machine Learning Research*, 11: 2837–54."]: P(r)
+for z in d.settings.element.findall(qn('w:zoom')): z.set(qn('w:percent'),'100')
 d.save(OUT)
