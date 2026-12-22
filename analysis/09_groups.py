@@ -1,4 +1,4 @@
-"""Step 9. Structural groups (Section 5.5, Figure 4a, Table S8 and Figure S1).
+"""Step 9. Structural groups (Section 5.5, Figure 5a, Table S8 and Figure S1).
 
 Usage: python analysis/09_groups.py [--choice-only]
 """

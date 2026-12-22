@@ -1,4 +1,4 @@
-"""Step 13. Figures 1 to 4 of the article and S1 to S3 of its supplement, from the tables in results/. Computes nothing new."""
+"""Step 13. Figures 2 to 5 of the article and S1 to S3 of its supplement, from the tables in results/. Computes nothing new."""
 import matplotlib
 
 matplotlib.use("Agg")
@@ -45,7 +45,7 @@ def panel(ax, letter, x, y):
     ax.text(x, y, letter, transform=ax.transAxes, weight="bold", fontsize=10)
 
 
-def figure_1():
+def figure_2():
     labels = {"decisions_per_reading": "Decisions per reading", "depth_first_ending": "Depth of first ending", "depth_mean": "Mean depth of endings",
               "depth_sd": "Spread of ending depths (SD)", "ending_evenness": "Evenness of endings", "likeliest_ending": "Probability of the likeliest ending"}
     data = pd.read_csv(RESULTS / "null_models_A.csv")
@@ -60,10 +60,10 @@ def figure_1():
     ax.set_xlim(82, 124)
     ax.set_xlabel("Expected under the null model (observed mean of the 90 books = 100)")
     fig.legend(*ax.get_legend_handles_labels(), loc="outside lower center", ncol=4)
-    finish(fig, "fig1_null_models")
+    finish(fig, "fig2_null_models")
 
 
-def figure_2():
+def figure_3():
     d = pd.read_csv(RESULTS / "collections_medians.csv").set_index("collection")
     d = d[d.books >= 4]
     main, rest = d.loc["ETPA"], d.drop("ETPA")
@@ -84,10 +84,10 @@ def figure_2():
     ax.text(1, 1, "* all networks from the Transverse Reading Gallery", transform=ax.transAxes, ha="right", va="top")
     ax.set(xlabel="Endings per book (collection median)", ylabel="Reconverging options (%, collection median)", xlim=(-1, 46), ylim=(-12.5, 59),
            yticks=range(0, 60, 10))
-    finish(fig, "fig2_collections")
+    finish(fig, "fig3_collections")
 
 
-def figure_3():
+def figure_4():
     books = load_books()
     main, _ = corpus(books)
     m, year = table("measures_A").set_index("book").loc[main], books.year[main]
@@ -107,13 +107,13 @@ def figure_3():
         panel(ax, letter, -.14, 1.02)
         ax.text(*at, f"ρ = {year.corr(m[k], method='spearman'):.2f}".replace("-", "−"), transform=ax.transAxes)
     axes[0].legend(loc="upper right")
-    finish(fig, "fig3_year")
+    finish(fig, "fig4_year")
 
 
 LOOKS = [("Large tree", BLUE, "o", ""), ("Small tree", LIGHT, "s", "////"), ("Reconverging", YELLOW, "^", "...."), ("Looping", PURPLE, "D", "xx")]
 
 
-def figure_4():
+def figure_5():
     f, group = feature_table(), table("groups").set_index("book").group
     group = group.reindex(f.index)
     Z = StandardScaler().fit_transform(f[SIZE + SHAPE])
@@ -143,7 +143,7 @@ def figure_4():
     b.legend(loc="lower center", bbox_to_anchor=(.2, 1.0), ncol=2, handletextpad=.1, columnspacing=.8)
     panel(a, "a", -.16, 1.17)
     panel(b, "b", -.85, 1.17)
-    finish(fig, "fig4_groups_models")
+    finish(fig, "fig5_groups_models")
 
 
 def figure_s1():
@@ -216,11 +216,11 @@ def figure_s3():
 
 
 style(8, 8, 600)
-figure_1()
 figure_2()
 figure_3()
-style(8.5, 7, 600, **{"legend.fontsize": 7.5, "ytick.major.pad": 3, "savefig.bbox": "tight"})
 figure_4()
+style(8.5, 7, 600, **{"legend.fontsize": 7.5, "ytick.major.pad": 3, "savefig.bbox": "tight"})
+figure_5()
 figure_s1()
 figure_s2()
 figure_s3()

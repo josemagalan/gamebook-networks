@@ -6,7 +6,7 @@ from pathlib import Path
 
 STEPS = ["01_fetch_gallery.py", "02_measures.py", "03_null_replicates.py", "04_null_models.py", "05_collections.py", "06_year_author.py",
          "07_checks_and_endings.py", "08_trends_and_robustness.py", "09_groups.py", "09_groups.py --choice-only", "10_recognition.py",
-         "11_models.py", "11_models.py --choice-only", "12_shapley.py", "12_shapley.py --choice-only", "13_figures.py", "14_check_article.py"]
+         "11_models.py", "11_models.py --choice-only", "12_shapley.py", "12_shapley.py --choice-only", "13_figures.py", "14_overview_figure.py", "15_check_article.py"]
 
 first = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 folder = Path(__file__).resolve().parent / "analysis"

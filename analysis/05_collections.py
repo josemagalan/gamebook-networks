@@ -1,4 +1,4 @@
-"""Step 5. The 90 books against the other collections (Section 5.3, Table 3 and Figure 2)."""
+"""Step 5. The 90 books against the other collections (Section 5.3, Table 3 and Figure 3)."""
 import numpy as np
 import pandas as pd
 from scipy import stats
