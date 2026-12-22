@@ -1,4 +1,4 @@
-"""Null models (Section 3.4): a random tree and three ways of swapping the destinations of the options."""
+"""Null models (Section 4.2): a random tree and three ways of swapping the destinations of the options."""
 import collections
 import math
 import random

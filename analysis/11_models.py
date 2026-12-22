@@ -1,4 +1,4 @@
-"""Step 11. Ten families of models with nested cross-validation (Section 5, Figure 4b and Table S10).
+"""Step 11. Ten families of models with nested cross-validation (Section 5.5, Figure 4b and Table S10).
 
 Five outer folds repeated five times; the parameters are chosen with three inner folds, only within the training books,
 and so are the medians and percentiles used to fill and clip the features.

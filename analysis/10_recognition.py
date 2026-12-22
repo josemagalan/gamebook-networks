@@ -1,4 +1,4 @@
-"""Step 10. Recognition of original series by a random forest with fixed parameters (Section 5, Table S9 and Figure S2)."""
+"""Step 10. Recognition of original series by a random forest with fixed parameters (Section 5.5, Table S9 and Figure S2)."""
 import numpy as np
 import pandas as pd
 from joblib import Parallel, delayed

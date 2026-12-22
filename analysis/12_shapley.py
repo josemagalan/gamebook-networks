@@ -1,4 +1,4 @@
-"""Step 12. Shapley values of the sets of measures (Section 5, Table S11 and Figure S3).
+"""Step 12. Shapley values of the sets of measures (Section 5.5, Table S11 and Figure S3).
 
 Exact values: the model is trained with every combination of sets and scored on books left out of training.
 

@@ -1,4 +1,4 @@
-"""Step 6. Year and author within the 90 books (Sections 4.4 and 4.5, Tables 4 and S4) and comparison with Adams et al. (Section 4.6)."""
+"""Step 6. Year and author within the 90 books (Section 5.4, Tables 4 and S4) and comparison with Adams et al. (Sections 5.1 and 5.4)."""
 import numpy as np
 import pandas as pd
 from scipy import stats

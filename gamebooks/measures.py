@@ -1,4 +1,4 @@
-"""Measures of structure (Section 3.3 of the article)."""
+"""Measures of structure (Section 4.1 of the article)."""
 import collections
 import itertools
 import math

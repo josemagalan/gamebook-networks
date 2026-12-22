@@ -1,6 +1,6 @@
 # The network structure of first-generation gamebooks: data and code
 
-This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (working draft, December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 4, the numbers quoted in the text of Sections 4 and 5, and the tables and figures of the supplement.
+This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (working draft, December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 4, the numbers quoted in the text of Section 5, and the tables and figures of the supplement.
 
 Each book is a directed network: a node is a page, an arc is a printed reference ("turn to page 14") or a continuation. The main corpus is the 90 titles of *Elige tu propia aventura* (Timun Mas), the Spanish edition of *Choose Your Own Adventure*. They are compared with random networks and with 622 works from other collections.
 
@@ -23,17 +23,17 @@ The first step needs a connection, because it downloads 238 networks from their 
 
 | Script in `analysis/` | What it does | In the article | Time |
 |---|---|---|---|
-| `01_fetch_gallery.py` | Downloads and converts the 238 gallery networks | Section 2 | 6 s |
-| `02_measures.py` | Measures of the 743 networks | Sections 3.3 and 4.1 | 28 s |
-| `03_null_replicates.py` | 500 random networks per book and null model | Section 3.4 | 5 min |
+| `01_fetch_gallery.py` | Downloads and converts the 238 gallery networks | Section 3.1 | 6 s |
+| `02_measures.py` | Measures of the 743 networks | Sections 4.1 and 5.1 | 28 s |
+| `03_null_replicates.py` | 500 random networks per book and null model | Section 4.2 | 5 min |
 | `04_null_models.py` | The 90 books against the null models | Tables 2 and S2, Figure 1 | 1 s |
 | `05_collections.py` | The 90 books against the other collections | Tables 3 and S5, Figure 2 | 31 s |
-| `06_year_author.py` | Year, author and comparison with Adams et al. (2019) | Tables 4 and S4, Sections 4.4 to 4.6 | 2 s |
-| `07_checks_and_endings.py` | Consistency between editions, Kontopoulou et al. (2012), distance to bad and good endings | Sections 3.2, 4.2 and 4.6 | 2 s |
+| `06_year_author.py` | Year, author and comparison with Adams et al. (2019) | Tables 4 and S4, Sections 5.1 and 5.4 | 2 s |
+| `07_checks_and_endings.py` | Consistency between editions, Kontopoulou et al. (2012), distance to bad and good endings | Sections 3.3, 5.1 and 5.2 | 2 s |
 | `08_trends_and_robustness.py` | Random trees by type of book, shape of the trend, trend inside each author, readings needed, missing endings, loops | Tables S3 to S7 | 1 min |
-| `09_groups.py` | Structural groups | Section 5, Figure 4a, Table S8 | 19 s |
+| `09_groups.py` | Structural groups | Section 5.5, Figure 4a, Table S8 | 19 s |
 | `10_recognition.py` | Recognition of series with a random forest | Table S9 | 9 min |
-| `11_models.py` | Ten families of models, nested cross-validation | Section 5, Figure 4b, Table S10 | 28 min |
+| `11_models.py` | Ten families of models, nested cross-validation | Section 5.5, Figure 4b, Table S10 | 28 min |
 | `12_shapley.py` | Shapley values of the sets of measures | Table S11 | 9 min |
 | `13_figures.py` | Figures (PNG at 600 ppi and PDF) | Figures 1 to 4 and S1 to S3 | 20 s |
 | `14_check_article.py` | Compares the results with the printed numbers | | 1 s |
@@ -62,9 +62,9 @@ Details that matter when using them:
 - **`books.csv`.** `corpus` is `main` (90), `comparison` (622) or `duplicate` (31 other editions of a work already counted; `duplicate_of` says which). `beyond_choice` marks the 16 works mentioned above.
 - **`links.csv`.** Where a book prints a wrong page number there are two rows: `misprint` is `printed` for the wrong link, which the analysis ignores, and `corrected` for the right one. `inferred` marks links deduced by the readers of the book.
 - **Endings with a way out.** Some endings also print a link, such as an invitation to try again. The main analysis (option A) stops the reading there; option B keeps the link.
-- **`endings.csv`.** Types are death, trapped, failure, return (home or to safety), success, new life and open. `single_reading` marks endings singled out as coded in only one reading. `coding_pass` 2 marks 69 endings coded later from the page images; the article uses them in Section 5 but not in the distances of Section 4.2.
+- **`endings.csv`.** Types are death, trapped, failure, return (home or to safety), success, new life and open. `single_reading` marks endings singled out as coded in only one reading. `coding_pass` 2 marks 69 endings coded later from the page images; the article uses them in Section 5.5 but not in the distances of Section 5.2.
 
-The networks were read mostly by machine (OCR and large language models, with partial checks), and their error against human transcription has not been measured yet. See Section 3.2 of the article.
+The networks were read mostly by machine (OCR and large language models, with partial checks), and their error against human transcription has not been measured yet. See Section 3.3 of the article.
 
 ### Networks that are not included
 

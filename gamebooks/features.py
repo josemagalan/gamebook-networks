@@ -1,4 +1,4 @@
-"""Table of features for the groups and the recognition of collections (Section 5)."""
+"""Table of features for the groups and the recognition of collections (Section 5.5)."""
 import numpy as np
 import pandas as pd
 

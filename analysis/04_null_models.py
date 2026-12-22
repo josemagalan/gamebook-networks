@@ -1,4 +1,4 @@
-"""Step 4. The 90 books against the null models (Section 4.2, Tables 2 and S2)."""
+"""Step 4. The 90 books against the null models (Section 5.2, Tables 2 and S2)."""
 import numpy as np
 import pandas as pd
 
