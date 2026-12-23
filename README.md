@@ -78,3 +78,7 @@ The repository contains no text or images from any book.
 All random numbers have fixed seeds. The results up to step 9 should be the same on any computer. Steps 10 to 12 train models whose results depend on the version of scikit-learn: `requirements.txt` fixes 1.8.0, and from 1.9 on some values of the Shapley table move by a few tenths of a point.
 
 `15_check_article.py` compares 305 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The files in `data/` are under [Creative Commons Attribution 4.0 International](data/LICENSE) (CC BY 4.0). Neither covers the books themselves or the networks of the Transverse Reading Gallery, which are downloaded from their source.
