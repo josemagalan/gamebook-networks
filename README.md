@@ -77,7 +77,7 @@ The repository contains no text or images from any book.
 
 All random numbers have fixed seeds. The results up to step 9 should be the same on any computer. Steps 10 to 12 train models whose results depend on the version of scikit-learn: `requirements.txt` fixes 1.8.0, and from 1.9 on some values of the Shapley table move by a few tenths of a point.
 
-`15_check_article.py` compares 305 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
+`15_check_article.py` compares 325 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
 
 ## Licence
 
