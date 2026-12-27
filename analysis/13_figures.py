@@ -1,4 +1,4 @@
-"""Step 13. Figures 2 to 5 of the article and S1 to S3 of its supplement, from the tables in results/. Computes nothing new."""
+"""Step 13. Figures 3 to 6 of the article and S1 to S3 of its supplement, from the tables in results/. Computes nothing new."""
 import matplotlib
 
 matplotlib.use("Agg")
@@ -11,9 +11,9 @@ from sklearn.preprocessing import StandardScaler
 import _path  # noqa: F401
 from gamebooks.data import FIGURES, RESULTS, corpus, load_books, read_table
 from gamebooks.features import SHAPE, SIZE, feature_table
+from gamebooks.palette import BOOKS, MERGE, MERGE_LIGHT, OTHERS, SOFT, SWAP, TREE, TREE_LIGHT
 
 FIGURES.mkdir(parents=True, exist_ok=True)
-BLUE, LIGHT, ORANGE, YELLOW, PURPLE, GREY = "#0072B2", "#7FC4EE", "#D55E00", "#E69F00", "#5B2A6E", "#6B6B6B"
 BASE = {"axes.labelsize": 9, "axes.titlesize": 9, "axes.titlelocation": "left", "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False}
 # Labels of the original series with at least eight works. Brackets give the original series of those read in translation;
 # an asterisk marks those whose networks all come from the gallery.
@@ -45,31 +45,32 @@ def panel(ax, letter, x, y):
     ax.text(x, y, letter, transform=ax.transAxes, weight="bold", fontsize=10)
 
 
-def figure_2():
+def figure_3():
     labels = {"decisions_per_reading": "Decisions per reading", "depth_first_ending": "Depth of first ending", "depth_mean": "Mean depth of endings",
               "depth_sd": "Spread of ending depths (SD)", "ending_evenness": "Evenness of endings", "likeliest_ending": "Probability of the likeliest ending"}
     data = pd.read_csv(RESULTS / "null_models_A.csv")
     fig, ax = plt.subplots(figsize=(7.1, 3.3), layout="constrained")
-    for j, (model, label, marker, colour) in enumerate((("tree", "Growing tree", "o", BLUE), ("late", "Late-ending tree", "D", LIGHT), ("distance", "Distance", "s", ORANGE), ("strict", "Strict", "^", GREY))):
+    for j, (model, label, marker, colour, fill) in enumerate((("tree", "Growing tree", "o", TREE, TREE), ("late", "Late-ending tree", "D", TREE, "white"),
+                                                              ("distance", "Distance", "s", SWAP, SWAP), ("strict", "Strict", "^", SWAP, "white"))):
         d = data[data.model == model].set_index("measure").loc[list(labels)]
         x, low, high = (100 * d[c] / d.observed for c in ("expected", "null_low", "null_high"))
-        ax.errorbar(x, np.arange(6) + (j - 1.5) * .2, xerr=[x - low, high - x], fmt=marker, color=colour, ms=4.5, lw=1.2, label=label)
-    ax.axvline(100, color="black", lw=1)
+        ax.errorbar(x, np.arange(6) + (j - 1.5) * .2, xerr=[x - low, high - x], fmt=marker, color=colour, mfc=fill, ms=4.5, lw=1.2, label=label)
+    ax.axvline(100, color=BOOKS, lw=1.4)
     ax.set_yticks(range(6), list(labels.values()))
     ax.invert_yaxis()
     ax.set_xlim(82, 124)
     ax.set_xlabel("Expected under the null model (observed mean of the 90 books = 100)")
     fig.legend(*ax.get_legend_handles_labels(), loc="outside lower center", ncol=4)
-    finish(fig, "fig2_null_models")
+    finish(fig, "fig3_null_models")
 
 
-def figure_3():
+def figure_4():
     d = pd.read_csv(RESULTS / "collections_medians.csv").set_index("collection")
     d = d[d.books >= 4]
     main, rest = d.loc["ETPA"], d.drop("ETPA")
     fig, ax = plt.subplots(figsize=(7.1, 5.2), layout="constrained")
-    ax.scatter(rest.endings, 100 * rest.reconverging_options, s=5 * rest.books + 8, color="#8A8A8A", alpha=.65, lw=.5, ec="#4D4D4D")
-    ax.scatter(main.endings, 100 * main.reconverging_options, s=5 * main.books, color=ORANGE, ec="black", lw=.8, zorder=3)
+    ax.scatter(rest.endings, 100 * rest.reconverging_options, s=5 * rest.books + 8, color=OTHERS, alpha=.65, lw=.5, ec=SOFT)
+    ax.scatter(main.endings, 100 * main.reconverging_options, s=5 * main.books, color=BOOKS, ec="white", lw=.8, zorder=3)
     for c, text, x, y in (("TT", "La Máquina del Tiempo (Timun Mas) [Time Machine]", 4, 51.6), ("ET", "Escape from Tenopia*", 4.6, 55.4),
                           ("DM", "Decide tu mejor aventura [Make Your Own Adventure]", 4, 47.8), ("TF", "Transformers (Corgi)", 9, 43.9),
                           ("DD", "D&D Aventura sin fin [Endless Quest]", 19.4, 24.1), ("EQ", "Endless Quest, other titles*", 15.6, 28), ("SO", "S.O.S.", 7.6, 33.8),
@@ -84,10 +85,10 @@ def figure_3():
     ax.text(1, 1, "* all networks from the Transverse Reading Gallery", transform=ax.transAxes, ha="right", va="top")
     ax.set(xlabel="Endings per book (collection median)", ylabel="Reconverging options (%, collection median)", xlim=(-1, 46), ylim=(-12.5, 59),
            yticks=range(0, 60, 10))
-    finish(fig, "fig3_collections")
+    finish(fig, "fig4_collections")
 
 
-def figure_4():
+def figure_5():
     books = load_books()
     main, _ = corpus(books)
     m, year = table("measures_A").set_index("book").loc[main], books.year[main]
@@ -95,25 +96,25 @@ def figure_4():
     periods = [(1976, 1983), (1984, 1986), (1987, 1990), (1991, 1996)]
     fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.9), layout="constrained")
     for ax, k, label, letter, at in zip(axes, ["decisions", "pages_per_reading"], ["Decisions per book", "Pages per random reading"], "ab", [(.03, .05), (.03, .92)]):
-        ax.scatter(year + jitter.uniform(-.25, .25, len(main)), m[k], s=11, color=BLUE, alpha=.5, lw=0, label="One book")
-        ax.plot([year[year.between(a, b)].mean() for a, b in periods], [m[k][year.between(a, b)].median() for a, b in periods], "-D", color="black", ms=5, lw=1.4, label="Period median")
+        ax.scatter(year + jitter.uniform(-.25, .25, len(main)), m[k], s=11, color=BOOKS, alpha=.35, lw=0, label="One book")
+        ax.plot([year[year.between(a, b)].mean() for a, b in periods], [m[k][year.between(a, b)].median() for a, b in periods], "-D", color=BOOKS, ms=5, lw=1.4, label="Period median")
         if k == "decisions":                     # decline that stops, fitted to the logarithm of decisions (step 8)
             t = pd.read_csv(RESULTS / "trend_shape.csv").query("books == 'main' and shape == 'decline then level'").iloc[0]
             x, z = np.arange(1976, 1997), np.minimum(year, t.year)
             slope, level = np.polyfit(z, np.log(m[k]), 1)
-            ax.plot(x, np.exp(level + slope * np.minimum(x, t.year)), color=ORANGE, lw=1.4, label="Fitted decline")
+            ax.plot(x, np.exp(level + slope * np.minimum(x, t.year)), color=SOFT, lw=1.4, ls=(0, (4, 1.5)), label="Fitted decline")
         ax.set(xlabel="Year of the original edition", ylabel=label, xlim=(1974.5, 1997.5), xticks=range(1975, 2000, 5))
         ax.set_ylim(0)
         panel(ax, letter, -.14, 1.02)
         ax.text(*at, f"ρ = {year.corr(m[k], method='spearman'):.2f}".replace("-", "−"), transform=ax.transAxes)
     axes[0].legend(loc="upper right")
-    finish(fig, "fig4_year")
+    finish(fig, "fig5_year")
 
 
-LOOKS = [("Large tree", BLUE, "o", ""), ("Small tree", LIGHT, "s", "////"), ("Reconverging", YELLOW, "^", "...."), ("Looping", PURPLE, "D", "xx")]
+LOOKS = [("Large tree", TREE, "o", ""), ("Small tree", TREE_LIGHT, "s", "////"), ("Reconverging", MERGE_LIGHT, "^", "...."), ("Looping", MERGE, "D", "xx")]
 
 
-def figure_5():
+def figure_6():
     f, group = feature_table(), table("groups").set_index("book").group
     group = group.reindex(f.index)
     Z = StandardScaler().fit_transform(f[SIZE + SHAPE])
@@ -133,17 +134,17 @@ def figure_5():
     everything = m[m.features == "size, shape and types of ending"].set_index("model").sort_values("balanced_accuracy")
     size = m[m.features == "size"].set_index("model").reindex(everything.index)
     y = np.arange(len(everything))
-    b.hlines(y + .15, size.ci_low * 100, size.ci_high * 100, color=BLUE, lw=.9)
-    b.scatter(size.balanced_accuracy * 100, y + .15, facecolor="white", edgecolor=BLUE, s=20, zorder=3, label="Size only")
-    b.hlines(y - .15, everything.ci_low * 100, everything.ci_high * 100, color="#C75B00", lw=1.4)
-    b.scatter(everything.balanced_accuracy * 100, y - .15, color="#C75B00", marker="D", s=16, zorder=3, label="Size, shape, endings")
+    b.hlines(y + .15, size.ci_low * 100, size.ci_high * 100, color=BOOKS, lw=.9)
+    b.scatter(size.balanced_accuracy * 100, y + .15, facecolor="white", edgecolor=BOOKS, s=20, zorder=3, label="Size only")
+    b.hlines(y - .15, everything.ci_low * 100, everything.ci_high * 100, color=BOOKS, lw=1.4)
+    b.scatter(everything.balanced_accuracy * 100, y - .15, color=BOOKS, marker="D", s=16, zorder=3, label="Size, shape, endings")
     chance_line(b, len(y), everything.series.iloc[0])
     b.set_yticks(y, everything.index)
     b.set_xlim(0, 85)
     b.legend(loc="lower center", bbox_to_anchor=(.2, 1.0), ncol=2, handletextpad=.1, columnspacing=.8)
     panel(a, "a", -.16, 1.17)
     panel(b, "b", -.85, 1.17)
-    finish(fig, "fig5_groups_models")
+    finish(fig, "fig6_groups_models")
 
 
 def figure_s1():
@@ -165,8 +166,8 @@ def figure_s1():
 
 
 def chance_line(ax, rows, classes):
-    ax.axvline(100 / classes, color=GREY, lw=.9, ls="--")
-    ax.text(100 / classes + 1.5, rows - .45, "chance", fontsize=8, color=GREY, va="center")
+    ax.axvline(100 / classes, color=SOFT, lw=.9, ls="--")
+    ax.text(100 / classes + 1.5, rows - .45, "chance", fontsize=8, color=SOFT, va="center")
     ax.set(ylim=(-.6, rows - .1), xlabel="Balanced accuracy (%)")
 
 
@@ -178,17 +179,17 @@ def figure_s2():
               "year and size": "Year and size", "year, size, shape and types of ending": "Year, size, shape and endings"}
     fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 5.8), gridspec_kw={"width_ratios": [1, 1], "wspace": 1.0})
     for i, k in enumerate(reversed(labels)):
-        a.plot([r.ci_low[k] * 100, r.ci_high[k] * 100], [i, i], color=BLUE, lw=1.4)
-        a.plot(r.balanced_accuracy[k] * 100, i, "o", color=BLUE, ms=5)
+        a.plot([r.ci_low[k] * 100, r.ci_high[k] * 100], [i, i], color=BOOKS, lw=1.4)
+        a.plot(r.balanced_accuracy[k] * 100, i, "o", color=BOOKS, ms=5)
     chance_line(a, len(labels), r.classes.iloc[0])
     a.set_yticks(range(len(labels)), list(labels.values())[::-1])
     a.set_xlim(0, 90)
     size, everything = "size", "size, shape and types of ending"
     p = (table("recognition_books").groupby("series")[[size, everything]].mean() * 100).sort_values(everything)
     y = np.arange(len(p))
-    b.hlines(y, p.min(axis=1), p.max(axis=1), color="#BBBBBB", lw=1.2, zorder=1)
-    b.scatter(p[size], y, marker="o", facecolor="white", edgecolor=BLUE, s=24, label="Size only", zorder=2, clip_on=False)
-    b.scatter(p[everything], y, marker="D", color="#C75B00", s=18, label="Size, shape and endings", zorder=3, clip_on=False)
+    b.hlines(y, p.min(axis=1), p.max(axis=1), color=OTHERS, lw=1.2, zorder=1)
+    b.scatter(p[size], y, marker="o", facecolor="white", edgecolor=BOOKS, s=24, label="Size only", zorder=2, clip_on=False)
+    b.scatter(p[everything], y, marker="D", color=BOOKS, s=18, label="Size, shape and endings", zorder=3, clip_on=False)
     b.set_yticks(y, [NAMES[c] for c in p.index], linespacing=.95)
     b.set(xlim=(-3, 103), ylim=(-.6, len(p) - .4), xlabel="Books correctly assigned (%)")
     b.legend(loc="lower center", bbox_to_anchor=(.35, 1.0), ncol=2, handletextpad=.1, columnspacing=.8)
@@ -203,7 +204,7 @@ def figure_s3():
     w = w.loc[w.sum(axis=1).sort_values(ascending=False).index]
     w = pd.concat([w.mean().to_frame("Mean").T, w])
     fig, b = plt.subplots(figsize=(3.6, 5.6))
-    b.imshow(w.values, cmap="PuOr_r", vmin=-60, vmax=60, aspect="auto")
+    b.imshow(w.values, cmap="RdGy", vmin=-60, vmax=60, aspect="auto")
     for (i, j), x in np.ndenumerate(w.values):
         b.text(j, i, f"{round(x) + 0:d}".replace("-", "−"), ha="center", va="center", fontsize=7, color="white" if abs(x) > 38 else "black")
     b.axhline(.5, color="black", lw=1)
@@ -216,11 +217,11 @@ def figure_s3():
 
 
 style(8, 8, 600)
-figure_2()
 figure_3()
 figure_4()
-style(8.5, 7, 600, **{"legend.fontsize": 7.5, "ytick.major.pad": 3, "savefig.bbox": "tight"})
 figure_5()
+style(8.5, 7, 600, **{"legend.fontsize": 7.5, "ytick.major.pad": 3, "savefig.bbox": "tight"})
+figure_6()
 figure_s1()
 figure_s2()
 figure_s3()

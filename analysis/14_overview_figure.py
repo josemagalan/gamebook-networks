@@ -20,6 +20,7 @@ from gamebooks.data import FIGURES, RESULTS, Networks, corpus, load_books
 from gamebooks.measures import decision_measures
 from gamebooks.network import contract, distances
 from gamebooks.null_models import Rewiring, random_tree
+from gamebooks.palette import BOOKS, DECISION, ENDING, INK, LINK, MERGE, OTHERS, PAGE, PALE, SOFT, SWAP, TREE
 
 FIGURES.mkdir(parents=True, exist_ok=True)
 books = load_books()
@@ -28,13 +29,12 @@ out = str(FIGURES / "fig1_overview")
 plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 7.5, "axes.labelsize": 7.5,
     "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.spines.top": False, "axes.spines.right": False, "axes.linewidth": .7,
     "xtick.major.width": .7, "ytick.major.width": .7, "xtick.major.size": 2.5, "ytick.major.size": 2.5, "pdf.fonttype": 42, "svg.fonttype": "none", "svg.hashsalt": "overview"})
-BLUE, ORANGE, GREY, PURPLE, INK, SOFT, PALE = "#0072B2", "#D55E00", "#8C8C8C", "#7B3294", "#1A1A1A", "#595959", "#F3F1EC"
 W, H = 183, 196                                   # millimetres
 fig = plt.figure(figsize=(W / 25.4, H / 25.4))
 bg = fig.add_axes([0, 0, 1, 1]); bg.set(xlim=(0, W), ylim=(H, 0)); bg.axis("off")      # y grows downwards
 text = lambda x, y, s, **k: bg.text(x, y, s.replace("  ", "\u00a0\u00a0"), **{"va": "center", "color": INK, **k})
 def axes(x, y, w, h, **k): return fig.add_axes([x / W, 1 - (y + h) / H, w / W, h / H], **k)
-def box(x, y, w, h, fc="white", ec=GREY, lw=.8, r=1.2, **k): bg.add_patch(FancyBboxPatch((x + r, y + r), w - 2 * r, h - 2 * r, boxstyle=f"round,pad={r}", fc=fc, ec=ec, lw=lw, **k))
+def box(x, y, w, h, fc="white", ec=PAGE, lw=.8, r=1.2, **k): bg.add_patch(FancyBboxPatch((x + r, y + r), w - 2 * r, h - 2 * r, boxstyle=f"round,pad={r}", fc=fc, ec=ec, lw=lw, **k))
 def arrow(a, b, c=SOFT, lw=1.1): bg.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=8, color=c, lw=lw, shrinkA=0, shrinkB=0))
 def panel(x, y, l, t): text(x, y, l, fontsize=11, weight="bold"); text(x + 5.5, y, t, fontsize=9.5, weight="bold")
 
@@ -71,13 +71,13 @@ def draw(ax, net, s, ang=None, rmax=None, size=9, route=(), numbers=(), rings=Fa
     path = set(zip(route, route[1:]))
     for u in net:
         for v in net[u]:
-            if parent.get(v) != u: ax.annotate("", P[v], P[u], arrowprops=dict(arrowstyle="-", ls=(0, (2.2, 1.2)), color=PURPLE, lw=1.3, connectionstyle="arc3,rad=.18"), zorder=2).set_gid(f"reunion-{u}-{v}")
-            else: ax.plot(*zip(P[u], P[v]), color=INK if (u, v) in path or (u, v) in changed else "#B5B5B5", lw=2 if (u, v) in path else 1.5 if (u, v) in changed else .8, zorder=2 if (u, v) in path else 1, solid_capstyle="round", gid=f"link-{u}-{v}")
+            if parent.get(v) != u: ax.annotate("", P[v], P[u], arrowprops=dict(arrowstyle="-", ls=(0, (2.2, 1.2)), color=MERGE, lw=1.3, connectionstyle="arc3,rad=.18"), zorder=2).set_gid(f"reunion-{u}-{v}")
+            else: ax.plot(*zip(P[u], P[v]), color=INK if (u, v) in path else SWAP if (u, v) in changed else LINK, lw=2 if (u, v) in path else 1.5 if (u, v) in changed else .8, zorder=2 if (u, v) in path else 1, solid_capstyle="round", gid=f"link-{u}-{v}")
     for u in net:
-        k = len(net[u]); c, mk, z = (BLUE, "o", size) if k > 1 else (ORANGE, "s", size) if k == 0 else (GREY, "o", size * .4)
+        k = len(net[u]); c, mk, z = (DECISION, "o", size) if k > 1 else (ENDING, "s", size) if k == 0 else (PAGE, "o", size * .4)
         ax.scatter(*P[u], s=z, c=c, marker=mk, lw=.3, ec="white", zorder=3, gid=f"{'decision' if k > 1 else 'ending' if k == 0 else 'page'}-{u}")
     for u in numbers:
-        ax.scatter(*P[u], s=62, c=BLUE, lw=.6, ec="white", zorder=4, gid=f"numbered-{u}"); ax.text(*P[u], str(u), color="white", ha="center", va="center_baseline", fontsize=7, weight="bold", zorder=5, gid=f"number-{u}")
+        ax.scatter(*P[u], s=62, c=DECISION, lw=.6, ec="white", zorder=4, gid=f"numbered-{u}"); ax.text(*P[u], str(u), color="white", ha="center", va="center_baseline", fontsize=7, weight="bold", zorder=5, gid=f"number-{u}")
     return P
 
 EX = "01"                                          # The Cave of Time: not one of the ten books of the human check
@@ -94,7 +94,7 @@ tag("panel-a/titles")
 bg.add_patch(Rectangle((5.2, 17.2), 32, 42, fc="#E4E1DA", ec="none")); bg.add_patch(Rectangle((4, 16), 32, 42, fc="white", ec=SOFT, lw=.8))
 for i, w in enumerate((26, 26, 24, 26, 25, 26, 15)): bg.plot([7, 7 + w], [21 + 2.3 * i] * 2, color="#CFCFCF", lw=1.6, solid_capstyle="butt")
 for y, o, p in ((38.2, "Go home", 4), (45.8, "Wait for dawn", 5)):
-    box(6, y, 28, 6.6, fc="#E3EFF7", ec=BLUE); text(7.3, y + 2.1, o); text(7.3, y + 4.8, f"turn to page {p}", color=BLUE, weight="bold", fontsize=7)
+    box(6, y, 28, 6.6, fc="#E3EFF7", ec=DECISION); text(7.3, y + 2.1, o); text(7.3, y + 4.8, f"turn to page {p}", color=DECISION, weight="bold", fontsize=7)
 text(20, 55.3, "3", ha="center", weight="bold")
 text(4, 62.8, "Each printed reference\nbecomes a link", color=SOFT, va="top", linespacing=1.25)
 tag("panel-a/schematic-page")
@@ -104,8 +104,8 @@ a1, a2 = axes(50, 13.5, 58, 58), axes(121, 13.5, 58, 58)
 ang = layout(net, s)[0]; draw(a1, net, s, ang, size=9, route=pages_route, numbers=(3, 4, 5)); draw(a2, dec, f, ang, size=13, route=dec_route, numbers=(3, 4, 5))
 tag("panel-a/arrows", "page-network", "decision-network")
 text(79, 73.5, f"{int(c.pages)} pages, {int(c.page_links)} links", ha="center"); text(150, 73.5, f"{int(c.decisions)} decisions, {int(c.endings)} endings", ha="center")
-hs = [Line2D([], [], marker="o", ls="", color=BLUE, ms=4.5), Line2D([], [], marker="s", ls="", color=ORANGE, ms=4.2), Line2D([], [], marker="o", ls="", color=GREY, ms=2.8), Line2D([], [], color=PURPLE, ls=(0, (2.2, 1.2)), lw=1.3), Line2D([], [], color=INK, lw=2)]
-bg.legend(hs, ["Decision", "Ending", "Page with one exit", "Paths meet again", "One reading (9 pages, 5 decisions)"], loc="center", bbox_to_anchor=(W / 2, 79), bbox_transform=bg.transData, ncol=5, frameon=False, fontsize=7, handletextpad=.5, columnspacing=1.8)
+hs = [Line2D([], [], marker="o", ls="", color=DECISION, ms=4.5), Line2D([], [], marker="s", ls="", color=ENDING, ms=4.2), Line2D([], [], marker="o", ls="", color=PAGE, ms=2.8), Line2D([], [], color=MERGE, ls=(0, (2.2, 1.2)), lw=1.3), Line2D([], [], color=INK, lw=2)]
+bg.legend(hs, ["Decision", "Ending", "Page with one exit", "Link beyond a tree", "One reading (9 pages, 5 decisions)"], loc="center", bbox_to_anchor=(W / 2, 79), bbox_transform=bg.transData, ncol=5, frameon=False, fontsize=7, handletextpad=.5, columnspacing=1.8)
 tag("panel-a/legend")
 # measures
 text(2, 90.5, "4  Measure", weight="bold", fontsize=8)
@@ -127,15 +127,15 @@ ch = Rewiring(net, s, random.Random(f"{EX}_A:estricto"), True, True); n = len(ch
 swap = typical([contract(ch.advance(4 * n), s) for _ in range(500)])
 new = {(u, v) for u in swap[0] for v in swap[0][u] if v not in dec.get(u, ())}
 rmax = max(max(distances(*d).values()) for d in ((dec, f), tree, swap))
-for x, d, t, sub, k in ((2, (dec, f), "The book", "as printed", {}), (32, tree, "Random trees", "same decisions,\nnew arrangement", {}), (62, swap, "Swapped links", "same pages, links\nexchanged (black)", {"changed": new})):
+for x, d, t, sub, k in ((2, (dec, f), "The book", "as printed", {}), (32, tree, "Random trees", "same decisions,\nnew arrangement", {}), (62, swap, "Swapped links", "same pages, links\nexchanged (ochre)", {"changed": new})):
     draw(axes(x, 119, 28, 28), *d, rmax=rmax, size=5.5, rings=True, **k); text(x + 14, 117.5, t, ha="center", weight="bold"); text(x + 14, 148.3, sub, ha="center", va="top", color=SOFT, fontsize=7, linespacing=1.2)
 text(2, 160.5, "2  Compare the mean of the 90 books", weight="bold", fontsize=8)
 stored = [np.load(RESULTS / "null_replicates" / f"{k}_A.npz") for k in corpus(books)[0]]     # written by step 3
 q = pd.DataFrame({k: np.mean([z[f"{k}|decisions_per_reading"] for z in stored], axis=0) for k in ("tree", "strict")})
 ax = axes(12, 165, 76, 20.5); lo, obs = 3.4, m.decisions_per_reading[books.index[books.corpus == "main"]].mean(); b = np.arange(lo, 3.9, .0125)
-ax.hist(q.tree, b, color="#A9A9A9"); ax.hist(q.strict, b, color="white", ec="#6E6E6E", lw=.7, hatch="//////"); top = ax.get_ylim()[1]; ax.set_ylim(0, top * 1.28)
-ax.axvline(obs, color=INK, lw=2); ax.text(obs - .006, top * 1.17, "90 books", weight="bold", ha="right", va="center")
-ax.text(q.tree.mean(), top * 1.17, "Growing trees", ha="center", va="center", color=SOFT); ax.text(q.strict.mean() - .012, top * 1.17, "Strict swaps", ha="center", va="center", color=SOFT)
+ax.hist(q.tree, b, color=TREE); ax.hist(q.strict, b, color="white", ec=SWAP, lw=.7, hatch="//////"); top = ax.get_ylim()[1]; ax.set_ylim(0, top * 1.28)
+ax.axvline(obs, color=BOOKS, lw=2); ax.text(obs - .006, top * 1.17, "90 books", weight="bold", ha="right", va="center")
+ax.text(q.tree.mean(), top * 1.17, "Growing trees", ha="center", va="center", color=TREE); ax.text(q.strict.mean() - .012, top * 1.17, "Strict swaps", ha="center", va="center", color="#7F5310")
 ax.set(xlim=(lo, 3.9), xlabel="Decisions per random reading", ylabel="Replicates"); ax.set_yticks([0, 50, 100])
 
 tag("panel-b/labels", "network-book", "network-random-tree", "network-swapped-links", "histogram")
@@ -144,7 +144,7 @@ tag("panel-b/labels", "network-book", "network-random-tree", "network-swapped-li
 panel(95, 106.5, "c", "Comparisons")
 text(95, 113, "1  With other collections", weight="bold", fontsize=8); text(95, 119, "90 books", weight="bold", color=INK); text(95, 123, "against 622 works\nfrom 94 collections", va="top", color=SOFT, linespacing=1.25)
 ax = axes(140, 112, 40, 17); e = m.endings; g = np.arange(0, 61, 5)
-for cc, kw in (("comparison", dict(color="#C4C4C4")), ("main", dict(histtype="step", color=INK, lw=1.6))):
+for cc, kw in (("comparison", dict(color=OTHERS)), ("main", dict(histtype="step", color=INK, lw=1.6))):
     v = e[books.index[books.corpus == cc]].clip(upper=59.9); ax.hist(v, g, weights=np.full(len(v), 100 / len(v)), **kw)
 ax.set(xlim=(0, 60), xlabel="Endings per book", ylabel="Books (%)"); ax.set_xticks([0, 20, 40, 60], ["0", "20", "40", "60+"])
 text(95, 142, "2  By year and author", weight="bold", fontsize=8); text(95, 146.3, "Trend over time, overall\nand within each author", va="top", color=SOFT, linespacing=1.25)

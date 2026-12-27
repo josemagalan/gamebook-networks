@@ -1,6 +1,6 @@
 # The network structure of first-generation gamebooks: data and code
 
-This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (working draft, December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 5, the numbers quoted in the text of Section 5, and the tables and figures of the supplement.
+This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (working draft, December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 6, the numbers quoted in the text of Section 5, and the tables and figures of the supplement.
 
 Each book is a directed network: a node is a page, an arc is a printed reference ("turn to page 14") or a continuation. The main corpus is the 90 titles of *Elige tu propia aventura* (Timun Mas), the Spanish edition of *Choose Your Own Adventure*. They are compared with random networks and with 622 works from other collections.
 
@@ -26,18 +26,19 @@ The first step needs a connection, because it downloads 238 networks from their 
 | `01_fetch_gallery.py` | Downloads and converts the 238 gallery networks | Section 3.1 | 6 s |
 | `02_measures.py` | Measures of the 743 networks | Sections 4.1 and 5.1 | 1 min |
 | `03_null_replicates.py` | 500 random networks per book and null model | Section 4.2 | 5 min |
-| `04_null_models.py` | The 90 books against the null models | Tables 2 and S2, Figure 2 | 1 s |
-| `05_collections.py` | The 90 books against the other collections | Tables 3 and S5, Figure 3 | 31 s |
+| `04_null_models.py` | The 90 books against the null models | Tables 2 and S2, Figure 3 | 1 s |
+| `05_collections.py` | The 90 books against the other collections | Tables 3 and S5, Figure 4 | 31 s |
 | `06_year_author.py` | Year, author and comparison with Adams et al. (2019) | Tables 4 and S4, Sections 5.1 and 5.4 | 2 s |
 | `07_checks_and_endings.py` | Consistency between editions, Kontopoulou et al. (2012), distance to bad and good endings | Sections 3.3, 5.1 and 5.2 | 2 s |
 | `08_trends_and_robustness.py` | Random networks by type of book, shape of the trend, trend inside each author, readings needed, missing endings, loops | Tables S3 to S7 | 1 min |
-| `09_groups.py` | Structural groups | Section 5.5, Figure 5a, Table S8 | 19 s |
+| `09_groups.py` | Structural groups | Section 5.5, Figure 6a, Table S8 | 19 s |
 | `10_recognition.py` | Recognition of series with a random forest | Table S9 | 9 min |
-| `11_models.py` | Ten families of models, nested cross-validation | Section 5.5, Figure 5b, Table S10 | 28 min |
+| `11_models.py` | Ten families of models, nested cross-validation | Section 5.5, Figure 6b, Table S10 | 28 min |
 | `12_shapley.py` | Shapley values of the sets of measures | Table S11 | 9 min |
-| `13_figures.py` | Figures (PNG at 600 ppi and PDF) | Figures 2 to 5 and S1 to S3 | 20 s |
+| `13_figures.py` | Figures (PNG at 600 ppi and PDF) | Figures 3 to 6 and S1 to S3 | 20 s |
 | `14_overview_figure.py` | Overview of the process (PNG, PDF and editable SVG) | Figure 1 | 10 s |
-| `15_check_article.py` | Compares the results with the printed numbers | | 1 s |
+| `15_shapes_figure.py` | The shapes that the measures describe | Figure 2 | 2 s |
+| `16_check_article.py` | Compares the results with the printed numbers | | 1 s |
 
 Steps 9, 11 and 12 accept `--choice-only`, which repeats them without the 16 works that also rely on dice, combat, points or frequent chance. `run_all.py` runs both versions; the times above add them together. `supplement.py` writes the supplementary file (Word) from `results/`; it needs `pip install python-docx`. The functions are in `gamebooks/`, and `python -m pytest` checks the measures and the random trees on small networks worked out by hand (it needs `pip install pytest`).
 
@@ -77,7 +78,7 @@ The repository contains no text or images from any book.
 
 All random numbers have fixed seeds. The results up to step 9 should be the same on any computer. Steps 10 to 12 train models whose results depend on the version of scikit-learn: `requirements.txt` fixes 1.8.0, and from 1.9 on some values of the Shapley table move by a few tenths of a point.
 
-`15_check_article.py` compares 325 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
+`16_check_article.py` compares 325 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
 
 ## Licence
 

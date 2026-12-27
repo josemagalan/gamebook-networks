@@ -1,4 +1,4 @@
-"""Step 15. Compares the results with the numbers printed in the article.
+"""Step 16. Compares the results with the numbers printed in the article.
 
 expected/article_values.csv lists each number, where it is printed and where it is computed. The comparison is
 written to results/article_check.csv. A number agrees if it rounds to the printed value; "last digit" means that it
