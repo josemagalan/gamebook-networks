@@ -8,7 +8,7 @@ from scipy import stats
 import _path  # noqa: F401
 from gamebooks.data import RESULTS, SEED, Networks, corpus, load_books, load_collections, read_table, save
 from gamebooks.measures import expected_visits
-from gamebooks.network import nodes_in_loops, prune
+from gamebooks.network import contract, nodes_in_loops, prune
 from gamebooks.null_models import TREES
 from gamebooks.stats import benjamini_hochberg, cliff_delta, compare
 
@@ -167,12 +167,14 @@ median = A.loc[others].groupby(books.collection[others])[["endings", "decisions"
 save(pd.DataFrame([dict(measure=m, collections=len(median), main=A.loc[main, m].median(), below_main=int((median[m] < A.loc[main, m].median()).sum()),
                         above_main=int((median[m] > A.loc[main, m].median()).sum())) for m in median]), "collections_against_main.csv", index=False)
 
-# pages that send the reader back and offer nothing else are a way of failing: what is left of the loops if they are endings
+# pages whose only exit leads to a lower-numbered page are often a way of failing: what is left of the loops, in the decision
+# network, if they are endings
 rows = []
 for b in main + others:
     if A.share_in_loops[b] <= .3 or A.decisions[b] == 0:
         continue
     net, start = networks.get(b)
     cut = prune({u: [] if len(v) == 1 and v[0] < u else v for u, v in net.items()}, start)
-    rows.append(dict(book=b, collection=books.collection[b], share_in_loops=A.share_in_loops[b], failures_as_endings=nodes_in_loops(cut) / len(cut)))
+    dec, _ = contract(cut, start)
+    rows.append(dict(book=b, collection=books.collection[b], share_in_loops=A.share_in_loops[b], failures_as_endings=nodes_in_loops(dec) / len(dec)))
 save(pd.DataFrame(rows), "loops_as_endings.csv", index=False)

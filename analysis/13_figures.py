@@ -83,7 +83,7 @@ def figure_4():
     ax.annotate("Main corpus\n(Timun Mas, 90)\n[CYOA]", (main.endings, 100 * main.reconverging_options), (19.4, -11), fontweight="bold",
                 arrowprops=dict(arrowstyle="-", color="black", lw=.8, shrinkA=1, shrinkB=2))
     ax.text(1, 1, "* all networks from the Transverse Reading Gallery", transform=ax.transAxes, ha="right", va="top")
-    ax.set(xlabel="Endings per book (collection median)", ylabel="Reconverging options (%, collection median)", xlim=(-1, 46), ylim=(-12.5, 59),
+    ax.set(xlabel="Endings per book (collection median)", ylabel="Reconvergence (%, collection median)", xlim=(-1, 46), ylim=(-12.5, 59),
            yticks=range(0, 60, 10))
     finish(fig, "fig4_collections")
 

@@ -64,7 +64,7 @@ Details that matter when using them:
 - **`books.csv`.** `corpus` is `main` (90), `comparison` (622) or `duplicate` (31 other editions of a work already counted; `duplicate_of` says which). `beyond_choice` marks the 16 works mentioned above.
 - **`links.csv`.** Where a book prints a wrong page number there are two rows: `misprint` is `printed` for the wrong link, which the analysis ignores, and `corrected` for the right one. `inferred` marks links deduced by the readers of the book.
 - **Endings with a way out.** Some endings also print a link, such as an invitation to try again. The main analysis (option A) stops the reading there; option B keeps the link.
-- **`endings.csv`.** Types are death, trapped, failure, return (home or to safety), success, new life and open. `single_reading` marks endings singled out as coded in only one reading. `coding_pass` 2 marks 69 endings coded later from the page images; the article uses them in Section 5.5 but not in the distances of Section 5.2.
+- **`endings.csv`.** Types are death, trapped, failure, return (home or to safety), success, new life and open. `single_reading` marks endings added in later corrections and coded one by one, each in a single reading. The rest come from the main coding, where most endings also received a single coding. `coding_pass` 2 marks 69 endings coded later from the page images; the article uses them in Section 5.5 but not in the distances of Section 5.2.
 
 The networks were read mostly by machine (OCR and large language models, with partial checks), and their error against human transcription has not been measured yet. See Section 3.3 of the article.
 

@@ -158,7 +158,7 @@ ax = axes(140, 168.5, 40, 17); best = "size, shape and types of ending"
 for i, k in enumerate(("size", best)):
     ax.plot([100 * r.ci_low[k], 100 * r.ci_high[k]], [i, i], color=INK, lw=1.4); ax.plot(100 * r.balanced_accuracy[k], i, "o", color=INK, ms=4.5)
 ax.axvline(100 / 15, color=SOFT, lw=.9, ls="--"); ax.text(100 / 15 + 2, -.62, "chance", color=SOFT, va="center", fontsize=7)
-ax.set(xlim=(0, 100), ylim=(1.5, -.95), xlabel="Books recognised (%)"); ax.set_yticks([0, 1], ["Size", "All\nmeasures"]); ax.set_xticks([0, 50, 100])
+ax.set(xlim=(0, 100), ylim=(1.5, -.95), xlabel="Balanced accuracy (%)"); ax.set_yticks([0, 1], ["Size", "All\nmeasures"]); ax.set_xticks([0, 50, 100])
 tag("panel-c/labels", "chart-collections", "chart-years", "chart-recognition")
 
 def tidy_svg(path):

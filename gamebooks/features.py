@@ -31,7 +31,8 @@ class Prepare(TransformerMixin, BaseEstimator):
 def ending_types(books, networks):
     """Shares of each type of ending among the coded endings that a reader can reach, and share of endings coded.
 
-    coverage_reread is the share left without the endings marked as coded in a single reading.
+    coverage_reread is the share left without the endings added in later corrections, which single_reading marks. Most of the
+    other endings were also coded once; the name does not mean that they were read twice.
     """
     coded = {b: g.set_index("page") for b, g in read_table(DATA / "endings.csv").groupby("book")}
     rows = {}
