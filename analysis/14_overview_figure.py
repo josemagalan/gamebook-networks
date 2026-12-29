@@ -146,7 +146,7 @@ text(95, 113, "1  With other collections", weight="bold", fontsize=8); text(95, 
 ax = axes(140, 112, 40, 17); e = m.endings; g = np.arange(0, 61, 5)
 for cc, kw in (("comparison", dict(color=OTHERS)), ("main", dict(histtype="step", color=INK, lw=1.6))):
     v = e[books.index[books.corpus == cc]].clip(upper=59.9); ax.hist(v, g, weights=np.full(len(v), 100 / len(v)), **kw)
-ax.set(xlim=(0, 60), xlabel="Endings per book", ylabel="Books (%)"); ax.set_xticks([0, 20, 40, 60], ["0", "20", "40", "60+"])
+ax.set(xlim=(0, 60), xlabel="Endings per book", ylabel="Books (%)"); ax.set_xticks([0, 20, 40, 57.5], ["0", "20", "40", "≥55"])
 text(95, 142, "2  By year and author", weight="bold", fontsize=8); text(95, 146.3, "Trend over time, overall\nand within each author", va="top", color=SOFT, linespacing=1.25)
 ax = axes(140, 140, 40, 17); mb = books.index[(books.corpus == "main")]; y = pd.to_numeric(books.year[mb]); per = [(1976, 1983), (1984, 1986), (1987, 1990), (1991, 1996)]
 for i, (p0, p1) in enumerate(per):

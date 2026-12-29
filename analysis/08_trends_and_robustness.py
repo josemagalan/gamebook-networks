@@ -137,7 +137,8 @@ def readings_needed(net, start, rng, simulated=4000):
     p = p.clip(0, 1)
 
     def needed(share):
-        return next((k for k in range(1, 5000) if (1 - (1 - p) ** k).mean() >= share), np.nan)
+        """Infinite if 5,000 readings are not enough, so that the book still counts as above the rest in the comparison."""
+        return next((k for k in range(1, 5000) if (1 - (1 - p) ** k).mean() >= share), np.inf)
 
     return dict(seen_in_one=p.mean(), readings_half=needed(.5), readings_80=needed(.8))
 
