@@ -1,6 +1,6 @@
 # The network structure of first-generation gamebooks: data and code
 
-This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (working draft, December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 6, the numbers quoted in the text of Section 5, and the tables and figures of the supplement.
+This repository reproduces the analyses of the article *The network structure of first-generation gamebooks* (December 2026), starting from the networks of the books. It covers Tables 2 to 4, Figures 1 to 6, the numbers quoted in the text of Section 5, and the tables and figures of the supplement.
 
 Each book is a directed network: a node is a page, an arc is a printed reference ("turn to page 14") or a continuation. The main corpus is the 90 titles of *Elige tu propia aventura* (Timun Mas), the Spanish edition of *Choose Your Own Adventure*. They are compared with random networks and with 622 works from other collections.
 
@@ -78,7 +78,7 @@ The repository contains no text or images from any book.
 
 All random numbers have fixed seeds. The results up to step 9 should be the same on any computer. Steps 10 to 12 train models whose results depend on the version of scikit-learn: `requirements.txt` fixes 1.8.0, and from 1.9 on some values of the Shapley table move by a few tenths of a point.
 
-`16_check_article.py` compares 325 numbers printed in the article with the results. On 22 December 2026 (Linux, Python 3.13), after running every step, all of them agreed. The supplement is written directly from the results, so its numbers are not checked apart.
+`16_check_article.py` compares 343 numbers printed in the article with the results. On 29 December 2026 (Linux, Python 3.13) all of them agreed: every step had been run on 22 December, and steps 6, 8, 13 and 14 were run again after their code changed. The supplement is written directly from the results, so its numbers are not checked apart.
 
 ## Licence
 

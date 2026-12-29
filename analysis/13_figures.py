@@ -14,7 +14,7 @@ from gamebooks.features import SHAPE, SIZE, feature_table
 from gamebooks.palette import BOOKS, MERGE, MERGE_LIGHT, OTHERS, SOFT, SWAP, TREE, TREE_LIGHT
 
 FIGURES.mkdir(parents=True, exist_ok=True)
-BASE = {"axes.labelsize": 9, "axes.titlesize": 9, "axes.titlelocation": "left", "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False}
+BASE = {"font.family": ["Liberation Sans", "DejaVu Sans"], "axes.labelsize": 9, "axes.titlesize": 9, "axes.titlelocation": "left", "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False}
 # Labels of the original series with at least eight works. Brackets give the original series of those read in translation;
 # an asterisk marks those whose networks all come from the gallery.
 NAMES = {
@@ -111,6 +111,7 @@ def figure_5():
     finish(fig, "fig5_year")
 
 
+SHOWN = {"Large tree": "Large, tree-like", "Small tree": "Small, tree-like"}      # few of these networks are trees in the strict sense
 LOOKS = [("Large tree", TREE, "o", ""), ("Small tree", TREE_LIGHT, "s", "////"), ("Reconverging", MERGE_LIGHT, "^", "...."), ("Looping", MERGE, "D", "xx")]
 
 
@@ -123,7 +124,7 @@ def figure_6():
     fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.9), gridspec_kw={"width_ratios": [1.25, 1], "wspace": .85})
     for name, colour, marker, _ in LOOKS:
         q = (group == name).values
-        a.scatter(*points[q].T, s=11, c=colour, marker=marker, edgecolor="#333333", linewidth=.3, alpha=.85, label=f"{name} ({q.sum()})")
+        a.scatter(*points[q].T, s=11, c=colour, marker=marker, edgecolor="#333333", linewidth=.3, alpha=.85, label=f"{SHOWN.get(name, name)} ({q.sum()})")
     a.margins(.05)
     a.set(xlabel=f"First axis ({share[0]:.0f}% of variance)", ylabel=f"Second axis ({share[1]:.0f}%)")
     a.legend(loc="lower center", bbox_to_anchor=(.45, 1.0), ncol=2, handletextpad=.2, columnspacing=.9)
@@ -156,7 +157,7 @@ def figure_s1():
     fig, b = plt.subplots(figsize=(5.6, 5.6))
     left = np.zeros(len(t))
     for name, colour, _, hatch in LOOKS:
-        b.barh(range(len(t)), t[name], left=left, color=colour, hatch=hatch, edgecolor="white", linewidth=.4, label=name)
+        b.barh(range(len(t)), t[name], left=left, color=colour, hatch=hatch, edgecolor="white", linewidth=.4, label=SHOWN.get(name, name))
         left += t[name].values
     b.set_yticks(range(len(t)), [f"{NAMES[c]} ({n[c]})" for c in t.index], linespacing=.95)
     b.set(xlim=(0, 100), ylim=(-.6, len(t) - .4), xlabel="Books in the series (%)")

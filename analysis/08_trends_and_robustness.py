@@ -142,9 +142,16 @@ def readings_needed(net, start, rng, simulated=4000):
     return dict(seen_in_one=p.mean(), readings_half=needed(.5), readings_80=needed(.8))
 
 
+def pages_per_choice(net, start):
+    """Expected page visits in a random reading, per visit to a page with more than one exit. Both counts come from the page network."""
+    visits, trapped = expected_visits(net, start)
+    choices = sum(visits[u] for u in net if len(net[u]) > 1)
+    return sum(visits[u] for u in net) / choices if choices and trapped < 1e-9 else np.nan
+
+
 R = pd.DataFrame({b: readings_needed(*networks.get(b), random.Random(b)) for b in main + others}).T
 R["decision_page_share"] = A.decision_pages / A.pages
-R["pages_per_decision_in_reading"] = A.pages_per_reading / A.decisions_per_reading
+R["pages_per_choice_in_reading"] = pd.Series({b: pages_per_choice(*networks.get(b)) for b in main + others})
 R["options_to_shared_pages"], R["reconverging_options"] = A.options_to_shared_pages, A.reconverging_options
 save(R.join(books.collection), "reading_effort.csv", index_label="book")
 t = R.loc[main].groupby(period, observed=True).agg(["median", "min", "max"])
@@ -157,10 +164,11 @@ save(pd.DataFrame(rows), "reading_effort_summary.csv", index=False)
 
 # 5. robustness of the comparison with other collections
 rows = []
-for missing in (0, .07, .15, .2, .3, .4):               # endings that the networks of the other collections would lack
+for missing in (0, 7, 15, 20, 30, 40):                  # % of the true endings that every network of the other collections would lack
     t = A.loc[main + others, ["endings"]].astype(float)
-    t.loc[others, "endings"] *= 1 + missing
-    rows.append(dict(missing=missing, **compare(t, ["endings"], main, others, books.collection)[["delta", "ci_low", "ci_high"]].iloc[0]))
+    t.loc[main, "endings"] *= 100 - missing            # same order as others / (1 - missing), with exact ties
+    t.loc[others, "endings"] *= 100
+    rows.append(dict(missing=missing / 100, **compare(t, ["endings"], main, others, books.collection)[["delta", "ci_low", "ci_high"]].iloc[0]))
 save(pd.DataFrame(rows), "missing_endings.csv", index=False)
 size = books.collection[others].value_counts()
 median = A.loc[others].groupby(books.collection[others])[["endings", "decisions", "reconverging_options"]].median()[size.sort_index() >= 4]

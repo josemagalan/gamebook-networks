@@ -52,7 +52,7 @@ for family in (["pages", "decisions", "endings", "ending_share", "options_per_de
     tables.append(t)
 save(pd.concat(tables), "year_author.csv", index=False)
 
-shown = ["pages", "decisions", "endings", "pages_per_reading", "options_per_decision", "reconverging_options"]
+shown = ["pages", "decisions", "endings", "pages_per_reading", "decisions_per_reading", "options_per_decision", "reconverging_options"]
 medians = A.loc[selected, shown].groupby(author[selected]).median()
 medians.insert(0, "books", per_author)
 save(medians, "medians_by_author.csv", index_label="author")

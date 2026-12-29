@@ -164,6 +164,10 @@ Table 4,"1991–96, endings",medians_by_period.csv,period == '1991-1996',endings
 Table 4,"1991–96, pages_per_reading",medians_by_period.csv,period == '1991-1996',pages_per_reading,1,19.8,1
 Table 4,"1991–96, decision pages",reading_effort_by_period.csv,period == '1991-1996',decision_page_share_median,100,12,0
 Table 4,"1991–96, readings",reading_effort_by_period.csv,period == '1991-1996',readings_half_median,1,6,0
+Table 4,"1976–83, decisions per reading",medians_by_period.csv,period == '1976-1983',decisions_per_reading,1,4.5,1
+Table 4,"1984–86, decisions per reading",medians_by_period.csv,period == '1984-1986',decisions_per_reading,1,4.0,1
+Table 4,"1987–90, decisions per reading",medians_by_period.csv,period == '1987-1990',decisions_per_reading,1,3.9,1
+Table 4,"1991–96, decisions per reading",medians_by_period.csv,period == '1991-1996',decisions_per_reading,1,3.1,1
 5.2,"decisions per reading, without reconvergence, observed",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',observed,1,3.41,2
 5.2,"decisions per reading, without reconvergence, expected",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',expected,1,3.40,2
 5.2,"decisions per reading, without reconvergence, p",null_models_subsets.csv,books == 'without reconvergence' and model == 'tree' and measure == 'decisions_per_reading',p,1,0.80,2
@@ -204,6 +208,20 @@ Table 4,"1991–96, readings",reading_effort_by_period.csv,period == '1991-1996'
 5.3,works without original and sister series,collections_subsets.csv,comparison == 'without the original and sister series' and measure == 'endings',works,1,405,0
 5.3,"original series 1987-98, decisions",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'decisions'",delta,1,0.12,2
 5.3,"original series 1987-98, endings",collections_subsets.csv,"comparison == 'original series, same period, 1987-1998' and measure == 'endings'",delta,1,0.18,2
+5.3,"20% of endings missing, delta",missing_endings.csv,missing == 0.2,delta,1,0.30,2
+5.3,"20% of endings missing, ci_low",missing_endings.csv,missing == 0.2,ci_low,1,0.08,2
+5.3,"20% of endings missing, ci_high",missing_endings.csv,missing == 0.2,ci_high,1,0.49,2
+5.3,"30% of endings missing, delta",missing_endings.csv,missing == 0.3,delta,1,0.17,2
+5.3,"30% of endings missing, ci_low",missing_endings.csv,missing == 0.3,ci_low,1,-0.05,2
+5.3,"30% of endings missing, ci_high",missing_endings.csv,missing == 0.3,ci_high,1,0.37,2
+5.3,"networks read by us, endings, delta",collections_subsets.csv,works == 384 and measure == 'endings',delta,1,0.59,2
+5.3,"networks read by us, endings, ci_low",collections_subsets.csv,works == 384 and measure == 'endings',ci_low,1,0.39,2
+5.3,"networks read by us, endings, ci_high",collections_subsets.csv,works == 384 and measure == 'endings',ci_high,1,0.75,2
+5.3,"networks read by us, reconverging_options, delta",collections_subsets.csv,works == 384 and measure == 'reconverging_options',delta,1,-0.37,2
+5.3,"networks read by us, reconverging_options, ci_low",collections_subsets.csv,works == 384 and measure == 'reconverging_options',ci_low,1,-0.59,2
+5.3,"networks read by us, reconverging_options, ci_high",collections_subsets.csv,works == 384 and measure == 'reconverging_options',ci_high,1,-0.16,2
+5.3,"treeness adjusted for size",collections_adjusted_for_size.csv,measure == 'treeness',delta_adjusted,1,0.24,2
+5.4,"decisions per reading, rho",year_author.csv,measure == 'decisions_per_reading',rho_year,1,-0.59,2
 5.4,"rho with year, decisions",year_author.csv,measure == 'decisions',rho_year,1,-0.78,2
 5.4,"rho with year, endings",year_author.csv,measure == 'endings',rho_year,1,-0.74,2
 5.4,"rho with year, pages_per_reading",year_author.csv,measure == 'pages_per_reading',rho_year,1,0.73,2
@@ -281,9 +299,9 @@ Table 4,"1991–96, readings",reading_effort_by_period.csv,period == '1991-1996'
 6,"1976-1983, decision_page_share_median",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_median,100,31,0
 6,"1976-1983, decision_page_share_min",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_min,100,20,0
 6,"1976-1983, decision_page_share_max",reading_effort_by_period.csv,period == '1976-1983',decision_page_share_max,100,49,0
-6,"1976-1983, pages_per_decision_in_reading_median",reading_effort_by_period.csv,period == '1976-1983',pages_per_decision_in_reading_median,1,2.5,1
+6,"1976-1983, pages_per_choice_in_reading_median",reading_effort_by_period.csv,period == '1976-1983',pages_per_choice_in_reading_median,1,2.4,1
 6,"1991-1996, decision_page_share_median",reading_effort_by_period.csv,period == '1991-1996',decision_page_share_median,100,12,0
-6,"1991-1996, pages_per_decision_in_reading_median",reading_effort_by_period.csv,period == '1991-1996',pages_per_decision_in_reading_median,1,6.6,1
+6,"1991-1996, pages_per_choice_in_reading_median",reading_effort_by_period.csv,period == '1991-1996',pages_per_choice_in_reading_median,1,6.5,1
 5.1,median readings_half,reading_effort_summary.csv,measure == 'readings_half',median_main,1,11,0
 5.1,median readings_80,reading_effort_summary.csv,measure == 'readings_80',median_main,1,47,0
 5.2,"decisions per reading, without reconvergence, strict, expected",null_models_subsets.csv,books == 'without reconvergence' and model == 'strict' and measure == 'decisions_per_reading',expected,1,3.25,2
