@@ -66,7 +66,7 @@ Details that matter when using them:
 - **Endings with a way out.** Some endings also print a link, such as an invitation to try again. The main analysis (option A) stops the reading there; option B keeps the link.
 - **`endings.csv`.** Types are death, trapped, failure, return (home or to safety), success, new life and open. `single_reading` marks endings added in later corrections and coded one by one, each in a single reading. The rest come from the main coding, where most endings also received a single coding. `coding_pass` 2 marks 69 endings coded later from the page images; the article uses them in Section 5.5 but not in the distances of Section 5.2.
 
-The networks were read mostly by machine (OCR and large language models, with partial checks), and their error against human transcription has not been measured yet. See Section 3.3 of the article.
+The networks were read mostly by machine (OCR and large language models, with partial checks). Three of the authors transcribed ten books drawn at random without seeing the networks. Once disagreements were resolved, all 1,070 links matched, as did 194 of 195 endings. The check does not cover the networks from the gallery. See Section 3.3 of the article.
 
 ### Networks that are not included
 
